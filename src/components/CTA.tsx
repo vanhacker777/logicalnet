@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 export default function CTA() {
@@ -17,15 +18,15 @@ export default function CTA() {
           Diagnóstico gratuito. Sin compromiso.
         </p>
         <div className={`scroll-hidden scroll-hidden-delay-2 ${isVisible ? 'scroll-visible' : ''} flex flex-col sm:flex-row items-center justify-center gap-4`}>
-          <a
-            href="#contacto"
+          <Link
+            to="/contacto"
             className="bg-brand hover:bg-brand-dark text-white px-10 py-4 rounded-full text-lg font-medium transition-all duration-300 hover:shadow-lg hover:shadow-brand/25 inline-flex items-center gap-3"
           >
             Pedir diagnóstico
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
             </svg>
-          </a>
+          </Link>
           <a
             href="https://wa.me/34601475239?text=Hola,%20me%20interesa%20vuestros%20servicios"
             target="_blank"

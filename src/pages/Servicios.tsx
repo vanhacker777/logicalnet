@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import Process from '../components/Process';
 import AICases from '../components/AICases';
 import BeforeAfter from '../components/BeforeAfter';
@@ -29,10 +30,10 @@ export default function Servicios() {
             Desde inteligencia artificial hasta soporte técnico integral. Todo lo que necesitas para crecer más rápido.
           </p>
           <div className="flex flex-wrap items-center justify-center gap-4">
-            <a href="#contacto" className="bg-brand hover:bg-brand-dark text-white px-8 py-3.5 rounded-full text-sm font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-brand/25 inline-flex items-center gap-2">
+            <Link to="/contacto" className="bg-brand hover:bg-brand-dark text-white px-8 py-3.5 rounded-full text-sm font-semibold transition-all duration-300 hover:shadow-lg hover:shadow-brand/25 inline-flex items-center gap-2">
               Solicitar diagnóstico
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
-            </a>
+            </Link>
             <a href="/contacto" className="bg-white/5 hover:bg-white/10 border border-white/10 text-white px-8 py-3.5 rounded-full text-sm font-medium transition-all duration-300">
               Hablar con un experto
             </a>
