@@ -2,6 +2,7 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import SalesFlowDiagram from './components/SalesFlowDiagram';
+import CallsWhatsAppAI from './components/CallsWhatsAppAI';
 import Services from './components/Services';
 import CTA from './components/CTA';
 import Footer from './components/Footer';
@@ -24,6 +25,7 @@ function Home() {
     <>
       <Hero />
       <SalesFlowDiagram />
+      <CallsWhatsAppAI />
       <Services />
       <CTA />
     </>
