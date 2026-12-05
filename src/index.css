@@ -1,18 +1,23 @@
 @import "tailwindcss";
 
 @theme {
-  --color-primary: #0a0e1a;
-  --color-secondary: #0d1220;
-  --color-accent: #111827;
-  --color-highlight: #2997ff;
   --color-brand: #2997ff;
   --color-brand-dark: #0077ed;
-  --color-surface: #f5f5f7;
-  --color-surface-dark: #e8e8ed;
   --color-apple-gray-1: #86868b;
   --color-apple-gray-2: #6e6e73;
   --color-apple-gray-3: #424245;
   --color-apple-gray-4: #1d1d1f;
+
+  /* Semantic tokens. These values are the light theme (home page). The dark
+     defaults used by every other page are set in the :root rule below. */
+  --color-ink: #0a1b57;
+  --color-body: #2c3f8f;
+  --color-surface: #eef2fb;
+  --color-line: #dfe6f7;
+  --color-primary: #1d4ed8;
+  --color-accent: #0cf387;
+  --color-accent-light: #8fffd5;
+  --color-accent-dark: #0ae47e;
 }
 
 html {
@@ -31,6 +36,34 @@ body {
 ::selection {
   background-color: #2997ff;
   color: white;
+}
+
+/* Dark defaults for the semantic tokens (every page except the home). */
+:root {
+  --color-ink: #ffffff;
+  --color-body: #86868b;
+  --color-surface: rgba(255, 255, 255, 0.08);
+  --color-line: rgba(255, 255, 255, 0.1);
+}
+
+/* Light theme. Wrap a page in an element with this class to switch tokens,
+   card style and typeface. Currently used by the home page. */
+.theme-light {
+  --color-ink: #0a1b57;
+  --color-body: #2c3f8f;
+  --color-surface: #eef2fb;
+  --color-line: #dfe6f7;
+  --color-primary: #1d4ed8;
+  --color-brand: #1d4ed8;
+  --color-brand-dark: #1a44bd;
+  font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--color-body);
+  background-color: #fafafa;
+}
+
+.theme-light ::selection {
+  background-color: #0cf387;
+  color: #0a1b57;
 }
 
 /* Initial states for scroll animations */
@@ -130,6 +163,58 @@ body {
 .glass-card-hover:hover {
   background: rgba(15, 30, 70, 0.5);
   border-color: rgba(41, 151, 255, 0.15);
+}
+
+/* Cards and buttons in the light theme */
+.theme-light .glass-card {
+  background: #ffffff;
+  border: 1px solid var(--color-line);
+  box-shadow: 0 1px 2px rgba(10, 27, 87, 0.04), 0 16px 40px -20px rgba(10, 27, 87, 0.18);
+}
+
+.theme-light .glass-card-hover:hover {
+  background: #ffffff;
+  border-color: rgba(29, 78, 216, 0.3);
+  box-shadow: 0 2px 4px rgba(10, 27, 87, 0.05), 0 24px 48px -20px rgba(10, 27, 87, 0.28);
+}
+
+.site-footer {
+  background: linear-gradient(180deg, #081020 0%, #060a14 100%);
+}
+
+.theme-light .site-footer {
+  background: #ffffff;
+}
+
+/* Coloured wash at the top of a light-theme card. Use together with .glass-card. */
+.tint-mint {
+  background: linear-gradient(180deg, #e4fbf0 0%, #ffffff 55%);
+}
+
+.tint-sky {
+  background: linear-gradient(180deg, #e7edfd 0%, #ffffff 55%);
+}
+
+/* Buttons: colours only. Size, radius and spacing come from the element's own utilities. */
+.btn-accent {
+  color: #0a1b57;
+  background-image: linear-gradient(135deg, #0cf387 50%, #8fffd5 100%);
+}
+
+.btn-accent:hover {
+  background-image: none;
+  background-color: #0ae47e;
+}
+
+.btn-secondary {
+  color: #0a1b57;
+  background-color: #ffffff;
+  border: 1px solid #ffffff;
+  box-shadow: 0 4px 20px rgba(29, 78, 216, 0.12), 0 2px 2px rgba(29, 78, 216, 0.06);
+}
+
+.btn-secondary:hover {
+  box-shadow: 0 0 10px rgba(29, 78, 216, 0.18);
 }
 
 /* --- Dynamic flow diagram --- */

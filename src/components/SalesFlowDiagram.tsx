@@ -22,8 +22,8 @@ function Node({
           <div className="text-xl leading-none mb-1" style={{ filter: 'saturate(1.2)' }}>
             {icon}
           </div>
-          <div className="text-gray-900 font-bold text-[13px] leading-tight">{label}</div>
-          <div className="text-gray-600 text-[10px] leading-tight mt-0.5">{sub}</div>
+          <div className="text-ink font-bold text-[13px] leading-tight">{label}</div>
+          <div className="text-body text-[10px] leading-tight mt-0.5">{sub}</div>
         </div>
       </foreignObject>
     </g>
@@ -41,13 +41,13 @@ export default function SalesFlowDiagram() {
 
       <div ref={ref} className="relative max-w-5xl mx-auto px-6">
         <div className="text-center mb-16">
-          <span className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} text-brand text-sm font-medium tracking-widest uppercase`}>
+          <span className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
             Cómo lo hacemos
           </span>
-          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${isVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mt-4 tracking-tight`}>
+          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${isVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-extrabold text-ink mt-4 tracking-tight`}>
             De la captación a la venta
           </h2>
-          <p className={`scroll-hidden scroll-hidden-delay-2 ${isVisible ? 'scroll-visible' : ''} text-xl text-gray-600 max-w-2xl mx-auto mt-6 leading-relaxed`}>
+          <p className={`scroll-hidden scroll-hidden-delay-2 ${isVisible ? 'scroll-visible' : ''} text-xl text-body max-w-2xl mx-auto mt-6 leading-relaxed`}>
             Un flujo continuo donde la IA convierte cada visita en una venta.
           </p>
         </div>
@@ -89,13 +89,13 @@ export default function SalesFlowDiagram() {
           </svg>
 
           <div className="flex flex-wrap items-center justify-center gap-3 mt-8 text-sm">
-            <div className="flex items-center gap-2 text-gray-600">
+            <div className="flex items-center gap-2 text-body">
               <span className="w-3 h-3 rounded-full bg-brand" /> Captación
             </div>
-            <div className="flex items-center gap-2 text-gray-600">
+            <div className="flex items-center gap-2 text-body">
               <span className="w-3 h-3 rounded-full bg-cyan-400" /> IA
             </div>
-            <div className="flex items-center gap-2 text-gray-600">
+            <div className="flex items-center gap-2 text-body">
               <span className="w-3 h-3 rounded-full bg-green-400" /> Venta
             </div>
           </div>

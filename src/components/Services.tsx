@@ -46,10 +46,10 @@ function ServiceItem({ service, index }: { service: typeof services[0]; index: n
           <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-brand/10 border border-brand/20 text-brand mb-6">
             {service.icon}
           </div>
-          <h3 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4 tracking-tight">
+          <h3 className="text-3xl sm:text-4xl font-extrabold text-ink mb-4 tracking-tight">
             {service.title}
           </h3>
-          <p className="text-lg text-gray-600 leading-relaxed max-w-lg">
+          <p className="text-lg text-body leading-relaxed max-w-lg">
             {service.description}
           </p>
         </div>
@@ -75,10 +75,10 @@ export default function Services() {
     <section id="servicios" className="py-32 relative" style={{background: 'linear-gradient(180deg, #ffffff 0%, #f5f7fa 50%, #ffffff 100%)'}}>
       <div className="max-w-6xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-20">
-          <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-medium tracking-widest uppercase`}>
+          <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
             Servicios
           </span>
-          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mt-4 mb-6 tracking-tight`}>
+          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-extrabold text-ink mt-4 mb-6 tracking-tight`}>
             Que hacemos
           </h2>
         </div>
