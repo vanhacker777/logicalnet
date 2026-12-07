@@ -38,13 +38,13 @@ function StatItem({ stat, isVisible, index }: { stat: typeof stats[0]; isVisible
 
   return (
     <div
-      className={`scroll-hidden flex flex-col items-center text-center px-6 py-8 glass-card rounded-2xl border border-white/5 hover:border-brand/20 transition-all duration-300 hover:scale-105`}
+      className={`scroll-hidden flex flex-col items-center text-center px-6 py-8 glass-card rounded-2xl border border-line hover:border-brand/20 transition-all duration-300 hover:scale-105`}
       style={{ transitionDelay: `${index * 0.1}s` }}
     >
-      <div className="text-4xl sm:text-5xl font-bold text-white mb-2">
+      <div className="text-4xl sm:text-5xl font-bold text-ink mb-2">
         {count}{stat.suffix}
       </div>
-      <div className="text-white/60 text-sm font-medium">{stat.label}</div>
+      <div className="text-body text-sm font-medium">{stat.label}</div>
     </div>
   );
 }
@@ -53,7 +53,7 @@ export default function StatsCounter() {
   const { ref, isVisible } = useScrollAnimation(0.2);
 
   return (
-    <section className="py-24 relative" style={{background: 'linear-gradient(180deg, #081020 0%, #0a1428 100%)'}}>
+    <section className="py-24 relative">
       <div ref={ref} className="max-w-5xl mx-auto px-6">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
           {stats.map((stat, i) => (

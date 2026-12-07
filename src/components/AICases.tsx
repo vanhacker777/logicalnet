@@ -41,11 +41,11 @@ function CaseItem({ item }: { item: typeof cases[0] }) {
         </div>
         <div className="lg:w-1/2 p-8 sm:p-12 flex flex-col justify-center">
           <div className="mb-6">
-            <span className="text-5xl sm:text-6xl font-bold text-white">{item.result}</span>
-            <span className="text-xl text-apple-gray-1 ml-2">{item.resultLabel}</span>
+            <span className="text-5xl sm:text-6xl font-bold text-ink">{item.result}</span>
+            <span className="text-xl text-body ml-2">{item.resultLabel}</span>
           </div>
-          <h3 className="text-2xl font-bold text-white mb-4">{item.title}</h3>
-          <p className="text-white/80 leading-relaxed text-lg">{item.description}</p>
+          <h3 className="text-2xl font-bold text-ink mb-4">{item.title}</h3>
+          <p className="text-body leading-relaxed text-lg">{item.description}</p>
         </div>
       </div>
     </div>
@@ -56,13 +56,13 @@ export default function AICases() {
   const { ref: titleRef, isVisible: titleVisible } = useScrollAnimation(0.2);
 
   return (
-    <section className="py-32 relative" style={{background: 'linear-gradient(180deg, #0c1830 0%, #101e38 50%, #0e1c35 100%)'}}>
+    <section className="py-32 relative">
       <div className="max-w-6xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-20">
-          <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-medium tracking-widest uppercase`}>
+          <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
             Resultados
           </span>
-          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-white mt-4 tracking-tight`}>
+          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mt-4 tracking-tight`}>
             Qué hablan
           </h2>
         </div>

@@ -34,11 +34,11 @@ export default function LeadCapture() {
     }
   };
 
-  const inputClass = "w-full bg-white border border-gray-200 rounded-xl px-4 py-3.5 text-gray-900 placeholder-gray-400 focus:outline-none focus:border-brand/50 focus:ring-2 focus:ring-brand/20 transition-all text-sm";
+  const inputClass = "w-full bg-white border border-gray-200 rounded-xl px-4 py-3.5 text-ink placeholder-gray-400 focus:outline-none focus:border-brand/50 focus:ring-2 focus:ring-brand/20 transition-all text-sm";
   const labelClass = "block text-gray-700 text-sm font-medium mb-2";
 
   return (
-    <section className="py-24 relative overflow-hidden" style={{background: 'linear-gradient(135deg, #0a1628 0%, #0e1c35 50%, #12243f 100%)'}}>
+    <section className="py-24 relative overflow-hidden">
       <div className="absolute inset-0">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand/10 rounded-full blur-[150px]" />
         <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-cyan-500/5 rounded-full blur-[120px]" />
@@ -48,13 +48,13 @@ export default function LeadCapture() {
         <div className="grid lg:grid-cols-2 gap-16 items-center">
           {/* Left - Copy */}
           <div className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''}`}>
-            <span className="text-brand text-sm font-medium tracking-widest uppercase">
+            <span className="text-brand text-sm font-bold tracking-widest uppercase">
               Diagnóstico gratuito
             </span>
-            <h2 className="text-4xl sm:text-5xl font-bold text-white mt-4 mb-6 tracking-tight leading-tight">
+            <h2 className="text-4xl sm:text-5xl font-bold text-ink mt-4 mb-6 tracking-tight leading-tight">
               ¿Cuánto podría ahorrarte la IA?
             </h2>
-            <p className="text-white/80 text-lg leading-relaxed mb-8">
+            <p className="text-body text-lg leading-relaxed mb-8">
               Analizamos tu empresa sin compromiso y te mostramos exactamente dónde la inteligencia artificial puede ahorrarte tiempo y dinero.
             </p>
 
@@ -71,12 +71,12 @@ export default function LeadCapture() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2.5} d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <span className="text-white/70 text-sm">{item.text}</span>
+                  <span className="text-body text-sm">{item.text}</span>
                 </div>
               ))}
             </div>
 
-            <div className="flex items-center gap-6 text-sm text-white/50">
+            <div className="flex items-center gap-6 text-sm text-body">
               <div className="flex items-center gap-2">
                 <svg className="w-4 h-4 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
                 Resposta en 24h
@@ -90,24 +90,24 @@ export default function LeadCapture() {
 
           {/* Right - Form */}
           <div className={`scroll-hidden scroll-hidden-delay-1 ${isVisible ? 'scroll-visible' : ''}`}>
-            <div className="glass-card rounded-3xl p-8 sm:p-10 border border-white/10">
+            <div className="glass-card rounded-3xl p-8 sm:p-10 border border-line">
               {status === 'sent' ? (
                 <div className="text-center py-8">
                   <div className="w-16 h-16 rounded-full bg-green-500/20 border border-green-500/30 flex items-center justify-center mx-auto mb-6">
-                    <svg className="w-8 h-8 text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <svg className="w-8 h-8 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                     </svg>
                   </div>
-                  <h3 className="text-xl font-bold text-white mb-2">¡Gracias!</h3>
-                  <p className="text-white/60 mb-6">Te contactaremos en menos de 24 horas con tu diagnóstico gratuito.</p>
+                  <h3 className="text-xl font-bold text-ink mb-2">¡Gracias!</h3>
+                  <p className="text-body mb-6">Te contactaremos en menos de 24 horas con tu diagnóstico gratuito.</p>
                   <button onClick={() => setStatus('idle')} className="text-brand hover:text-brand-dark text-sm font-medium transition-colors">
                     Enviar otra solicitud
                   </button>
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-5">
-                  <h3 className="text-xl font-bold text-white mb-1">Pide tu diagnóstico gratuito</h3>
-                  <p className="text-white/50 text-sm mb-6">Rellena el formulario y te llamamos.</p>
+                  <h3 className="text-xl font-bold text-ink mb-1">Pide tu diagnóstico gratuito</h3>
+                  <p className="text-body text-sm mb-6">Rellena el formulario y te llamamos.</p>
 
                   <div>
                     <label className={labelClass}>Nombre *</label>
@@ -133,12 +133,12 @@ export default function LeadCapture() {
                   <button
                     type="submit"
                     disabled={status === 'sending'}
-                    className="w-full bg-brand hover:bg-brand-dark text-white font-semibold py-4 rounded-full text-base transition-all duration-300 hover:shadow-lg hover:shadow-brand/25 disabled:opacity-50 disabled:cursor-not-allowed mt-2"
+                    className="w-full btn-accent font-semibold py-4 rounded-full text-base transition-all duration-300 hover:shadow-lg hover:shadow-accent/40 disabled:opacity-50 disabled:cursor-not-allowed mt-2"
                   >
                     {status === 'sending' ? 'Enviando...' : 'Quiero mi diagnóstico gratis'}
                   </button>
 
-                  <p className="text-white/30 text-xs text-center">
+                  <p className="text-body text-xs text-center">
                     Sin spam. Solo contactamos para darte tu diagnóstico.
                   </p>
                 </form>

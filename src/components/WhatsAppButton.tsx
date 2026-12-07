@@ -14,7 +14,7 @@ export default function WhatsAppButton() {
       href="https://wa.me/34601475239?text=Hola,%20me%20interesa%20vuestros%20servicios"
       target="_blank"
       rel="noopener noreferrer"
-      className={`fixed bottom-6 right-6 z-50 bg-[#25d366] hover:bg-[#20bd5a] text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-all duration-500 hover:scale-110 ${
+      className={`fixed bottom-6 right-6 z-50 btn-accent w-12 h-12 rounded-full flex items-center justify-center shadow-lg transition-all duration-500 hover:scale-110 ${
         visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4 pointer-events-none'
       }`}
       aria-label="Contactar por WhatsApp"

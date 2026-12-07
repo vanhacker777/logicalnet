@@ -33,8 +33,8 @@ function StepItem({ step }: { step: typeof steps[0] }) {
       </div>
       <div className="flex-1 glass-card-light rounded-2xl p-8 hover:border-brand/20 transition-all duration-300">
         <span className="md:hidden text-brand text-sm font-bold block mb-2">Paso {step.number}</span>
-        <h3 className="text-xl font-bold text-gray-900 mb-3">{step.title}</h3>
-        <p className="text-gray-600 leading-relaxed">{step.description}</p>
+        <h3 className="text-xl font-bold text-ink mb-3">{step.title}</h3>
+        <p className="text-body leading-relaxed">{step.description}</p>
       </div>
     </div>
   );
@@ -47,10 +47,10 @@ export default function Process() {
     <section className="py-32 relative" style={{background: 'linear-gradient(180deg, #f5f7fa 0%, #ffffff 50%, #f5f7fa 100%)'}}>
       <div className="max-w-6xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-20">
-          <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-medium tracking-widest uppercase`}>
+          <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
             Proceso
           </span>
-          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mt-4 tracking-tight`}>
+          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mt-4 tracking-tight`}>
             Cómo funciona
           </h2>
         </div>

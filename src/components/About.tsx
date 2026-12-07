@@ -9,19 +9,19 @@ export default function About() {
       <div className="max-w-6xl mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-20 items-center">
           <div ref={textRef}>
-            <span className={`scroll-hidden ${textVisible ? 'scroll-visible' : ''} text-brand text-sm font-medium tracking-widest uppercase`}>
+            <span className={`scroll-hidden ${textVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
               Sobre Nosotros
             </span>
-            <h2 className={`scroll-hidden scroll-hidden-delay-1 ${textVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl font-bold text-gray-900 mt-4 mb-8 tracking-tight`}>
+            <h2 className={`scroll-hidden scroll-hidden-delay-1 ${textVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl font-bold text-ink mt-4 mb-8 tracking-tight`}>
               Logical Net
             </h2>
-            <p className={`scroll-hidden scroll-hidden-delay-2 ${textVisible ? 'scroll-visible' : ''} text-xl text-gray-600 leading-relaxed mb-6`}>
-              Empresa dedicada a ofrecer <strong className="text-gray-900 font-semibold">soluciones de IT a PYMEs</strong>. Optimizamos procesos y mejoramos la experiencia del usuario.
+            <p className={`scroll-hidden scroll-hidden-delay-2 ${textVisible ? 'scroll-visible' : ''} text-xl text-body leading-relaxed mb-6`}>
+              Empresa dedicada a ofrecer <strong className="text-ink font-semibold">soluciones de IT a PYMEs</strong>. Optimizamos procesos y mejoramos la experiencia del usuario.
             </p>
-            <p className={`scroll-hidden scroll-hidden-delay-3 ${textVisible ? 'scroll-visible' : ''} text-lg text-gray-600 leading-relaxed mb-6`}>
+            <p className={`scroll-hidden scroll-hidden-delay-3 ${textVisible ? 'scroll-visible' : ''} text-lg text-body leading-relaxed mb-6`}>
               Nuestro equipo está formado por expertos apasionados por la tecnología. Trabajamos de la mano con nuestros clientes.
             </p>
-            <p className={`scroll-hidden scroll-hidden-delay-3 ${textVisible ? 'scroll-visible' : ''} text-lg text-gray-600 leading-relaxed`}>
+            <p className={`scroll-hidden scroll-hidden-delay-3 ${textVisible ? 'scroll-visible' : ''} text-lg text-body leading-relaxed`}>
               Fundada por <strong className="text-brand">Vicente Balseiro</strong>, con más de 20 años de experiencia.
             </p>
           </div>
@@ -38,12 +38,12 @@ export default function About() {
             </div>
             <div className="absolute -bottom-8 left-8 right-8 grid grid-cols-2 gap-4">
               <div className="glass-card-light rounded-2xl p-5 text-center">
-                <div className="text-3xl font-bold text-gray-900 mb-1">20+</div>
-                <div className="text-gray-600 text-sm">Años de experiencia</div>
+                <div className="text-3xl font-bold text-ink mb-1">20+</div>
+                <div className="text-body text-sm">Años de experiencia</div>
               </div>
               <div className="glass-card-light rounded-2xl p-5 text-center">
-                <div className="text-3xl font-bold text-gray-900 mb-1">100+</div>
-                <div className="text-gray-600 text-sm">Proyectos realizados</div>
+                <div className="text-3xl font-bold text-ink mb-1">100+</div>
+                <div className="text-body text-sm">Proyectos realizados</div>
               </div>
             </div>
           </div>

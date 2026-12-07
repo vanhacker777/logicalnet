@@ -30,13 +30,13 @@ export default function BeforeAfter() {
 
       <div ref={titleRef} className="relative max-w-6xl mx-auto px-6">
         <div className="text-center mb-20">
-          <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-medium tracking-widest uppercase`}>
+          <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
             Transformación
           </span>
-          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mt-4 tracking-tight`}>
+          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mt-4 tracking-tight`}>
             Antes vs Después de la IA
           </h2>
-          <p className={`scroll-hidden scroll-hidden-delay-2 ${titleVisible ? 'scroll-visible' : ''} text-gray-600 text-lg mt-6 max-w-2xl mx-auto`}>
+          <p className={`scroll-hidden scroll-hidden-delay-2 ${titleVisible ? 'scroll-visible' : ''} text-body text-lg mt-6 max-w-2xl mx-auto`}>
             Mira cómo cambia tu empresa cuando implementas inteligencia artificial.
           </p>
         </div>
@@ -64,8 +64,8 @@ function ComparisonRow({ item }: { item: typeof comparisons[0] }) {
           <div className="flex items-start gap-4">
             <span className="text-3xl">{item.before.icon}</span>
             <div>
-              <h3 className="text-gray-900 font-bold text-lg">{item.before.title}</h3>
-              <p className="text-gray-500 text-sm mt-1">{item.before.desc}</p>
+              <h3 className="text-ink font-bold text-lg">{item.before.title}</h3>
+              <p className="text-body/80 text-sm mt-1">{item.before.desc}</p>
             </div>
           </div>
         </div>
@@ -80,12 +80,12 @@ function ComparisonRow({ item }: { item: typeof comparisons[0] }) {
         {/* After */}
         <div className="glass-card-light rounded-2xl p-6 sm:p-8 border border-gray-200 bg-green-50 relative overflow-hidden">
           <div className="absolute top-0 left-0 w-full h-1 bg-green-500/30" />
-          <span className="text-green-400/60 text-xs font-medium uppercase tracking-widest mb-3 block">Después</span>
+          <span className="text-green-700 text-xs font-medium uppercase tracking-widest mb-3 block">Después</span>
           <div className="flex items-start gap-4">
             <span className="text-3xl">{item.after.icon}</span>
             <div>
-              <h3 className="text-gray-900 font-bold text-lg">{item.after.title}</h3>
-              <p className="text-gray-500 text-sm mt-1">{item.after.desc}</p>
+              <h3 className="text-ink font-bold text-lg">{item.after.title}</h3>
+              <p className="text-body/80 text-sm mt-1">{item.after.desc}</p>
             </div>
           </div>
         </div>

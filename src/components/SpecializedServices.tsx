@@ -44,11 +44,11 @@ function ServiceCard({ service }: { service: typeof services[0] }) {
 
   return (
     <div ref={ref} className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} glass-card rounded-2xl p-8 glass-card-hover transition-all duration-300 group`}>
-      <div className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-white/5 border border-white/10 text-brand mb-5 group-hover:bg-brand/10 transition-colors duration-300">
+      <div className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-surface border border-line text-brand mb-5 group-hover:bg-brand/10 transition-colors duration-300">
         {service.icon}
       </div>
-      <h3 className="text-lg font-bold text-white mb-2">{service.title}</h3>
-      <p className="text-white/80 text-sm leading-relaxed">{service.description}</p>
+      <h3 className="text-lg font-bold text-ink mb-2">{service.title}</h3>
+      <p className="text-body text-sm leading-relaxed">{service.description}</p>
     </div>
   );
 }
@@ -57,13 +57,13 @@ export default function SpecializedServices() {
   const { ref: titleRef, isVisible: titleVisible } = useScrollAnimation(0.2);
 
   return (
-    <section className="py-32 relative" style={{background: 'linear-gradient(180deg, #0c1830 0%, #101e38 50%, #0e1c35 100%)'}}>
+    <section className="py-32 relative">
       <div className="max-w-6xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-20">
-          <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-medium tracking-widest uppercase`}>
+          <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
             Más servicios
           </span>
-          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-white mt-4 tracking-tight`}>
+          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mt-4 tracking-tight`}>
             Todo en uno
           </h2>
         </div>

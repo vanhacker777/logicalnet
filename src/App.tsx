@@ -1,5 +1,4 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
-import Navbar from './components/Navbar';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import NavbarLight from './components/NavbarLight';
 import Hero from './components/Hero';
 import SalesFlowDiagram from './components/SalesFlowDiagram';
@@ -21,13 +20,11 @@ import FaqPage from './pages/FaqPage';
 import ContactoPage from './pages/ContactoPage';
 import NotFound from './pages/NotFound';
 
-// The home page uses the light theme; every other page keeps the dark theme.
+// The whole site uses the light theme and the floating header.
 function Shell() {
-  const isHome = useLocation().pathname === '/';
-
   return (
-    <div className={`min-h-screen ${isHome ? 'theme-light' : ''}`} style={{background: isHome ? '#fafafa' : '#080c18'}}>
-      {isHome ? <NavbarLight /> : <Navbar />}
+    <div className="min-h-screen theme-light" style={{background: '#fafafa'}}>
+      <NavbarLight />
       <Routes>
         <Route path="/" element={
           <>
