@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { useEffect } from 'react';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import NavbarLight from './components/NavbarLight';
 import Hero from './components/Hero';
 import SalesFlowDiagram from './components/SalesFlowDiagram';
@@ -20,8 +21,66 @@ import FaqPage from './pages/FaqPage';
 import ContactoPage from './pages/ContactoPage';
 import NotFound from './pages/NotFound';
 
+// Title, description and canonical address of each page. `scripts/prerender.mjs`
+// writes the same data into the static HTML of every route.
+export const pageMeta: Record<string, { title: string; description: string }> = {
+  '/': {
+    title: 'Logical Net - IA y Automatización para PYMEs | Aumenta tus Ventas',
+    description: 'Logical Net: IA, automatización y desarrollo web para PYMEs en España. Aumenta tus ventas y optimiza tu empresa. Diagnóstico gratuito al 601 475 239.',
+  },
+  '/soporte': {
+    title: 'Soporte informático para empresas | Logical Net',
+    description: 'Soporte IT remoto para empresas: servidores, NAS Synology, nube, correo y redes. Mantenimiento, reparación y departamento bilingüe. Diagnóstico gratuito al 601 475 239.',
+  },
+  '/servicios': {
+    title: 'IA, automatización y desarrollo web para empresas | Logical Net',
+    description: 'Automatización con IA, bots inteligentes, desarrollo web, marketing digital y software a medida para empresas. Solicita un diagnóstico gratuito.',
+  },
+  '/sobre-nosotros': {
+    title: 'Sobre Logical Net | Más de 20 años en IT para empresas',
+    description: 'Conoce a Logical Net: un equipo especializado en IA, desarrollo web y soporte IT para PYMEs, con más de 20 años de experiencia.',
+  },
+  '/faq': {
+    title: 'Preguntas frecuentes | Logical Net',
+    description: 'Resolvemos las dudas más habituales sobre nuestros servicios de IA, automatización, desarrollo web y soporte IT.',
+  },
+  '/contacto': {
+    title: 'Contacto | Logical Net',
+    description: 'Contacta con Logical Net: llama al 601 475 239, escríbenos por WhatsApp o envíanos el formulario. Diagnóstico gratuito y sin compromiso.',
+  },
+  '/portfolio': {
+    title: 'Portfolio de proyectos | Logical Net',
+    description: 'Proyectos de Logical Net: webs, aplicaciones y sistemas de gestión para empresas. Soluciones reales que transforman negocios.',
+  },
+  '/blog': {
+    title: 'Blog de IA, automatización y tecnología | Logical Net',
+    description: 'Artículos sobre inteligencia artificial, automatización, nube, ciberseguridad y desarrollo web para empresas.',
+  },
+};
+
+const defaultMeta = { title: 'Logical Net', description: 'IA, automatización, desarrollo web y soporte IT para empresas.' };
+
+function usePageMeta() {
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    const meta = pageMeta[pathname] ?? defaultMeta;
+    document.title = meta.title;
+    document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);
+    let canonical = document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement('link');
+      canonical.rel = 'canonical';
+      document.head.appendChild(canonical);
+    }
+    canonical.href = `https://logicalnet.es${pathname}`;
+  }, [pathname]);
+}
+
 // The whole site uses the light theme and the floating header.
-function Shell() {
+export function Shell() {
+  usePageMeta();
+
   return (
     <div className="min-h-screen theme-light" style={{background: '#fafafa'}}>
       <NavbarLight />
