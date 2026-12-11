@@ -1,105 +1,90 @@
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
-function Node({
-  x,
-  y,
-  label,
-  sub,
-  icon,
-  delay,
-}: {
-  x: number;
-  y: number;
-  label: string;
-  sub: string;
-  icon: string;
-  delay: string;
-}) {
-  return (
-    <g style={{ animationDelay: delay }} className="node-pulse">
-      <foreignObject x={x - 70} y={y - 38} width={140} height={100}>
-        <div className="glass-card-light rounded-2xl px-3 py-2 flex flex-col items-center text-center hover:border-brand/30 transition-colors duration-300">
-          <div className="text-xl leading-none mb-1" style={{ filter: 'saturate(1.2)' }}>
-            {icon}
-          </div>
-          <div className="text-ink font-bold text-[13px] leading-tight">{label}</div>
-          <div className="text-body text-[10px] leading-tight mt-0.5">{sub}</div>
-        </div>
-      </foreignObject>
-    </g>
-  );
-}
+const steps = [
+  {
+    title: 'Captación',
+    description: 'Atraemos clientes cualificados para tu negocio.',
+    tint: 'tint-sky',
+    icon: (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z" />
+      </svg>
+    ),
+  },
+  {
+    title: 'IA y automatización',
+    description: 'Atención y datos 24/7 para que ningún contacto se pierda.',
+    tint: 'tint-mint',
+    icon: (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M8.25 3v1.5M4.5 8.25H3m18 0h-1.5M4.5 12H3m18 0h-1.5m-15 3.75H3m18 0h-1.5M8.25 19.5V21M12 3v1.5m0 15V21m3.75-18v1.5m0 15V21m-9-1.5h10.5a2.25 2.25 0 002.25-2.25V6.75a2.25 2.25 0 00-2.25-2.25H6.75A2.25 2.25 0 004.5 6.75v10.5a2.25 2.25 0 002.25 2.25zm.75-12h9v9h-9v-9z" />
+      </svg>
+    ),
+  },
+  {
+    title: 'Operativa',
+    description: 'Tus procesos diarios, más rápidos y sin errores.',
+    tint: 'tint-sky',
+    icon: (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75" />
+      </svg>
+    ),
+  },
+  {
+    title: 'Cierre de venta',
+    description: 'Más ventas, con menos esfuerzo para tu equipo.',
+    tint: 'tint-mint',
+    icon: (
+      <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 18L9 11.25l4.306 4.307a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941" />
+      </svg>
+    ),
+  },
+];
 
 export default function SalesFlowDiagram() {
   const { ref, isVisible } = useScrollAnimation(0.1);
 
   return (
-    <section className="py-32 relative overflow-hidden" style={{background: 'linear-gradient(180deg, #f5f7fa 0%, #ffffff 50%, #f5f7fa 100%)'}}>
-      <div className="absolute inset-0">
-        <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-brand/5 rounded-full blur-[120px]" />
-      </div>
-
-      <div ref={ref} className="relative max-w-5xl mx-auto px-6">
-        <div className="text-center mb-16">
+    <section className="py-24 relative overflow-hidden bg-white">
+      <div className="max-w-6xl mx-auto px-6">
+        <div ref={ref} className="text-center mb-16">
           <span className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
-            Cómo lo hacemos
+            Cómo trabajamos
           </span>
-          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${isVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-extrabold text-ink mt-4 tracking-tight`}>
+          <h2 className={`scroll-hidden scroll-hidden-delay-1 ${isVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl font-extrabold text-ink mt-4 mb-6 tracking-tight`}>
             De la captación a la venta
           </h2>
-          <p className={`scroll-hidden scroll-hidden-delay-2 ${isVisible ? 'scroll-visible' : ''} text-xl text-body max-w-2xl mx-auto mt-6 leading-relaxed`}>
-            Un flujo continuo donde la IA convierte cada visita en una venta.
+          <p className={`scroll-hidden scroll-hidden-delay-2 ${isVisible ? 'scroll-visible' : ''} text-xl text-body max-w-2xl mx-auto leading-relaxed`}>
+            Un flujo continuo en el que la IA convierte cada contacto en una oportunidad de venta.
           </p>
         </div>
 
-        <div className={`scroll-scale ${isVisible ? 'scroll-visible' : ''} relative`}>
-          <svg viewBox="0 0 900 340" className="w-full h-auto" style={{ minHeight: '340px' }}>
-            <defs>
-              <linearGradient id="lineGrad" x1="0" y1="0" x2="1" y2="0">
-                <stop offset="0%" stopColor="#2997ff" />
-                <stop offset="50%" stopColor="#06b6d4" />
-                <stop offset="100%" stopColor="#22c55e" />
-              </linearGradient>
-              <filter id="glow">
-                <feGaussianBlur stdDeviation="4" result="blur" />
-                <feMerge>
-                  <feMergeNode in="blur" />
-                  <feMergeNode in="SourceGraphic" />
-                </feMerge>
-              </filter>
-            </defs>
-
-            <Node x={90} y={100} icon="🧲" label="Captación" sub="Atraemos clientes" delay="0.2s" />
-            <Node x={300} y={100} icon="🤖" label="IA & Automatización" sub="Datos y atención 24/7" delay="0.4s" />
-            <Node x={510} y={170} icon="⚙️" label="Operativa" sub="Procesos optimizados" delay="0.6s" />
-            <Node x={720} y={100} icon="💸" label="Cierre de venta" sub="Más ingresos" delay="0.8s" />
-
-            <line x1={160} y1={100} x2={230} y2={100} stroke="url(#lineGrad)" strokeWidth={2} className="flow-line-animated" />
-            <circle cx={195} cy={100} r={4} fill="#2997ff" filter="url(#glow)"><animate attributeName="cx" values="162;228;162" dur="2s" repeatCount="indefinite" /></circle>
-
-            <line x1={370} y1={100} x2={510} y2={165} stroke="url(#lineGrad)" strokeWidth={2} className="flow-line-animated" />
-            <circle cx={440} cy={132} r={4} fill="#06b6d4" filter="url(#glow)"><animate attributeName="cx" values="372;508;372" dur="2.5s" repeatCount="indefinite" /><animate attributeName="cy" values="100;165;100" dur="2.5s" repeatCount="indefinite" /></circle>
-
-            <line x1={580} y1={170} x2={650} y2={105} stroke="url(#lineGrad)" strokeWidth={2} className="flow-line-animated" />
-            <circle cx={615} cy={139} r={4} fill="#22c55e" filter="url(#glow)"><animate attributeName="cx" values="582;648;582" dur="2.2s" repeatCount="indefinite" /><animate attributeName="cy" values="170;105;170" dur="2.2s" repeatCount="indefinite" /></circle>
-
-            <path d="M 720 165 C 760 240, 120 240, 90 160" fill="none" stroke="#22c55e" strokeOpacity="0.5" strokeWidth={1.5} strokeDasharray="4 6" className="flow-line-animated">
-              <animate attributeName="stroke-opacity" values="0.3;0.8;0.3" dur="3s" repeatCount="indefinite" />
-            </path>
-          </svg>
-
-          <div className="flex flex-wrap items-center justify-center gap-3 mt-8 text-sm">
-            <div className="flex items-center gap-2 text-body">
-              <span className="w-3 h-3 rounded-full bg-brand" /> Captación
-            </div>
-            <div className="flex items-center gap-2 text-body">
-              <span className="w-3 h-3 rounded-full bg-cyan-400" /> IA
-            </div>
-            <div className="flex items-center gap-2 text-body">
-              <span className="w-3 h-3 rounded-full bg-green-400" /> Venta
-            </div>
-          </div>
-        </div>
+        <ol className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {steps.map((step, i) => (
+            <li
+              key={step.title}
+              className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} glass-card ${step.tint} rounded-3xl p-7 relative`}
+              style={{ transitionDelay: `${0.2 + i * 0.12}s` }}
+            >
+              <div className="flex items-center justify-between mb-8">
+                <div className="w-12 h-12 rounded-2xl bg-white shadow-sm text-brand flex items-center justify-center">
+                  {step.icon}
+                </div>
+                <span className="text-sm font-extrabold text-brand tracking-widest">0{i + 1}</span>
+              </div>
+              <h3 className="text-xl font-extrabold text-ink mb-2">{step.title}</h3>
+              <p className="text-body text-sm leading-relaxed">{step.description}</p>
+              {i < steps.length - 1 && (
+                <svg className="hidden lg:block absolute -right-5 top-1/2 -translate-y-1/2 w-10 h-10 text-brand z-10" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="11" fill="white" stroke="none" />
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" />
+                </svg>
+              )}
+            </li>
+          ))}
+        </ol>
       </div>
     </section>
   );
