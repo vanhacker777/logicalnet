@@ -69,6 +69,8 @@ function usePageMeta() {
   const { pathname } = useLocation();
 
   useEffect(() => {
+    // A new page must start at the top; "instant" overrides the page's smooth scrolling.
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
     const meta = pageMeta[pathname] ?? defaultMeta;
     document.title = meta.title;
     document.querySelector('meta[name="description"]')?.setAttribute('content', meta.description);
