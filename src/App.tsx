@@ -20,6 +20,8 @@ import SobreNosotros from './pages/SobreNosotros';
 import FaqPage from './pages/FaqPage';
 import ContactoPage from './pages/ContactoPage';
 import NotFound from './pages/NotFound';
+import ServicioSoporte from './pages/ServicioSoporte';
+import { serviciosSoporte } from './data/soporte';
 
 // Title, description and canonical address of each page. `scripts/prerender.mjs`
 // writes the same data into the static HTML of every route.
@@ -30,7 +32,7 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   },
   '/soporte': {
     title: 'Soporte informático para empresas | Logical Net',
-    description: 'Soporte IT remoto para empresas: servidores, NAS Synology, nube, correo y redes. Mantenimiento, reparación y departamento bilingüe. Diagnóstico gratuito al 601 475 239.',
+    description: 'Soporte informático para empresas de la Comunidad de Madrid: servidores, NAS Synology, nube, correo y redes. Por horas, con bono de horas o contrato mensual. Llama al 601 475 239.',
   },
   '/servicios': {
     title: 'IA, automatización y desarrollo web para empresas | Logical Net',
@@ -56,6 +58,9 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
     title: 'Blog de IA, automatización y tecnología | Logical Net',
     description: 'Artículos sobre inteligencia artificial, automatización, nube, ciberseguridad y desarrollo web para empresas.',
   },
+  ...Object.fromEntries(
+    serviciosSoporte.map((s) => [`/soporte/${s.slug}`, { title: s.metaTitle, description: s.metaDescription }]),
+  ),
 };
 
 const defaultMeta = { title: 'Logical Net', description: 'IA, automatización, desarrollo web y soporte IT para empresas.' };
@@ -96,6 +101,7 @@ export function Shell() {
         } />
         <Route path="/servicios" element={<Servicios />} />
         <Route path="/soporte" element={<Soporte />} />
+        <Route path="/soporte/:slug" element={<ServicioSoporte />} />
         <Route path="/sobre-nosotros" element={<SobreNosotros />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contacto" element={<ContactoPage />} />

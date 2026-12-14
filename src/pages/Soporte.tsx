@@ -2,16 +2,9 @@ import { Link } from 'react-router-dom';
 import RemoteSupport from '../components/RemoteSupport';
 import CtaBanner from '../components/CtaBanner';
 import PageHero from '../components/PageHero';
+import { Contratacion, Zona } from './ServicioSoporte';
+import { serviciosSoporte } from '../data/soporte';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
-
-const services = [
-  { title: 'Servidores en la nube', text: 'Puesta en marcha, migración y gestión de servidores en la nube para que tu empresa no dependa de una máquina física.', tint: 'tint-sky' },
-  { title: 'Servidores físicos', text: 'Instalación, mantenimiento y reparación de servidores en tu propia oficina.', tint: 'tint-mint' },
-  { title: 'NAS y Synology', text: 'Configuración y mantenimiento de discos de red Synology: permisos y almacenamiento centralizado para tu equipo.', tint: 'tint-sky' },
-  { title: 'Correo en la nube', text: 'Correo corporativo con tu dominio, compartido entre ordenadores y móviles, sin perder mensajes antiguos.', tint: 'tint-mint' },
-  { title: 'Redes e infraestructura IT', text: 'Revisión y ordenación de tu red, conexiones y equipos para que todo funcione junto y sin cortes.', tint: 'tint-mint' },
-  { title: 'Mantenimiento y averías', text: 'Revisión periódica para evitar problemas y resolución rápida cuando algo falla.', tint: 'tint-sky' },
-];
 
 const steps = [
   { title: 'Revisamos', text: 'Analizamos tus equipos, servidores y redes para saber qué tienes y qué necesita atención.' },
@@ -51,7 +44,7 @@ export default function Soporte() {
       <PageHero
         eyebrow="Soporte IT"
         title={<>Soporte informático <span className="text-primary">para tu empresa</span></>}
-        description="Mantenemos a punto tus servidores, NAS, correo y redes, y resolvemos las averías sin parar tu actividad. Atención remota y un equipo bilingüe."
+        description="Mantenemos a punto tus servidores, NAS, correo y redes, y resolvemos las averías sin parar tu actividad. Atendemos a empresas de toda la Comunidad de Madrid."
       >
         <div className="flex flex-wrap items-center justify-center gap-4 mt-10">
           <a href="tel:+34601475239" className="btn-accent px-8 py-3.5 rounded-full text-base font-bold transition-all duration-300 hover:shadow-lg hover:shadow-accent/40 inline-flex items-center gap-2">
@@ -67,19 +60,32 @@ export default function Soporte() {
       <div className="bg-white">
         <Section id="servicios-soporte" eyebrow="Qué cuidamos" title="Todo lo que tu empresa necesita para funcionar">
           <ul ref={ref} className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {services.map((item, i) => (
+            {serviciosSoporte.map((item, i) => (
               <li
-                key={item.title}
-                className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} glass-card ${item.tint} rounded-3xl p-7`}
+                key={item.slug}
+                className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} glass-card ${i % 2 === 0 ? 'tint-sky' : 'tint-mint'} rounded-3xl p-7`}
                 style={{ transitionDelay: `${0.1 * i}s` }}
               >
-                <h3 className="text-lg font-extrabold text-ink mb-2">{item.title}</h3>
-                <p className="text-body text-sm leading-relaxed">{item.text}</p>
+                <h3 className="text-lg font-extrabold text-ink mb-2">
+                  <Link to={`/soporte/${item.slug}`} className="hover:text-brand transition-colors">{item.title}</Link>
+                </h3>
+                <p className="text-body text-sm leading-relaxed">{item.description}</p>
               </li>
             ))}
           </ul>
+          <p className="text-center text-sm text-body mt-8">Pulsa sobre un servicio para ver en detalle qué incluye.</p>
         </Section>
       </div>
+
+      <section className="py-16">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <span className="text-brand text-sm font-bold tracking-widest uppercase">Zona de servicio</span>
+          <h2 className="text-3xl sm:text-4xl font-extrabold text-ink mt-3 mb-6 tracking-tight">Soporte informático en la Comunidad de Madrid</h2>
+          <Zona />
+        </div>
+      </section>
+
+      <Contratacion />
 
       <Section eyebrow="Cómo trabajamos" title="Tres pasos, sin complicarte">
         <ol className="grid sm:grid-cols-3 gap-6">
