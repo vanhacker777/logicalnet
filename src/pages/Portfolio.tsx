@@ -34,26 +34,12 @@ export default function Portfolio() {
               className="glass-card rounded-2xl overflow-hidden glass-card-hover transition-all duration-300 group block hover:scale-[1.01] border border-line hover:border-brand/20"
             >
               <div className="relative h-44 overflow-hidden">
-                {project.image ? (
-                  <>
-                    <img
-                      src={project.image}
-                      alt={project.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      loading="lazy"
-                    />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/35 to-transparent" />
-                  </>
-                ) : (
-                  <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient}`}>
-                    <div className="absolute inset-0 flex items-center justify-center">
-                      <svg className="w-10 h-10 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3.6 9h16.8M3.6 15h16.8M12 3c2.5 2.5 2.5 15.5 0 18-2.5-2.5-2.5-15.5 0-18z" />
-                      </svg>
-                    </div>
-                  </div>
-                )}
+                <img
+                  src={project.image ?? '/img-placeholder.svg'}
+                  alt={project.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  loading="lazy"
+                />
                 {project.highlight && (
                   <span className="absolute top-4 left-4 bg-amber-500/90 text-white text-xs px-2.5 py-0.5 rounded-full font-medium">
                     Destacado

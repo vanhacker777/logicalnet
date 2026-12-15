@@ -46,11 +46,9 @@ export default function PortfolioDetail() {
           </a>
         )}
 
-        {project.image && (
-          <div className="relative rounded-3xl overflow-hidden mt-8 mb-12">
-            <img src={project.image} alt={project.title} className="w-full h-64 sm:h-80 lg:h-96 object-cover" loading="lazy" />
-          </div>
-        )}
+        <div className="relative rounded-3xl overflow-hidden mt-8 mb-12">
+          <img src={project.image ?? '/img-placeholder.svg'} alt={project.title} className="w-full h-64 sm:h-80 lg:h-96 object-cover" loading="lazy" />
+        </div>
 
         <p className="text-body text-xl leading-relaxed mb-12">{project.description}</p>
 
