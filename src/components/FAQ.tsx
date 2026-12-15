@@ -34,6 +34,18 @@ const faqs = [
     q: '¿Cuánto tarda un proyecto?',
     a: 'Depende de la complejidad. Una automatización sencilla puede estar lista en 1-2 semanas. Un desarrollo web o app puede tardar 1-3 meses. Siempre te damos plazos claros.',
   },
+  {
+    q: '¿Ofrecéis mantenimiento informático con cuota mensual?',
+    a: 'Sí. Además de trabajar por horas, tenemos bono de horas y contrato mensual para que cuidemos de tus sistemas de forma continuada.',
+  },
+  {
+    q: '¿Atendéis también a autónomos y particulares?',
+    a: 'Sí. Atendemos a empresas, autónomos y usuarios que necesitan ayuda con sus equipos, servidores o su red.',
+  },
+  {
+    q: '¿Puedo empezar con un proyecto pequeño y ampliarlo después?',
+    a: 'Sí. Empezamos por lo que necesitas ahora y, si te funciona, ampliamos poco a poco. No hace falta un contrato para empezar.',
+  },
 ];
 
 function FAQItem({ faq, isOpen, toggle }: { faq: typeof faqs[0]; isOpen: boolean; toggle: () => void }) {
@@ -68,6 +80,7 @@ export default function FAQ() {
   const { ref: listRef, isVisible: listVisible } = useScrollAnimation(0.1);
 
   return (
+    <>
     <section id="faq" className="py-32 relative" style={{background: 'linear-gradient(180deg, #f5f7fa 0%, #ffffff 50%, #f5f7fa 100%)'}}>
       <div className="max-w-3xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-16">
@@ -98,5 +111,12 @@ export default function FAQ() {
         </p>
       </div>
     </section>
+
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((item) => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })),
+    }) }} />
+    </>
   );
 }

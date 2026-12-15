@@ -31,22 +31,34 @@ export default function Blog() {
             <Link
               key={post.slug}
               to={`/blog/${post.slug}`}
-              className="block glass-card rounded-2xl p-8 glass-card-hover transition-all duration-300 hover:scale-[1.01] border border-line hover:border-brand/20"
+              className="group block glass-card rounded-2xl overflow-hidden glass-card-hover transition-all duration-300 hover:scale-[1.01] border border-line hover:border-brand/20"
             >
-              <div className="flex flex-wrap items-center gap-3 mb-4">
-                <span className="text-brand text-xs font-medium bg-brand/10 px-3 py-1 rounded-full">
-                  {post.category}
-                </span>
-                <span className="text-body text-xs">{post.date}</span>
-                <span className="text-body text-xs">• {post.readTime} lectura</span>
-              </div>
-              <h2 className="text-xl sm:text-2xl font-bold text-ink mb-3">{post.title}</h2>
-              <p className="text-body leading-relaxed">{post.excerpt}</p>
-              <div className="mt-6 flex items-center gap-2 text-brand text-sm font-medium group-hover:gap-3 transition-all">
-                Leer más
-                <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                </svg>
+              <div className="flex flex-col sm:flex-row">
+                <div className="sm:w-56 shrink-0 relative overflow-hidden">
+                  <img
+                    src={post.image}
+                    alt={post.title}
+                    className="w-full h-44 sm:h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    loading="lazy"
+                  />
+                </div>
+                <div className="p-8">
+                  <div className="flex flex-wrap items-center gap-3 mb-4">
+                    <span className="text-brand text-xs font-medium bg-brand/10 px-3 py-1 rounded-full">
+                      {post.category}
+                    </span>
+                    <span className="text-body text-xs">{post.date}</span>
+                    <span className="text-body text-xs">• {post.readTime} lectura</span>
+                  </div>
+                  <h2 className="text-xl sm:text-2xl font-bold text-ink mb-3">{post.title}</h2>
+                  <p className="text-body leading-relaxed">{post.excerpt}</p>
+                  <div className="mt-6 flex items-center gap-2 text-brand text-sm font-medium group-hover:gap-3 transition-all">
+                    Leer más
+                    <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                    </svg>
+                  </div>
+                </div>
               </div>
             </Link>
           ))}

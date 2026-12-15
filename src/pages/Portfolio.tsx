@@ -31,34 +31,52 @@ export default function Portfolio() {
             <Link
               key={index}
               to={`/portfolio/${project.title.toLowerCase().replace(/[^a-z]/g, '')}`}
-              className={`glass-card rounded-2xl p-8 glass-card-hover transition-all duration-300 group block hover:scale-[1.01] border border-line hover:border-brand/20 ${
-                (project as any).highlight ? 'ring-1 ring-amber-500/30 sm:col-span-2 lg:col-span-1' : ''
-              }`}
+              className="glass-card rounded-2xl overflow-hidden glass-card-hover transition-all duration-300 group block hover:scale-[1.01] border border-line hover:border-brand/20"
             >
-              <div className="flex items-center gap-3 mb-6">
-                <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${project.gradient} border ${project.border} flex items-center justify-center`}>
-                  <svg className="w-6 h-6 text-body" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
-                  </svg>
-                </div>
-                {(project as any).highlight && (
-                  <span className="bg-amber-500/15 border border-amber-500/25 text-amber-400 text-xs px-2.5 py-0.5 rounded-full font-medium">
+              <div className="relative h-44 overflow-hidden">
+                {project.image ? (
+                  <>
+                    <img
+                      src={project.image}
+                      alt={project.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      loading="lazy"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/35 to-transparent" />
+                  </>
+                ) : (
+                  <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient}`}>
+                    <div className="absolute inset-0 flex items-center justify-center">
+                      <svg className="w-10 h-10 text-white/60" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3.6 9h16.8M3.6 15h16.8M12 3c2.5 2.5 2.5 15.5 0 18-2.5-2.5-2.5-15.5 0-18z" />
+                      </svg>
+                    </div>
+                  </div>
+                )}
+                {project.highlight && (
+                  <span className="absolute top-4 left-4 bg-amber-500/90 text-white text-xs px-2.5 py-0.5 rounded-full font-medium">
                     Destacado
                   </span>
                 )}
               </div>
-              <span className="text-body text-sm">{project.url}</span>
-              <h3 className="text-xl font-bold text-ink mt-1 mb-2">{project.title}</h3>
-              <p className="text-body text-sm leading-relaxed mb-4">{project.description}</p>
-              {(project as any).tags && (
+              <div className="p-8">
+                <div className="flex items-center gap-2 text-xs text-body mb-3">
+                  <span>{project.sector}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>{project.date.slice(0, 4)}</span>
+                </div>
+                {project.url && <span className="text-body text-sm">{project.url}</span>}
+                <h3 className="text-xl font-bold text-ink mt-1 mb-2">{project.title}</h3>
+                <p className="text-body text-sm leading-relaxed mb-4">{project.description}</p>
                 <div className="flex flex-wrap gap-2">
-                  {(project as any).tags.map((tag: string) => (
+                  {project.tags.map((tag) => (
                     <span key={tag} className="text-xs bg-surface border border-line text-body px-2.5 py-1 rounded-full">
                       {tag}
                     </span>
                   ))}
                 </div>
-              )}
+              </div>
             </Link>
           ))}
         </div>

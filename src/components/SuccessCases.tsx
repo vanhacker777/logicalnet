@@ -1,32 +1,27 @@
+import { Link } from 'react-router-dom';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
+import { projects, type Project } from './Projects';
 
-const successCases = [
-  {
-    company: 'TechSolutions',
-    description: 'Sistema de gestión que redujo el tiempo de entrega en un 30%.',
-    metric: '-30%',
-    metricLabel: 'tiempo de entrega',
-    image: '/img-ai-brain.jpg',
-  },
-  {
-    company: 'FinTech Innovators',
-    description: 'App personalizada que aumentó usuarios en un 50% en seis meses.',
-    metric: '+50%',
-    metricLabel: 'usuarios',
-    image: '/img-cybersecurity.jpg',
-  },
-];
+type Destacado = Project & {
+  resultados: NonNullable<Project['resultados']>;
+  image: string;
+};
 
-function CaseItem({ item }: { item: typeof successCases[0] }) {
-  const { ref, isVisible } = useScrollAnimation(0.2);
+function CaseItem({ project }: { project: Destacado }) {
+  const { ref, isVisible } = useScrollAnimation<HTMLAnchorElement>(0.2);
+  const metric = project.resultados[0];
 
   return (
-    <div ref={ref} className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} glass-card rounded-3xl overflow-hidden glass-card-hover transition-all duration-500 group`}>
+    <Link
+      ref={ref}
+      to={`/portfolio/${project.title.toLowerCase().replace(/[^a-z]/g, '')}`}
+      className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} glass-card rounded-3xl overflow-hidden glass-card-hover transition-all duration-500 group block`}
+    >
       <div className="flex flex-col lg:flex-row">
         <div className="lg:w-2/5 relative overflow-hidden">
           <img
-            src={item.image}
-            alt={item.company}
+            src={project.image}
+            alt={project.title}
             className="w-full h-56 lg:h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
             loading="lazy"
           />
@@ -34,19 +29,20 @@ function CaseItem({ item }: { item: typeof successCases[0] }) {
         </div>
         <div className="flex-1 p-8 sm:p-12 flex flex-col justify-center">
           <div className="mb-4">
-            <span className="text-4xl sm:text-5xl font-bold text-ink">{item.metric}</span>
-            <span className="text-lg text-body ml-2">{item.metricLabel}</span>
+            <span className="text-4xl sm:text-5xl font-bold text-ink">{metric.metric}</span>
+            <span className="text-lg text-body ml-2">{metric.label}</span>
           </div>
-          <h3 className="text-2xl font-bold text-ink mb-3">{item.company}</h3>
-          <p className="text-body leading-relaxed text-lg">{item.description}</p>
+          <h3 className="text-2xl font-bold text-ink mb-3">{project.title}</h3>
+          <p className="text-body leading-relaxed text-lg">{project.description}</p>
         </div>
       </div>
-    </div>
+    </Link>
   );
 }
 
 export default function SuccessCases() {
   const { ref: titleRef, isVisible: titleVisible } = useScrollAnimation(0.2);
+  const destacados = projects.filter((p): p is Destacado => Boolean(p.resultados?.length) && Boolean(p.image));
 
   return (
     <section className="py-32 relative">
@@ -61,8 +57,8 @@ export default function SuccessCases() {
         </div>
 
         <div className="space-y-6">
-          {successCases.map((item, index) => (
-            <CaseItem key={index} item={item} />
+          {destacados.map((project) => (
+            <CaseItem key={project.title} project={project} />
           ))}
         </div>
       </div>

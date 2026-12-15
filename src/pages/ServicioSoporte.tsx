@@ -89,6 +89,23 @@ export default function ServicioSoporte() {
         </div>
       </section>
 
+      <section className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-6">
+          <div className="text-center mb-12">
+            <span className="text-brand text-sm font-bold tracking-widest uppercase">Problemas que resolvemos</span>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-ink mt-3 tracking-tight">Señales de que lo necesitas</h2>
+          </div>
+          <ul className="grid sm:grid-cols-3 gap-6">
+            {servicio.problemas.map((p) => (
+              <li key={p} className="glass-card tint-mint rounded-2xl p-6 flex gap-3 text-ink font-semibold">
+                <svg className="w-6 h-6 text-brand shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" /></svg>
+                {p}
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
       <Contratacion />
 
       <section className="py-16">

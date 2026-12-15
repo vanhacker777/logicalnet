@@ -40,13 +40,21 @@ export default function BlogArticle() {
           {post.title}
         </h1>
 
+        <div className="relative rounded-3xl overflow-hidden mb-8">
+          <img src={post.image} alt={post.title} className="w-full h-56 sm:h-80 object-cover" loading="lazy" />
+        </div>
+
         <p className="text-body text-lg leading-relaxed mb-12">
           {post.excerpt}
         </p>
 
         <div className="space-y-6">
           {post.content.map((paragraph, i) => (
-            <p key={i} className="text-body leading-relaxed text-lg" dangerouslySetInnerHTML={{__html: paragraph.replace(/\*\*(.*?)\*\*/g, '<strong class="text-ink font-semibold">$1</strong>')}} />
+            <p key={i} className="text-body leading-relaxed text-lg" dangerouslySetInnerHTML={{
+              __html: paragraph
+                .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" class="text-brand hover:underline font-semibold">$1</a>')
+                .replace(/\*\*(.*?)\*\*/g, '<strong class="text-ink font-semibold">$1</strong>'),
+            }} />
           ))}
         </div>
 

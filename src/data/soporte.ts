@@ -6,6 +6,7 @@ export type ServicioSoporte = {
   description: string;
   includes: string[];
   who: string;
+  problemas: string[];
   faqs: { q: string; a: string }[];
 };
 
@@ -24,9 +25,15 @@ export const serviciosSoporte: ServicioSoporte[] = [
       'Acceso a tus sistemas desde la oficina o desde fuera',
     ],
     who: 'Empresas de la Comunidad de Madrid que quieren dejar de depender de un servidor en la oficina, o que ya trabajan en la nube y necesitan alguien que lo mantenga.',
+    problemas: [
+      'Dependes de un servidor que está en la oficina y temes que falle',
+      'Tu equipo no puede acceder a los datos desde fuera de la oficina',
+      'Quieres dejar de pagar por un servidor físico que ya se queda corto',
+    ],
     faqs: [
       { q: '¿Tengo que cambiarlo todo de golpe?', a: 'No. Revisamos lo que tienes y te proponemos migrarlo paso a paso, para que tu empresa no se quede sin servicio durante el proceso.' },
       { q: '¿Podéis encargaros de un servidor que ya tenemos en la nube?', a: 'Sí. Revisamos en qué estado está y nos encargamos de su mantenimiento a partir de ahí.' },
+      { q: '¿Y si prefiero seguir con un servidor físico?', a: 'También lo mantenemos. Te explicamos las diferencias entre un servidor en la nube y uno físico, y tú decides qué te conviene más.' },
     ],
   },
   {
@@ -42,9 +49,15 @@ export const serviciosSoporte: ServicioSoporte[] = [
       'Actualizaciones y revisión periódica',
     ],
     who: 'Empresas que prefieren tener el servidor en sus propias instalaciones.',
+    problemas: [
+      'El servidor de la oficina se reinicia o falla sin avisar',
+      'Nadie mantiene el servidor y los equipos se quedan desactualizados',
+      'Necesitas un servidor en tus instalaciones, pero no sabes por dónde empezar',
+    ],
     faqs: [
       { q: '¿Vais a nuestra oficina?', a: 'Sí. Trabajamos en toda la Comunidad de Madrid, en el centro y en el extrarradio. Cuando el trabajo no exige estar delante del equipo, lo resolvemos de forma remota.' },
       { q: '¿Qué pasa si el servidor se avería?', a: 'Lo revisamos, te explicamos qué tiene y qué cuesta arreglarlo, y lo dejamos funcionando lo antes posible.' },
+      { q: '¿Cuánto se tarda en instalar un servidor?', a: 'Depende de tu empresa, pero normalmente lo dejamos funcionando en unos días, con todo configurado y probado.' },
     ],
   },
   {
@@ -60,9 +73,15 @@ export const serviciosSoporte: ServicioSoporte[] = [
       'Mantenimiento para que el almacenamiento no falle',
     ],
     who: 'Empresas que quieren guardar sus archivos en un sitio propio, en lugar de depender de cada ordenador.',
+    problemas: [
+      'Cada empleado guarda los archivos en su propio ordenador',
+      'No sabes quién puede ver o editar cada carpeta',
+      'No puedes acceder a los archivos de la empresa desde casa',
+    ],
     faqs: [
       { q: 'Ya tenemos un NAS, ¿podéis revisarlo?', a: 'Sí. Revisamos su configuración y su estado, y te proponemos qué conviene ajustar.' },
       { q: '¿Podemos abrir los archivos desde casa?', a: 'Sí. Configuramos el acceso desde fuera para que cada persona entre solo en lo que le corresponde.' },
+      { q: '¿Podemos ampliarlo cuando crezca el equipo?', a: 'Sí. Preparamos el NAS para que puedas añadir más discos y usuarios sin empezar de cero.' },
     ],
   },
   {
@@ -78,9 +97,15 @@ export const serviciosSoporte: ServicioSoporte[] = [
       'Altas, bajas y cambios de cuentas de empleado',
     ],
     who: 'Empresas que todavía usan cuentas de correo personales o que quieren un correo profesional y ordenado.',
+    problemas: [
+      'Usas cuentas de correo personales para el trabajo',
+      'Tus mensajes están repartidos en varios dispositivos',
+      'Alguien se va de la empresa y su correo se queda sin gestionar',
+    ],
     faqs: [
       { q: '¿Perdemos los correos antiguos?', a: 'No. Migramos los mensajes que ya tienes para que conserves todo el historial.' },
       { q: '¿Funciona en el móvil?', a: 'Sí. Lo configuramos en los ordenadores y en los móviles de tu equipo.' },
+      { q: '¿Qué pasa con el correo cuando un empleado se va?', a: 'Lo gestionamos por ti: redirigimos o archivamos su cuenta para que no pierdas ningún mensaje.' },
     ],
   },
   {
@@ -96,9 +121,15 @@ export const serviciosSoporte: ServicioSoporte[] = [
       'Detección de cortes y fallos de conexión',
     ],
     who: 'Empresas con cortes de conexión, zonas sin cobertura o un cuadro de red desordenado.',
+    problemas: [
+      'El WiFi no llega a toda la oficina o se cae a menudo',
+      'El cuadro de red está desordenado y no sabes qué cable va a dónde',
+      'Hay cortes de conexión que frenan el trabajo del equipo',
+    ],
     faqs: [
       { q: '¿Hay que tirar cables nuevos?', a: 'No siempre. Primero revisamos lo que hay y te proponemos la solución más sencilla.' },
       { q: '¿Podéis llevar el WiFi a más plantas u oficinas?', a: 'Sí. Preparamos la red para que llegue donde la necesitas.' },
+      { q: '¿Hacéis también el mantenimiento de la red?', a: 'Sí. Revisamos la red de forma periódica para evitar cortes y que todo siga funcionando.' },
     ],
   },
   {
@@ -114,9 +145,15 @@ export const serviciosSoporte: ServicioSoporte[] = [
       'Un teléfono al que llamar cuando algo falla',
     ],
     who: 'Empresas que no tienen personal informático propio y necesitan a alguien que se ocupe de ello.',
+    problemas: [
+      'No tienes a quién llamar cuando un equipo falla',
+      'Los ordenadores van lentos y nadie los mantiene',
+      'Pierdes tiempo resolviendo problemas técnicos en lugar de trabajar',
+    ],
     faqs: [
       { q: '¿Cómo se contrata?', a: 'De tres formas: por horas, con un bono de horas o con un contrato mensual. Para empezar te recomendamos el bono de horas.' },
       { q: '¿Qué hacemos si algo falla?', a: 'Nos llamas o nos escribes, revisamos la incidencia y te decimos qué pasa y cómo lo vamos a resolver.' },
+      { q: '¿Qué diferencia hay entre bono de horas y contrato mensual?', a: 'El bono es un paquete de horas para usar cuando las necesites; el contrato es una cuota fija con atención continuada. Te ayudamos a elegir.' },
     ],
   },
 ];

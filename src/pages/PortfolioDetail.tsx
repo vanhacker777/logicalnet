@@ -19,7 +19,7 @@ export default function PortfolioDetail() {
   }
 
   return (
-    <section className="pt-32 pb-20 min-h-screen">
+    <article className="pt-32 pb-20">
       <div className="max-w-4xl mx-auto px-6">
         <Link to="/portfolio" className="inline-flex items-center gap-2 text-brand text-sm mb-8 hover:gap-3 transition-all">
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -28,47 +28,67 @@ export default function PortfolioDetail() {
           Volver al portfolio
         </Link>
 
-        <div className="flex items-center gap-4 mb-8">
-          <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${project.gradient} border ${project.border} flex items-center justify-center`}>
-            <svg className="w-8 h-8 text-body" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582m15.686 0A11.953 11.953 0 0112 10.5c-2.998 0-5.74-1.1-7.843-2.918m15.686 0A8.959 8.959 0 0121 12c0 .778-.099 1.533-.284 2.253m0 0A17.919 17.919 0 0112 16.5c-3.162 0-6.133-.815-8.716-2.247m0 0A9.015 9.015 0 013 12c0-1.605.42-3.113 1.157-4.418" />
-            </svg>
-          </div>
-          <div>
-            <h1 className="text-3xl sm:text-4xl font-bold text-ink">{project.title}</h1>
-            <span className="text-body text-sm">{project.url}</span>
-          </div>
+        <div className="flex flex-wrap items-center gap-3 mb-6">
+          <span className="text-brand text-xs font-medium bg-brand/10 px-3 py-1 rounded-full">{project.sector}</span>
+          <span className="text-body text-xs">{project.date.slice(0, 4)}</span>
         </div>
 
-        <p className="text-body text-xl leading-relaxed mb-12">
-          {project.description}
-        </p>
+        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-ink tracking-tight mb-3">{project.title}</h1>
+        {project.url && (
+          <a
+            href={`https://${project.url}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-body hover:text-brand transition-colors inline-flex items-center gap-1.5"
+          >
+            {project.url}
+            <svg className="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" /></svg>
+          </a>
+        )}
 
-        {(project as any).tags && (
-          <div className="flex flex-wrap gap-3 mb-12">
-            {(project as any).tags.map((tag: string) => (
-              <span key={tag} className="text-sm bg-surface border border-line text-body px-4 py-2 rounded-full">
-                {tag}
-              </span>
-            ))}
+        {project.image && (
+          <div className="relative rounded-3xl overflow-hidden mt-8 mb-12">
+            <img src={project.image} alt={project.title} className="w-full h-64 sm:h-80 lg:h-96 object-cover" loading="lazy" />
           </div>
         )}
 
-        <div className="glass-card rounded-2xl p-8 border border-line mb-12">
-          <h2 className="text-xl font-bold text-ink mb-4">Sobre el proyecto</h2>
-          <p className="text-body leading-relaxed mb-6">
-            {project.description} Este proyecto fue desarrollado por Logical Net con tecnologías modernas y un enfoque en la experiencia del usuario.
-          </p>
-          <div className="grid sm:grid-cols-2 gap-6">
-            <div className="bg-surface rounded-xl p-5 border border-line">
-              <span className="text-brand text-sm font-medium">Cliente</span>
-              <p className="text-ink mt-1">{project.title}</p>
-            </div>
-            <div className="bg-surface rounded-xl p-5 border border-line">
-              <span className="text-brand text-sm font-medium">Servicio</span>
-              <p className="text-ink mt-1">Desarrollo Web</p>
-            </div>
+        <p className="text-body text-xl leading-relaxed mb-12">{project.description}</p>
+
+        {(project.reto || project.solucion) && (
+          <div className="grid sm:grid-cols-2 gap-6 mb-12">
+            {project.reto && (
+              <div className="glass-card tint-sky rounded-3xl p-8">
+                <h2 className="text-xl font-bold text-ink mb-4">El reto</h2>
+                <p className="text-body leading-relaxed">{project.reto}</p>
+              </div>
+            )}
+            {project.solucion && (
+              <div className="glass-card rounded-3xl p-8">
+                <h2 className="text-xl font-bold text-ink mb-4">La solución</h2>
+                <p className="text-body leading-relaxed">{project.solucion}</p>
+              </div>
+            )}
           </div>
+        )}
+
+        {project.resultados && project.resultados.length > 0 && (
+          <>
+            <h2 className="text-2xl font-bold text-ink mb-6">Resultados</h2>
+            <div className="grid sm:grid-cols-2 gap-6 mb-12">
+              {project.resultados.map((r) => (
+                <div key={r.label} className="glass-card rounded-2xl p-8 border border-line">
+                  <span className="text-4xl font-extrabold text-ink block mb-1">{r.metric}</span>
+                  <span className="text-body">{r.label}</span>
+                </div>
+              ))}
+            </div>
+          </>
+        )}
+
+        <div className="flex flex-wrap gap-3 mb-12">
+          {project.tags.map((tag) => (
+            <span key={tag} className="text-sm bg-surface border border-line text-body px-4 py-2 rounded-full">{tag}</span>
+          ))}
         </div>
 
         <div className="glass-card rounded-2xl p-8 text-center border border-line">
@@ -93,6 +113,6 @@ export default function PortfolioDetail() {
           </div>
         </div>
       </div>
-    </section>
+    </article>
   );
 }

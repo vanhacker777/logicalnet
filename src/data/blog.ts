@@ -5,10 +5,56 @@ export interface BlogPost {
   date: string;
   category: string;
   readTime: string;
+  image: string;
   content: string[];
 }
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'soporte-informatico-madrid',
+    title: 'Soporte informático para empresas en Madrid: qué incluye y cuánto cuesta',
+    excerpt: 'Qué cubre un servicio de soporte informático, cuánto cuesta de media y cómo elegir la modalidad que mejor encaja con tu empresa.',
+    date: '2026-12-02',
+    category: 'Soporte IT',
+    readTime: '6 min',
+    image: '/img-tech.jpg',
+    content: [
+      'Contratar un [soporte informático](/soporte) deja de ser una opción cuando los equipos son parte del trabajo diario. La duda no es si lo necesitas, sino qué incluye y cuánto cuesta.',
+      'Un servicio completo cubre servidores, NAS, correo, redes y el mantenimiento de los equipos. En Logical Net lo ofrecemos por horas, con bono de horas o con contrato mensual, para que pagues solo por lo que usas.',
+      '¿Cuánto cuesta? Depende del tamaño de la empresa y de lo que haya que mantener. Lo importante es tener un precio claro desde el principio, sin gastos ocultos. Te damos un presupuesto cerrado antes de empezar.',
+      'Si tu empresa está en la Comunidad de Madrid y no tienes un técnico propio, empieza por un [diagnóstico gratuito](/contacto). Revisamos lo que tienes y te decimos qué conviene cuidar primero.',
+    ],
+  },
+  {
+    slug: 'nas-synology-o-nube',
+    title: 'NAS Synology o nube: dónde guardar los archivos de tu empresa',
+    excerpt: 'Un NAS Synology y un servidor en la nube cumplen funciones distintas. Te ayudamos a decidir cuál encaja con tu forma de trabajar.',
+    date: '2026-11-18',
+    category: 'Soporte IT',
+    readTime: '5 min',
+    image: '/img-analytics.jpg',
+    content: [
+      '¿Guardas los archivos en cada ordenador y nadie sabe cuál es la versión buena? Tanto un [NAS Synology](/soporte/nas-synology) como un [servidor en la nube](/soporte/servidores-nube) ponen orden, pero de formas distintas.',
+      'Un NAS es un disco de red en tu oficina: rápido, tuyo y con un coste fijo. La nube te libera del hardware y te permite acceder desde cualquier sitio. Muchas empresas combinan ambos.',
+      'La clave está en los permisos y las copias de seguridad. Con una buena configuración, cada persona ve solo lo que le corresponde y los datos quedan protegidos aunque falle un disco.',
+      'Si no tienes claro por dónde empezar, nosotros revisamos tu caso y te recomendamos la opción más sencilla. [Pide un presupuesto](/contacto) y lo vemos juntos.',
+    ],
+  },
+  {
+    slug: 'elegir-proveedor-soporte-madrid',
+    title: 'Cómo elegir un proveedor de soporte informático en Madrid',
+    excerpt: 'Qué mirar antes de contratar un proveedor de soporte informático: experiencia, tiempo de respuesta, precios claros y atención cercana.',
+    date: '2026-11-05',
+    category: 'Soporte IT',
+    readTime: '5 min',
+    image: '/img-office.jpg',
+    content: [
+      'Elegir un proveedor de [soporte informático](/soporte) no es solo comparar precios. Es elegir a quién llamarás cuando un servidor se caiga o el correo deje de funcionar.',
+      'Fíjate en tres cosas: que tenga experiencia con empresas como la tuya, que responda rápido y que trabaje de forma remota siempre que sea posible, para no parar tu actividad.',
+      'Los precios deben ser claros. Desconfía de quien no te da un presupuesto por adelantado o esconde costes. En Logical Net trabajamos por horas, con bono o con contrato mensual, y siempre te explicamos qué cuesta cada cosa.',
+      'Si buscas un equipo de confianza en la Comunidad de Madrid, llámanos al 601 475 239 o [pide un diagnóstico gratuito](/contacto). Te contamos cómo podemos ayudarte, sin compromiso.',
+    ],
+  },
   {
     slug: 'ia-aumenta-ventas-pymes',
     title: 'Cómo la IA puede aumentar las ventas de tu PYME en un 40%',
@@ -16,6 +62,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-07-15',
     category: 'IA & Automatización',
     readTime: '5 min',
+    image: '/img-ai-brain.jpg',
     content: [
       'La inteligencia artificial ya no es exclusiva de las grandes corporaciones. Hoy, cualquier PYME puede aprovecharla para automatizar procesos, mejorar la atención al cliente y, sobre todo, vender más.',
       '¿Cómo funciona en la práctica? Un chatbot con IA puede atender a tus clientes 24/7, cualificar leads mientras duermes y enviar un resumen a tu equipo por la mañana. Una automatización de email puede enviar ofertas personalizadas basadas en el comportamiento del usuario.',
@@ -30,6 +77,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-06-28',
     category: 'Soporte IT',
     readTime: '4 min',
+    image: '/img-datacenter.jpg',
     content: [
       'Muchas PYMEs aún dependen de servidores físicos en la oficina. ¿El problema? Costes de mantenimiento altos, riesgo de fallos y limitaciones de acceso remoto.',
       'La nube no es solo una moda: es una necesidad. Con una migración bien planificada, tu empresa puede reducir costes de infraestructura hasta un 50%, mejorar la seguridad de datos y permitir que tu equipo trabaje desde cualquier lugar.',
@@ -44,6 +92,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-06-10',
     category: 'IA & Automatización',
     readTime: '6 min',
+    image: '/img-automation.jpg',
     content: [
       '¿Tu equipo pasa horas en tareas que no aportan valor? Seguro que hay al menos 5 procesos que se pueden automatizar de inmediato.',
       '1. **Gestión de leads**: Un CRM automatizado puede calificar y asignar leads automáticamente. 2. **Email marketing**: Secuencias personalizadas que se disparan según el comportamiento del usuario. 3. **Facturación**: Generación automática de facturas y recordatorios de pago.',
@@ -58,6 +107,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-05-22',
     category: 'Soporte IT',
     readTime: '5 min',
+    image: '/img-cybersecurity.jpg',
     content: [
       'El 43% de los ciberataques van dirigidos a PYMEs. Si crees que tu empresa es demasiado pequeña para ser objetivo, estás equivocado.',
       'Las 5 amenazas más comunes: phishing (emails falsos), ransomware (secuestro de datos), contraseñas débiles, falta de copias de seguridad y dispositivos sin actualizar.',
@@ -72,6 +122,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-05-05',
     category: 'Desarrollo Web',
     readTime: '4 min',
+    image: '/img-coding.jpg',
     content: [
       'Una web profesional no tiene por qué tardar meses. Con la metodología ágil, puedes tener tu nueva web funcionando en 2 semanas.',
       'El secreto está en dividir el proyecto en sprints de 1-2 semanas. Cada sprint entrega algo funcional: primero el diseño, luego el contenido, después las funcionalidades clave.',
