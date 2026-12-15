@@ -23,7 +23,7 @@ export default function BeforeAfter() {
   const { ref: titleRef, isVisible: titleVisible } = useScrollAnimation(0.2);
 
   return (
-    <section className="py-32 relative overflow-hidden" style={{background: 'linear-gradient(180deg, #ffffff 0%, #f5f7fa 50%, #ffffff 100%)'}}>
+    <section className="py-32 relative overflow-hidden" style={{background: 'linear-gradient(180deg, #0a1120 0%, #05070d 100%)'}}>
       <div className="absolute inset-0">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-brand/5 rounded-full blur-[150px]" />
       </div>

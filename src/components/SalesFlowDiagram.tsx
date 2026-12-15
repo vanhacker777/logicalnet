@@ -47,7 +47,7 @@ export default function SalesFlowDiagram() {
   const { ref, isVisible } = useScrollAnimation(0.1);
 
   return (
-    <section className="py-24 relative overflow-hidden bg-white">
+    <section className="py-24 relative overflow-hidden section-band">
       <div className="max-w-6xl mx-auto px-6">
         <div ref={ref} className="text-center mb-16">
           <span className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
@@ -69,7 +69,7 @@ export default function SalesFlowDiagram() {
               style={{ transitionDelay: `${0.2 + i * 0.12}s` }}
             >
               <div className="flex items-center justify-between mb-8">
-                <div className="w-12 h-12 rounded-2xl bg-white shadow-sm text-brand flex items-center justify-center">
+                <div className="w-12 h-12 rounded-2xl bg-surface text-brand flex items-center justify-center">
                   {step.icon}
                 </div>
                 <span className="text-sm font-extrabold text-brand tracking-widest">0{i + 1}</span>

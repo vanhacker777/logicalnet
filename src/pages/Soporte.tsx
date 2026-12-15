@@ -57,7 +57,7 @@ export default function Soporte() {
         </div>
       </PageHero>
 
-      <div className="bg-white">
+      <div className="section-band">
         <Section id="servicios-soporte" eyebrow="Qué cuidamos" title="Todo lo que tu empresa necesita para funcionar">
           <ul ref={ref} className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {serviciosSoporte.map((item, i) => (
@@ -99,7 +99,7 @@ export default function Soporte() {
         </ol>
       </Section>
 
-      <div className="bg-white">
+      <div className="section-band">
         <RemoteSupport />
       </div>
 
@@ -114,7 +114,7 @@ export default function Soporte() {
         </ul>
       </Section>
 
-      <div className="bg-white">
+      <div className="section-band">
         <section className="py-16">
           <div className="max-w-3xl mx-auto px-6">
             <div className="text-center mb-10">

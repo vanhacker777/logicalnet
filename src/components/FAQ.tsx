@@ -81,7 +81,7 @@ export default function FAQ() {
 
   return (
     <>
-    <section id="faq" className="py-32 relative" style={{background: 'linear-gradient(180deg, #f5f7fa 0%, #ffffff 50%, #f5f7fa 100%)'}}>
+    <section id="faq" className="py-32 relative" style={{background: 'linear-gradient(180deg, #05070d 0%, #0a1120 100%)'}}>
       <div className="max-w-3xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-16">
           <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>

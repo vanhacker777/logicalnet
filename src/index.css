@@ -254,3 +254,97 @@ body {
 .node-float {
   animation: float-y 4s ease-in-out infinite;
 }
+
+/* Dark theme for the service pages. Wrap a page in an element with this class
+   to make it dark and stand out from the light pages. */
+.theme-dark {
+  --color-ink: #ffffff;
+  --color-body: #9aa6c4;
+  --color-surface: rgba(255, 255, 255, 0.06);
+  --color-line: rgba(255, 255, 255, 0.12);
+  --color-primary: #2997ff;
+  --color-brand: #2997ff;
+  --color-brand-dark: #0077ed;
+  --color-accent: #0cf387;
+  --color-accent-light: #8fffd5;
+  color: var(--color-body);
+  background-color: #05070d;
+  font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.theme-dark ::selection {
+  background-color: #2997ff;
+  color: #ffffff;
+}
+
+.theme-dark .glass-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04), 0 24px 60px -30px rgba(0, 0, 0, 0.7);
+}
+
+.theme-dark .glass-card-hover:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(41, 151, 255, 0.35);
+}
+
+.theme-dark .tint-mint {
+  background: linear-gradient(180deg, rgba(12, 243, 135, 0.08) 0%, rgba(255, 255, 255, 0.02) 60%);
+}
+
+.theme-dark .tint-sky {
+  background: linear-gradient(180deg, rgba(41, 151, 255, 0.1) 0%, rgba(255, 255, 255, 0.02) 60%);
+}
+
+/* Alternating full-width section band: white on light pages, a subtle
+   lighter band on dark pages. Use instead of `bg-white` on sections. */
+.section-band {
+  background-color: #ffffff;
+}
+
+.theme-dark .section-band {
+  background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Adapt the light-only utilities used across components to the dark theme. */
+.theme-dark .glass-card-light {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04), 0 24px 60px -30px rgba(0, 0, 0, 0.7);
+}
+
+.theme-dark .bg-gray-100 {
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+.theme-dark .bg-gray-200 {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.theme-dark .border-gray-200 {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+
+.theme-dark .border-gray-300 {
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.theme-dark .text-gray-400 {
+  color: #9aa6c4;
+}
+
+.theme-dark .text-gray-700 {
+  color: #dbe2f0;
+}
+
+.theme-dark .bg-red-50 {
+  background-color: rgba(239, 68, 68, 0.1);
+}
+
+.theme-dark .bg-green-50 {
+  background-color: rgba(16, 185, 129, 0.1);
+}
+
+.theme-dark .hover\:bg-gray-100:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}

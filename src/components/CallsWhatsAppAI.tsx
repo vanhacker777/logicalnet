@@ -59,7 +59,7 @@ export default function CallsWhatsAppAI() {
   const { ref, isVisible } = useScrollAnimation(0.2);
 
   return (
-    <section className="py-32 relative overflow-hidden" style={{background: 'linear-gradient(180deg, #f3f6fd 0%, #fafafa 100%)'}}>
+    <section className="py-32 relative overflow-hidden" style={{background: 'linear-gradient(180deg, #0a1120 0%, #05070d 100%)'}}>
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-brand/10 rounded-full blur-[150px]" />
         <div className="absolute bottom-0 left-0 w-[400px] h-[400px] bg-emerald-500/10 rounded-full blur-[150px]" />

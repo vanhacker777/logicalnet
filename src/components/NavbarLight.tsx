@@ -12,12 +12,16 @@ const soporteResumen: Record<string, string> = {
 };
 
 const serviciosGenerales = [
-  { label: 'IA y automatización', text: 'Procesos y agentes que venden por ti' },
-  { label: 'Desarrollo web', text: 'Webs rápidas y a medida' },
-  { label: 'Marketing digital', text: 'Infraestructura IT y presencia online' },
-  { label: 'SEO y Google Ads', text: 'Campañas que generan resultados' },
-  { label: 'Software a medida', text: 'Apps y paneles de gestión' },
-  { label: 'Diseño web', text: 'Páginas que convierten visitas en ventas' },
+  { label: 'IA y automatización', slug: 'ia-automatizacion', text: 'Procesos y agentes que venden por ti' },
+  { label: 'Llamadas con IA', slug: 'llamadas-ia', text: 'Contesta y agenda por teléfono' },
+  { label: 'WhatsApp con IA', slug: 'whatsapp-ia', text: 'Responde y hace seguimiento' },
+  { label: 'Agentes autónomos', slug: 'agentes-autonomos', text: 'Ejecutan tareas por ti' },
+  { label: 'Desarrollo web', slug: 'desarrollo-web', text: 'Webs rápidas y a medida' },
+  { label: 'Diseño web', slug: 'diseno-web', text: 'Tu marca, bien presentada' },
+  { label: 'Marketing digital', slug: 'marketing-digital', text: 'Capta y convierte clientes' },
+  { label: 'SEO y Google Ads', slug: 'seo-google-ads', text: 'Aparece donde te buscan' },
+  { label: 'Software a medida', slug: 'software-a-medida', text: 'Apps y paneles de gestión' },
+  { label: 'Ciberseguridad', slug: 'ciberseguridad', text: 'Protege tus datos' },
 ];
 
 const empresaLinks = [
@@ -84,9 +88,9 @@ export default function NavbarLight() {
 
   return (
     <header className="fixed top-4 inset-x-0 z-50 px-4" onMouseLeave={() => setMenu(null)}>
-      <nav className="mx-auto max-w-6xl h-16 rounded-full bg-white/95 backdrop-blur-xl border border-line shadow-[0_8px_30px_rgba(10,27,87,0.10)] pl-5 pr-2 flex items-center justify-between gap-4">
+      <nav className="mx-auto max-w-6xl h-16 rounded-full bg-[#0a1120]/90 backdrop-blur-xl border border-white/10 shadow-[0_8px_30px_rgba(0,0,0,0.45)] pl-5 pr-2 flex items-center justify-between gap-4">
         <Link to="/" className="flex items-center shrink-0" onClick={close}>
-          <img src="/logo.png" alt="Logical Net" className="h-9 w-auto" />
+          <img src="/logo.png" alt="Logical Net" className="h-9 w-auto brightness-0 invert" />
         </Link>
 
         {isDesktop && (
@@ -149,7 +153,7 @@ export default function NavbarLight() {
       </nav>
 
       {isDesktop && menu === 'soporte' && (
-        <div className="mx-auto max-w-6xl mt-2 rounded-3xl bg-white border border-line shadow-[0_24px_60px_rgba(10,27,87,0.18)] p-6 grid grid-cols-[1.35fr_1fr] gap-6">
+        <div className="mx-auto max-w-6xl mt-2 rounded-3xl bg-[#0a1120] border border-white/10 shadow-[0_24px_60px_rgba(0,0,0,0.5)] p-6 grid grid-cols-[1.35fr_1fr] gap-6">
           <div>
             <MenuTitle>Soporte IT</MenuTitle>
             <ul>
@@ -168,12 +172,12 @@ export default function NavbarLight() {
       )}
 
       {isDesktop && menu === 'servicios' && (
-        <div className="mx-auto max-w-6xl mt-2 rounded-3xl bg-white border border-line shadow-[0_24px_60px_rgba(10,27,87,0.18)] p-6 grid grid-cols-[1.35fr_1fr] gap-6">
+        <div className="mx-auto max-w-6xl mt-2 rounded-3xl bg-[#0a1120] border border-white/10 shadow-[0_24px_60px_rgba(0,0,0,0.5)] p-6 grid grid-cols-[1.35fr_1fr] gap-6">
           <div>
             <MenuTitle>Servicios</MenuTitle>
             <ul className="grid grid-cols-2 gap-x-4">
               {serviciosGenerales.map((s) => (
-                <li key={s.label}><MenuLink to="/servicios" label={s.label} text={s.text} /></li>
+                <li key={s.slug}><MenuLink to={`/servicios/${s.slug}`} label={s.label} text={s.text} /></li>
               ))}
             </ul>
             <Link to="/servicios" onClick={close} className="inline-block text-brand text-sm font-bold px-2.5 mt-2 hover:underline">Ver todos los servicios →</Link>
@@ -188,7 +192,7 @@ export default function NavbarLight() {
 
       {isDesktop && menu === 'empresa' && (
         <div className="mx-auto max-w-6xl mt-2 flex justify-end">
-          <div className="w-80 rounded-3xl bg-white border border-line shadow-[0_24px_60px_rgba(10,27,87,0.18)] p-4">
+          <div className="w-80 rounded-3xl bg-[#0a1120] border border-white/10 shadow-[0_24px_60px_rgba(0,0,0,0.5)] p-4">
             <MenuTitle>Empresa</MenuTitle>
             <ul>
               {empresaLinks.map((l) => (
@@ -200,7 +204,7 @@ export default function NavbarLight() {
       )}
 
       {mobileOpen && !isDesktop && (
-        <div className="mx-auto max-w-6xl mt-2 rounded-3xl bg-white border border-line shadow-[0_20px_50px_rgba(10,27,87,0.15)] p-4 max-h-[75vh] overflow-y-auto">
+        <div className="mx-auto max-w-6xl mt-2 rounded-3xl bg-[#0a1120] border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.5)] p-4 max-h-[75vh] overflow-y-auto">
           <MenuTitle>Soporte IT</MenuTitle>
           <ul className="mb-3">
             {serviciosSoporte.map((s) => (
@@ -212,8 +216,8 @@ export default function NavbarLight() {
           <MenuTitle>Servicios</MenuTitle>
           <ul className="mb-3">
             {serviciosGenerales.map((s) => (
-              <li key={s.label} className="border-b border-line last:border-b-0">
-                <Link to="/servicios" onClick={close} className="block py-3 text-base font-bold text-ink hover:text-brand transition-colors">{s.label}</Link>
+              <li key={s.slug} className="border-b border-line last:border-b-0">
+                <Link to={`/servicios/${s.slug}`} onClick={close} className="block py-3 text-base font-bold text-ink hover:text-brand transition-colors">{s.label}</Link>
               </li>
             ))}
           </ul>

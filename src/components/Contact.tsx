@@ -52,11 +52,11 @@ export default function Contact() {
     }
   };
 
-  const inputClass = "w-full bg-white border border-gray-200 rounded-xl px-4 py-3 text-ink placeholder-gray-400 focus:outline-none focus:border-brand/50 focus:ring-1 focus:ring-brand/50 transition-all text-sm";
+  const inputClass = "w-full bg-surface border border-line rounded-xl px-4 py-3 text-ink placeholder:text-body/60 focus:outline-none focus:border-brand/50 focus:ring-1 focus:ring-brand/50 transition-all text-sm";
   const labelClass = "block text-body text-sm mb-2";
 
   return (
-    <section id="contacto" className="py-32 relative" style={{background: 'linear-gradient(180deg, #ffffff 0%, #f5f7fa 50%, #ffffff 100%)'}}>
+    <section id="contacto" className="py-32 relative" style={{background: 'linear-gradient(180deg, #0a1120 0%, #05070d 100%)'}}>
       <div className="max-w-3xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-16">
           <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
@@ -137,11 +137,11 @@ export default function Contact() {
                 <div>
                   <label className={labelClass}>Asunto *</label>
                   <select name="asunto" value={formData.asunto} onChange={handleChange} required className={inputClass}>
-                    <option value="" className="bg-white">Selecciona</option>
-                    <option value="ia" className="bg-white">IA & Automatización</option>
-                    <option value="web" className="bg-white">Desarrollo Web</option>
-                    <option value="soporte" className="bg-white">Soporte IT</option>
-                    <option value="otro" className="bg-white">Otro</option>
+                    <option value="" className="bg-[#0a1120]">Selecciona</option>
+                    <option value="ia" className="bg-[#0a1120]">IA & Automatización</option>
+                    <option value="web" className="bg-[#0a1120]">Desarrollo Web</option>
+                    <option value="soporte" className="bg-[#0a1120]">Soporte IT</option>
+                    <option value="otro" className="bg-[#0a1120]">Otro</option>
                   </select>
                 </div>
                 <div>

@@ -20,7 +20,7 @@ export default function PageHero({ eyebrow, title, description, children }: Prop
       </div>
 
       <div ref={ref} className="relative max-w-5xl mx-auto px-6 text-center">
-        <span className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} inline-flex items-center gap-2 bg-white border border-line rounded-full px-4 py-1.5 mb-6 shadow-sm`}>
+        <span className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} inline-flex items-center gap-2 bg-white/[0.06] border border-white/10 rounded-full px-4 py-1.5 mb-6`}>
           <span className="w-2 h-2 bg-accent rounded-full" />
           <span className="text-brand text-xs font-bold tracking-widest uppercase">{eyebrow}</span>
         </span>

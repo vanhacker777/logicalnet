@@ -15,7 +15,7 @@ export function Zona() {
 
 export function Contratacion({ id }: { id?: string }) {
   return (
-    <section id={id} className="py-16 bg-white">
+    <section id={id} className="py-16 section-band">
       <div className="max-w-6xl mx-auto px-6">
         <div className="text-center mb-12">
           <span className="text-brand text-sm font-bold tracking-widest uppercase">Formas de contratación</span>
@@ -52,7 +52,7 @@ export default function ServicioSoporte() {
   const otros = serviciosSoporte.filter((s) => s.slug !== servicio.slug);
 
   return (
-    <>
+    <div className="theme-dark min-h-screen">
       <PageHero eyebrow="Soporte IT" title={servicio.title} description={servicio.description}>
         <div className="flex flex-wrap items-center justify-center gap-4 mt-10">
           <a href="tel:+34601475239" className="btn-accent px-8 py-3.5 rounded-full text-base font-bold transition-all duration-300 hover:shadow-lg hover:shadow-accent/40 inline-flex items-center gap-2">
@@ -89,7 +89,7 @@ export default function ServicioSoporte() {
         </div>
       </section>
 
-      <section className="py-16 bg-white">
+      <section className="py-16 section-band">
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-12">
             <span className="text-brand text-sm font-bold tracking-widest uppercase">Problemas que resolvemos</span>
@@ -128,7 +128,7 @@ export default function ServicioSoporte() {
         </div>
       </section>
 
-      <div className="bg-white">
+      <div className="section-band">
         <section className="py-16">
           <div className="max-w-6xl mx-auto px-6">
             <h2 className="text-2xl font-extrabold text-ink mb-8 text-center">Otros servicios de soporte</h2>
@@ -152,6 +152,6 @@ export default function ServicioSoporte() {
         '@type': 'FAQPage',
         mainEntity: servicio.faqs.map((item) => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })),
       }) }} />
-    </>
+    </div>
   );
 }

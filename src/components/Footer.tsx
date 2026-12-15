@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
           <div className="sm:col-span-2 lg:col-span-2">
             <div className="mb-4">
-              <img src="/logo.png" alt="Logical Net" className="h-10 w-auto" />
+              <img src="/logo.png" alt="Logical Net" className="h-10 w-auto brightness-0 invert" />
             </div>
             <p className="text-body leading-relaxed mb-6 max-w-sm text-sm">
               Empresa de IT dedicada a PYMEs. Soluciones innovadoras de Inteligencia Artificial, automatización, desarrollo web y soporte técnico.

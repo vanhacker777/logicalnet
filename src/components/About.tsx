@@ -5,7 +5,7 @@ export default function About() {
   const { ref: imageRef, isVisible: imageVisible } = useScrollAnimation(0.2);
 
   return (
-    <section className="py-32 relative" style={{background: 'linear-gradient(180deg, #f5f7fa 0%, #ffffff 50%, #f5f7fa 100%)'}}>
+    <section className="py-32 relative" style={{background: 'linear-gradient(180deg, #05070d 0%, #0a1120 100%)'}}>
       <div className="max-w-6xl mx-auto px-6">
         <div className="grid lg:grid-cols-2 gap-20 items-center">
           <div ref={textRef}>

@@ -15,6 +15,7 @@ import PortfolioDetail from './pages/PortfolioDetail';
 import Blog from './pages/Blog';
 import BlogArticle from './pages/BlogArticle';
 import Servicios from './pages/Servicios';
+import ServicioGeneral from './pages/ServicioGeneral';
 import Soporte from './pages/Soporte';
 import SobreNosotros from './pages/SobreNosotros';
 import FaqPage from './pages/FaqPage';
@@ -22,6 +23,7 @@ import ContactoPage from './pages/ContactoPage';
 import NotFound from './pages/NotFound';
 import ServicioSoporte from './pages/ServicioSoporte';
 import { serviciosSoporte } from './data/soporte';
+import { serviciosGenerales } from './data/servicios';
 
 // Title, description and canonical address of each page. `scripts/prerender.mjs`
 // writes the same data into the static HTML of every route.
@@ -61,6 +63,9 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   ...Object.fromEntries(
     serviciosSoporte.map((s) => [`/soporte/${s.slug}`, { title: s.metaTitle, description: s.metaDescription }]),
   ),
+  ...Object.fromEntries(
+    serviciosGenerales.map((s) => [`/servicios/${s.slug}`, { title: s.metaTitle, description: s.metaDescription }]),
+  ),
 };
 
 const defaultMeta = { title: 'Logical Net', description: 'IA, automatización, desarrollo web y soporte IT para empresas.' };
@@ -89,7 +94,7 @@ export function Shell() {
   usePageMeta();
 
   return (
-    <div className="min-h-screen theme-light" style={{background: '#fafafa'}}>
+    <div className="min-h-screen theme-dark">
       <NavbarLight />
       <Routes>
         <Route path="/" element={
@@ -102,6 +107,7 @@ export function Shell() {
           </>
         } />
         <Route path="/servicios" element={<Servicios />} />
+        <Route path="/servicios/:slug" element={<ServicioGeneral />} />
         <Route path="/soporte" element={<Soporte />} />
         <Route path="/soporte/:slug" element={<ServicioSoporte />} />
         <Route path="/sobre-nosotros" element={<SobreNosotros />} />
