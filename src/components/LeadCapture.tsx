@@ -34,7 +34,7 @@ export default function LeadCapture() {
     }
   };
 
-  const inputClass = "w-full bg-white border border-gray-200 rounded-xl px-4 py-3.5 text-ink placeholder-gray-400 focus:outline-none focus:border-brand/50 focus:ring-2 focus:ring-brand/20 transition-all text-sm";
+  const inputClass = "w-full bg-surface border border-line rounded-xl px-4 py-3.5 text-ink placeholder:text-body/60 focus:outline-none focus:border-brand/50 focus:ring-2 focus:ring-brand/20 transition-all text-sm";
   const labelClass = "block text-gray-700 text-sm font-medium mb-2";
 
   return (
@@ -122,11 +122,11 @@ export default function LeadCapture() {
                   <div>
                     <label className={labelClass}>¿Qué te interesa?</label>
                     <select name="servicio" value={formData.servicio} onChange={handleChange} className={inputClass}>
-                      <option value="" className="bg-white">Selecciona un servicio</option>
-                      <option value="ia" className="bg-white">IA & Automatización</option>
-                      <option value="web" className="bg-white">Desarrollo Web</option>
-                      <option value="soporte" className="bg-white">Soporte IT</option>
-                      <option value="todo" className="bg-white">No sé, quiero saber más</option>
+                      <option value="" className="bg-[#0a1120]">Selecciona un servicio</option>
+                      <option value="ia" className="bg-[#0a1120]">IA & Automatización</option>
+                      <option value="web" className="bg-[#0a1120]">Desarrollo Web</option>
+                      <option value="soporte" className="bg-[#0a1120]">Soporte IT</option>
+                      <option value="todo" className="bg-[#0a1120]">No sé, quiero saber más</option>
                     </select>
                   </div>
 

@@ -12,7 +12,7 @@ export default function PhoneButton() {
   return (
     <a
       href="tel:+34601475239"
-      className={`fixed bottom-6 left-6 z-50 flex items-center gap-2 btn-accent pl-4 pr-5 py-3 rounded-full shadow-lg shadow-[#25d366]/20 transition-all duration-500 hover:scale-105 hover:shadow-xl hover:shadow-[#25d366]/30 ${
+      className={`fixed bottom-6 left-6 z-50 hidden md:flex items-center gap-2 btn-accent pl-4 pr-5 py-3 rounded-full shadow-lg shadow-[#25d366]/20 transition-all duration-500 hover:scale-105 hover:shadow-xl hover:shadow-[#25d366]/30 ${
         visible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4 pointer-events-none'
       }`}
       aria-label="Llamar al 601 475 239"

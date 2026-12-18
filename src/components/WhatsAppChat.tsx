@@ -10,7 +10,7 @@ export default function WhatsAppChat() {
   }, []);
 
   return (
-    <div className="fixed bottom-20 right-6 z-50">
+    <div className="fixed bottom-20 right-6 z-50 hidden md:block">
       {/* Chat bubble */}
       {isOpen && (
         <div className="mb-4 glass-card rounded-2xl p-5 w-80 border border-line shadow-2xl animate-in slide-in-from-bottom-4 duration-300">

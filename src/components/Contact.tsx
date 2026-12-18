@@ -135,12 +135,29 @@ export default function Contact() {
             ) : (
               <div className="space-y-6">
                 <div>
-                  <label className={labelClass}>Asunto *</label>
+                  <label className={labelClass}>¿Qué servicio te interesa? *</label>
                   <select name="asunto" value={formData.asunto} onChange={handleChange} required className={inputClass}>
-                    <option value="" className="bg-[#0a1120]">Selecciona</option>
-                    <option value="ia" className="bg-[#0a1120]">IA & Automatización</option>
-                    <option value="web" className="bg-[#0a1120]">Desarrollo Web</option>
-                    <option value="soporte" className="bg-[#0a1120]">Soporte IT</option>
+                    <option value="" className="bg-[#0a1120]">Selecciona un servicio</option>
+                    <optgroup label="IA y Automatización">
+                      <option value="ia" className="bg-[#0a1120]">IA y Automatización</option>
+                      <option value="llamadas-ia" className="bg-[#0a1120]">Llamadas con IA</option>
+                      <option value="whatsapp-ia" className="bg-[#0a1120]">WhatsApp con IA</option>
+                      <option value="agentes" className="bg-[#0a1120]">Agentes autónomos</option>
+                    </optgroup>
+                    <optgroup label="Web y Marketing">
+                      <option value="desarrollo-web" className="bg-[#0a1120]">Desarrollo web</option>
+                      <option value="diseno-web" className="bg-[#0a1120]">Diseño web</option>
+                      <option value="marketing" className="bg-[#0a1120]">Marketing digital</option>
+                      <option value="seo" className="bg-[#0a1120]">SEO y Google Ads</option>
+                      <option value="software" className="bg-[#0a1120]">Software a medida</option>
+                    </optgroup>
+                    <optgroup label="Soporte IT">
+                      <option value="soporte" className="bg-[#0a1120]">Soporte IT</option>
+                      <option value="servidores" className="bg-[#0a1120]">Servidores y nube</option>
+                      <option value="correo" className="bg-[#0a1120]">Correo corporativo</option>
+                      <option value="redes" className="bg-[#0a1120]">Redes y WiFi</option>
+                    </optgroup>
+                    <option value="ciberseguridad" className="bg-[#0a1120]">Ciberseguridad</option>
                     <option value="otro" className="bg-[#0a1120]">Otro</option>
                   </select>
                 </div>

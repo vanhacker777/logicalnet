@@ -5,10 +5,14 @@ import Hero from './components/Hero';
 import SalesFlowDiagram from './components/SalesFlowDiagram';
 import CallsWhatsAppAI from './components/CallsWhatsAppAI';
 import Services from './components/Services';
+import ClientLogos from './components/ClientLogos';
+import Testimonials from './components/Testimonials';
+import LeadCapture from './components/LeadCapture';
 import CtaBanner from './components/CtaBanner';
 import Footer from './components/Footer';
 import WhatsAppChat from './components/WhatsAppChat';
 import PhoneButton from './components/PhoneButton';
+import MobileCtaBar from './components/MobileCtaBar';
 import BackToTop from './components/BackToTop';
 import Portfolio from './pages/Portfolio';
 import PortfolioDetail from './pages/PortfolioDetail';
@@ -103,6 +107,9 @@ export function Shell() {
             <SalesFlowDiagram />
             <CallsWhatsAppAI />
             <Services />
+            <ClientLogos />
+            <Testimonials />
+            <LeadCapture />
             <CtaBanner />
           </>
         } />
@@ -122,6 +129,7 @@ export function Shell() {
       <Footer />
       <WhatsAppChat />
       <PhoneButton />
+      <MobileCtaBar />
       <BackToTop />
     </div>
   );
