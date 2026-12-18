@@ -50,6 +50,7 @@ export default function Footer() {
             <h3 className="text-ink font-semibold mb-4 text-sm">Empresa</h3>
             <ul className="space-y-3">
               <li><Link to="/portfolio" className="text-body hover:text-ink text-sm transition-colors">Portfolio</Link></li>
+              <li><Link to="/precios" className="text-body hover:text-ink text-sm transition-colors">Precios</Link></li>
               <li><Link to="/sobre-nosotros" className="text-body hover:text-ink text-sm transition-colors">Sobre nosotros</Link></li>
               <li><Link to="/faq" className="text-body hover:text-ink text-sm transition-colors">FAQ</Link></li>
               <li><Link to="/contacto" className="text-body hover:text-ink text-sm transition-colors">Contacto</Link></li>

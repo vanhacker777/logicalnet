@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 // Call-to-action banner of the home page (light theme).
-export default function CtaBanner() {
+export default function CtaBanner({ title = '¿Empezamos?', subtitle = 'Diagnóstico gratuito. Sin compromiso.' }: { title?: string; subtitle?: string }) {
   const { ref, isVisible } = useScrollAnimation(0.2);
 
   return (
@@ -20,10 +20,10 @@ export default function CtaBanner() {
         <div className="relative">
           <span className="text-accent text-sm font-bold tracking-widest uppercase">Empecemos</span>
           <h2 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight mt-4 mb-6">
-            ¿Empezamos?
+            {title}
           </h2>
           <p className="text-xl text-white/85 mb-12 max-w-2xl mx-auto leading-relaxed">
-            Diagnóstico gratuito. Sin compromiso.
+            {subtitle}
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link

@@ -11,6 +11,51 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'agentes-ia-que-son',
+    title: 'Agentes de IA: qué son y qué pueden hacer por tu empresa',
+    excerpt: 'Los agentes de IA no solo responden: ejecutan tareas completas por ti. Te contamos qué son y cómo aplicarlos a una PYME.',
+    date: '2026-12-15',
+    category: 'IA & Automatización',
+    readTime: '5 min',
+    image: '/img-ai-brain.jpg',
+    content: [
+      'Un agente de IA es un asistente que no se limita a responder: **toma una tarea y la ejecuta de principio a fin**. Busca información, rellena datos, prepara informes y avisa cuando termina.',
+      'En una PYME, un agente puede encargarse de [tareas repetitivas](/servicios/agentes-autonomos) como actualizar hojas de cálculo, responder correos frecuentes o preparar resúmenes diarios para el equipo.',
+      'La diferencia con un chatbot es clara: el chatbot conversa, el agente **trabaja**. Tú defines el objetivo y los límites; la IA propone y hace, y tú revisas y decides.',
+      'Empezar es más sencillo de lo que parece. Con un [diagnóstico gratuito](/contacto) identificamos qué tareas te quitan más tiempo y cuál conviene automatizar primero.',
+    ],
+  },
+  {
+    slug: 'web-no-genera-clientes',
+    title: '¿Tu web no genera clientes? 6 errores que la están frenando',
+    excerpt: 'Tener una web no basta. Estos son los errores más comunes que impiden que tu web convierta visitas en clientes.',
+    date: '2026-12-08',
+    category: 'Desarrollo Web',
+    readTime: '6 min',
+    image: '/img-coding.jpg',
+    content: [
+      'Muchas empresas tienen web, pero pocas la usan para vender. Si la tuya no genera clientes, probablemente cometa alguno de estos errores.',
+      '**1.** Sin llamada a la acción clara. **2.** Lenta en el móvil. **3.** Sin prueba social. **4.** Formularios complicados. **5.** Sin posicionamiento en Google. **6.** Mensaje confuso.',
+      'La buena noticia: casi todos se corrigen. Una [web bien diseñada](/servicios/desarrollo-web) con un mensaje claro, velocidad y SEO convierte mucho más.',
+      '¿No sabes por dónde empezar? Revisamos tu web actual y te decimos qué está frenando la conversión. [Pide un diagnóstico gratuito](/contacto).',
+    ],
+  },
+  {
+    slug: 'senales-automatizar-ia',
+    title: '5 señales de que tu empresa necesita automatizar con IA',
+    excerpt: '¿Pierdes horas en tareas repetitivas? Estas cinco señales indican que es hora de automatizar con inteligencia artificial.',
+    date: '2026-11-28',
+    category: 'IA & Automatización',
+    readTime: '5 min',
+    image: '/img-automation.jpg',
+    content: [
+      'La [automatización con IA](/servicios/ia-automatizacion) no es un lujo: es la forma de liberar a tu equipo de las tareas que no aportan valor.',
+      '**1.** Pasas horas copiando datos entre programas. **2.** Respondes las mismas preguntas una y otra vez. **3.** No atiendes llamadas fuera de horario. **4.** Los informes tardan días en prepararse. **5.** Tu equipo está saturado de tareas operativas.',
+      'Si te reconoces en dos o más de estas señales, hay tiempo y dinero que puedes recuperar con una automatización bien hecha.',
+      'Empieza por lo que más impacto tiene. Con un [diagnóstico gratuito](/contacto) te mostramos exactamente dónde la IA puede ahorrarte tiempo.',
+    ],
+  },
+  {
     slug: 'soporte-informatico-madrid',
     title: 'Soporte informático para empresas en Madrid: qué incluye y cuánto cuesta',
     excerpt: 'Qué cubre un servicio de soporte informático, cuánto cuesta de media y cómo elegir la modalidad que mejor encaja con tu empresa.',

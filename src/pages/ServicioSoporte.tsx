@@ -4,6 +4,15 @@ import CtaBanner from '../components/CtaBanner';
 import PageHero from '../components/PageHero';
 import { formasDeContratacion, serviciosSoporte } from '../data/soporte';
 
+const ctaPorServicio: Record<string, string> = {
+  'servidores-nube': '¿Listo para pasar a la nube?',
+  'servidores-fisicos': '¿Tu servidor está en buenas manos?',
+  'nas-synology': '¿Dónde guardas los archivos de tu empresa?',
+  'correo-nube': '¿Tu correo ya es profesional?',
+  'redes-wifi-empresa': '¿Tu red aguanta el ritmo de tu empresa?',
+  'mantenimiento-informatico': '¿Quién cuida de tus equipos?',
+};
+
 export function Zona() {
   return (
     <p className="text-body leading-relaxed max-w-3xl mx-auto text-center">
@@ -145,7 +154,7 @@ export default function ServicioSoporte() {
         </section>
       </div>
 
-      <CtaBanner />
+      <CtaBanner title={ctaPorServicio[servicio.slug]} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org',

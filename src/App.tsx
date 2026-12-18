@@ -24,6 +24,7 @@ import Soporte from './pages/Soporte';
 import SobreNosotros from './pages/SobreNosotros';
 import FaqPage from './pages/FaqPage';
 import ContactoPage from './pages/ContactoPage';
+import Precios from './pages/Precios';
 import NotFound from './pages/NotFound';
 import ServicioSoporte from './pages/ServicioSoporte';
 import { serviciosSoporte } from './data/soporte';
@@ -64,6 +65,10 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
     title: 'Blog de IA, automatización y tecnología | Logical Net',
     description: 'Artículos sobre inteligencia artificial, automatización, nube, ciberseguridad y desarrollo web para empresas.',
   },
+  '/precios': {
+    title: 'Precios y tarifas | Logical Net',
+    description: 'Tarifas claras de soporte IT, asistentes de IA, desarrollo web y SEO para empresas. Precios orientativos y presupuesto cerrado sin compromiso.',
+  },
   ...Object.fromEntries(
     serviciosSoporte.map((s) => [`/soporte/${s.slug}`, { title: s.metaTitle, description: s.metaDescription }]),
   ),
@@ -90,6 +95,16 @@ function usePageMeta() {
       document.head.appendChild(canonical);
     }
     canonical.href = `https://logicalnet.es${pathname}`;
+
+    // Track the page view in Google Analytics (SPA navigation).
+    const gtag = (window as { gtag?: (...args: unknown[]) => void }).gtag;
+    if (gtag) {
+      gtag('event', 'page_view', {
+        page_title: meta.title,
+        page_path: pathname,
+        page_location: window.location.href,
+      });
+    }
   }, [pathname]);
 }
 
@@ -120,6 +135,7 @@ export function Shell() {
         <Route path="/sobre-nosotros" element={<SobreNosotros />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contacto" element={<ContactoPage />} />
+        <Route path="/precios" element={<Precios />} />
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/portfolio/:id" element={<PortfolioDetail />} />
         <Route path="/blog" element={<Blog />} />

@@ -4,6 +4,19 @@ import CtaBanner from '../components/CtaBanner';
 import PageHero from '../components/PageHero';
 import { serviciosGenerales } from '../data/servicios';
 
+const ctaPorServicio: Record<string, string> = {
+  'ia-automatizacion': '¿Listo para automatizar tu empresa?',
+  'llamadas-ia': '¿Quieres no perder ni una llamada?',
+  'whatsapp-ia': '¿Y si tu WhatsApp respondiera solo?',
+  'agentes-autonomos': '¿Qué tareas quieres delegar en la IA?',
+  'desarrollo-web': '¿Preparado para una web que venda?',
+  'diseno-web': '¿Le damos a tu marca la web que merece?',
+  'marketing-digital': '¿Listo para atraer más clientes?',
+  'seo-google-ads': '¿Quieres aparecer en Google?',
+  'software-a-medida': '¿Y si tu software trabajara a tu medida?',
+  'ciberseguridad': '¿Tu empresa está protegida?',
+};
+
 // Page of one general service (IA, web, marketing, software, ciberseguridad).
 // The service is chosen by the last part of the address (/servicios/<slug>).
 export default function ServicioGeneral() {
@@ -83,7 +96,7 @@ export default function ServicioGeneral() {
         </div>
       </section>
 
-      <CtaBanner />
+      <CtaBanner title={ctaPorServicio[servicio.slug]} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org',

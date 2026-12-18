@@ -27,6 +27,7 @@ const serviciosGenerales = [
 const empresaLinks = [
   { label: 'Sobre nosotros', href: '/sobre-nosotros', img: '/img-team.jpg' },
   { label: 'Portfolio', href: '/portfolio', img: '/img-dashboard.jpg' },
+  { label: 'Precios', href: '/precios', img: '/img-analytics.jpg' },
   { label: 'Blog', href: '/blog', img: '/img-ai-brain.jpg' },
   { label: 'Preguntas frecuentes', href: '/faq', img: '/img-office.jpg' },
   { label: 'Contacto', href: '/contacto', img: '/img-team-collab.jpg' },
