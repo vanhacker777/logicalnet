@@ -64,9 +64,11 @@ export default function Footer() {
           <p className="text-body/80 text-xs">
             &copy; {currentYear} Logical Net. Todos los derechos reservados.
           </p>
-          <p className="text-body/80 text-xs">
-            Logicalnet Group
-          </p>
+          <div className="flex flex-wrap items-center gap-4 text-xs">
+            <Link to="/aviso-legal" className="text-body/80 hover:text-ink transition-colors">Aviso legal</Link>
+            <Link to="/privacidad" className="text-body/80 hover:text-ink transition-colors">Privacidad</Link>
+            <Link to="/cookies" className="text-body/80 hover:text-ink transition-colors">Cookies</Link>
+          </div>
         </div>
       </div>
     </footer>

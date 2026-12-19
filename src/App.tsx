@@ -25,6 +25,9 @@ import SobreNosotros from './pages/SobreNosotros';
 import FaqPage from './pages/FaqPage';
 import ContactoPage from './pages/ContactoPage';
 import Precios from './pages/Precios';
+import AvisoLegal from './pages/AvisoLegal';
+import Privacidad from './pages/Privacidad';
+import Cookies from './pages/Cookies';
 import NotFound from './pages/NotFound';
 import ServicioSoporte from './pages/ServicioSoporte';
 import { serviciosSoporte } from './data/soporte';
@@ -68,6 +71,18 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   '/precios': {
     title: 'Precios y tarifas | Logical Net',
     description: 'Tarifas claras de soporte IT, asistentes de IA, desarrollo web y SEO para empresas. Precios orientativos y presupuesto cerrado sin compromiso.',
+  },
+  '/aviso-legal': {
+    title: 'Aviso Legal | Logical Net',
+    description: 'Aviso legal del sitio web logicalnet.es: titularidad, condiciones de uso y responsabilidad.',
+  },
+  '/privacidad': {
+    title: 'Política de Privacidad | Logical Net',
+    description: 'Cómo tratamos tus datos personales conforme al RGPD. Derechos, finalidades y contacto.',
+  },
+  '/cookies': {
+    title: 'Política de Cookies | Logical Net',
+    description: 'Qué cookies utilizamos en logicalnet.es y cómo gestionarlas desde tu navegador.',
   },
   ...Object.fromEntries(
     serviciosSoporte.map((s) => [`/soporte/${s.slug}`, { title: s.metaTitle, description: s.metaDescription }]),
@@ -136,6 +151,9 @@ export function Shell() {
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contacto" element={<ContactoPage />} />
         <Route path="/precios" element={<Precios />} />
+        <Route path="/aviso-legal" element={<AvisoLegal />} />
+        <Route path="/privacidad" element={<Privacidad />} />
+        <Route path="/cookies" element={<Cookies />} />
         <Route path="/portfolio" element={<Portfolio />} />
         <Route path="/portfolio/:id" element={<PortfolioDetail />} />
         <Route path="/blog" element={<Blog />} />

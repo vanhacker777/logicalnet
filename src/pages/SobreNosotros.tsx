@@ -1,5 +1,7 @@
 import About from '../components/About';
 import StatsCounter from '../components/StatsCounter';
+import Values from '../components/Values';
+import Timeline from '../components/Timeline';
 import SuccessCases from '../components/SuccessCases';
 import CtaBanner from '../components/CtaBanner';
 import PageHero, { HeroStats } from '../components/PageHero';
@@ -20,6 +22,8 @@ export default function SobreNosotros() {
       </PageHero>
       <About />
       <StatsCounter />
+      <Values />
+      <Timeline />
       <SuccessCases />
       <CtaBanner />
     </>
