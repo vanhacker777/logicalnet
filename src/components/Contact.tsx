@@ -145,8 +145,7 @@ export default function Contact() {
                       <option value="agentes" className="bg-[#0a1120]">Agentes autónomos</option>
                     </optgroup>
                     <optgroup label="Web y Marketing">
-                      <option value="desarrollo-web" className="bg-[#0a1120]">Desarrollo web</option>
-                      <option value="diseno-web" className="bg-[#0a1120]">Diseño web</option>
+                      <option value="desarrollo-web" className="bg-[#0a1120]">Desarrollo y diseño web</option>
                       <option value="marketing" className="bg-[#0a1120]">Marketing digital</option>
                       <option value="seo" className="bg-[#0a1120]">SEO y Google Ads</option>
                       <option value="software" className="bg-[#0a1120]">Software a medida</option>

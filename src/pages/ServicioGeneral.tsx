@@ -10,7 +10,6 @@ const ctaPorServicio: Record<string, string> = {
   'whatsapp-ia': '¿Y si tu WhatsApp respondiera solo?',
   'agentes-autonomos': '¿Qué tareas quieres delegar en la IA?',
   'desarrollo-web': '¿Preparado para una web que venda?',
-  'diseno-web': '¿Le damos a tu marca la web que merece?',
   'marketing-digital': '¿Listo para atraer más clientes?',
   'seo-google-ads': '¿Quieres aparecer en Google?',
   'software-a-medida': '¿Y si tu software trabajara a tu medida?',
@@ -61,7 +60,94 @@ export default function ServicioGeneral() {
         </div>
       </section>
 
-      <section className="py-16 section-band">
+      {servicio.areas && (
+        <section className="py-16 section-band">
+          <div className="max-w-6xl mx-auto px-6">
+            <div className="text-center mb-12 max-w-3xl mx-auto">
+              <span className="text-brand text-sm font-bold tracking-widest uppercase">Qué hacemos</span>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-ink mt-3 tracking-tight">
+                {servicio.areasTitle ?? 'Servicios'}
+              </h2>
+              {servicio.areasIntro && (
+                <p className="text-body leading-relaxed mt-4">{servicio.areasIntro}</p>
+              )}
+            </div>
+            <div className="grid md:grid-cols-2 gap-6">
+              {servicio.areas.map((area, index) => (
+                <article
+                  key={area.title}
+                  className={`glass-card glass-card-hover rounded-3xl p-8 transition-all duration-300 ${
+                    index % 3 === 0 ? 'tint-sky' : index % 3 === 1 ? 'tint-mint' : ''
+                  }`}
+                >
+                  <span className="text-brand text-xs font-extrabold tracking-widest">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <h3 className="text-xl font-extrabold text-ink mt-2 mb-3">{area.title}</h3>
+                  <p className="text-body leading-relaxed mb-5">{area.description}</p>
+                  <ul className="space-y-2.5">
+                    {area.items.map((item) => (
+                      <li key={item} className="flex gap-2.5 text-body text-sm leading-relaxed">
+                        <svg className="w-5 h-5 text-[#0cf387] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+                        </svg>
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                </article>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {servicio.kpis && (
+        <section className="py-16">
+          <div className="max-w-6xl mx-auto px-6">
+            <div className="text-center mb-12">
+              <span className="text-brand text-sm font-bold tracking-widest uppercase">Medición</span>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-ink mt-3 tracking-tight">
+                Lo que medimos para saber qué funciona
+              </h2>
+            </div>
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              {servicio.kpis.map((kpi, index) => (
+                <div key={kpi.title} className={`glass-card rounded-3xl p-7 ${index % 2 === 0 ? 'tint-sky' : ''}`}>
+                  <h3 className="text-lg font-bold text-ink mb-2">{kpi.title}</h3>
+                  <p className="text-body text-sm leading-relaxed">{kpi.description}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {servicio.process && (
+        <section className="py-16 section-band">
+          <div className="max-w-6xl mx-auto px-6">
+            <div className="text-center mb-12">
+              <span className="text-brand text-sm font-bold tracking-widest uppercase">Método</span>
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-ink mt-3 tracking-tight">
+                Un plan claro, paso a paso
+              </h2>
+            </div>
+            <ol className="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+              {servicio.process.map((step, index) => (
+                <li key={step.title} className="glass-card rounded-3xl p-6">
+                  <span className="inline-flex items-center justify-center w-10 h-10 rounded-2xl bg-brand/15 border border-brand/25 text-brand font-extrabold mb-4">
+                    {String(index + 1).padStart(2, '0')}
+                  </span>
+                  <h3 className="text-base font-bold text-ink mb-2">{step.title}</h3>
+                  <p className="text-body text-sm leading-relaxed">{step.description}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
+
+      <section className="py-16">
         <div className="max-w-3xl mx-auto px-6">
           <div className="text-center mb-10">
             <span className="text-brand text-sm font-bold tracking-widest uppercase">Preguntas frecuentes</span>
@@ -105,6 +191,15 @@ export default function ServicioGeneral() {
         description: servicio.description,
         provider: { '@type': 'Organization', name: 'Logical Net', telephone: '+34601475239', url: 'https://logicalnet.es' },
         areaServed: 'ES',
+      }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: servicio.faqs.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
       }) }} />
     </div>
   );

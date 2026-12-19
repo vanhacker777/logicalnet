@@ -29,7 +29,7 @@ const services = [
     ),
     image: '/img-dashboard.jpg',
     title: 'Web y marketing',
-    description: 'Mejoramos tu web, SEO y campañas digitales con análisis predictivo.',
+    description: 'Estrategia, SEO, anuncios y automatización para captar clientes y medir cada euro.',
   },
 ];
 

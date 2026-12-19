@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import NavbarLight from './components/NavbarLight';
 import Hero from './components/Hero';
 import SalesFlowDiagram from './components/SalesFlowDiagram';
@@ -144,6 +144,7 @@ export function Shell() {
           </>
         } />
         <Route path="/servicios" element={<Servicios />} />
+        <Route path="/servicios/diseno-web" element={<Navigate to="/servicios/desarrollo-web" replace />} />
         <Route path="/servicios/:slug" element={<ServicioGeneral />} />
         <Route path="/soporte" element={<Soporte />} />
         <Route path="/soporte/:slug" element={<ServicioSoporte />} />
