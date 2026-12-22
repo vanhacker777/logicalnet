@@ -8,6 +8,7 @@ import CallsWhatsAppAI from './components/CallsWhatsAppAI';
 import Services from './components/Services';
 import ClientLogos from './components/ClientLogos';
 import Testimonials from './components/Testimonials';
+import Reviews from './components/Reviews';
 import LeadCapture from './components/LeadCapture';
 import LatestArticles from './components/LatestArticles';
 import CtaBanner from './components/CtaBanner';
@@ -36,6 +37,7 @@ import ZonaLocal from './pages/ZonaLocal';
 import { serviciosSoporte } from './data/soporte';
 import { serviciosGenerales } from './data/servicios';
 import { zonas } from './data/zonas';
+import { blogPosts } from './data/blog';
 
 // Title, description and canonical address of each page. `scripts/prerender.mjs`
 // writes the same data into the static HTML of every route.
@@ -97,6 +99,9 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   ...Object.fromEntries(
     zonas.map((z) => [`/zonas/${z.slug}`, { title: z.metaTitle, description: z.metaDescription }]),
   ),
+  ...Object.fromEntries(
+    blogPosts.map((b) => [`/blog/${b.slug}`, { title: `${b.title} | Logical Net`, description: b.excerpt }]),
+  ),
 };
 
 const defaultMeta = { title: 'Logical Net', description: 'Soporte informático, web y marketing digital para PYMEs, autónomos y pequeños negocios.' };
@@ -147,6 +152,7 @@ export function Shell() {
             <Services />
             <ClientLogos />
             <Testimonials />
+            <Reviews />
             <LatestArticles />
             <LeadCapture />
             <CtaBanner />

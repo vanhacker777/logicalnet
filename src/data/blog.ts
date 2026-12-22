@@ -12,6 +12,39 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'informatico-majadahonda',
+    title: 'Informático en Majadahonda: cómo elegir el soporte adecuado para tu negocio',
+    excerpt: 'Si buscas un informático en Majadahonda para tu negocio, esto es lo que deberías mirar antes de decidir: cercanía, rapidez y que te lo expliquen claro.',
+    pullQuote: 'El mejor informático es el que evita que tengas que llamarlo.',
+    date: '2026-12-19',
+    category: 'Soporte informático',
+    readTime: '4 min',
+    image: '/img-office.jpg',
+    content: [
+      'Si tienes un negocio en Majadahonda y necesitas que te arreglen los ordenadores, la WiFi o las copias de seguridad, lo primero es elegir bien a quién llamas. No todos los informáticos son iguales.',
+      'Un buen informático de Majadahonda te da **cercanía real**: conoce la zona, puede pasarse por tu local si hace falta y responde rápido. Y cuando el problema se resuelve a distancia, no te hace esperar.',
+      'Antes de contratar, mira tres cosas: que te lo expliquen **claro** (sin tecnicismos), que te den **presupuesto antes de empezar** y que hagan **copias de seguridad de verdad**, no solo que te digan que las hacen.',
+      'Nosotros cuidamos los equipos de [negocios de Majadahonda y alrededores](/zonas/majadahonda) desde hace más de 20 años. Mira [todo lo que cuidamos](/soporte): ordenadores, WiFi, correo, archivos y copias de seguridad.',
+      '¿No sabes por dónde empezar? Pide un [diagnóstico gratuito](/contacto) y te decimos qué conviene arreglar primero, sin compromiso.',
+    ],
+  },
+  {
+    slug: 'soporte-informatico-las-rozas',
+    title: 'Soporte informático en Las Rozas y alrededores: qué mirar antes de contratar',
+    excerpt: 'Contratar soporte informático en Las Rozas no es solo cuestión de precio. Te contamos qué mirar para que tu negocio no se pare por un fallo técnico.',
+    pullQuote: 'Un fallo de WiFi en hora punta puede costarte más que un mes de soporte.',
+    date: '2026-12-20',
+    category: 'Soporte informático',
+    readTime: '4 min',
+    image: '/img-team.jpg',
+    content: [
+      'En Las Rozas hay muchas oficinas, tiendas y negocios que dependen de sus equipos para trabajar. Un fallo de WiFi o de un ordenador en plena hora punta puede costarte más que un mes de soporte.',
+      'Por eso, al contratar soporte informático, mira más allá del precio: la **rapidez de respuesta**, que trabajen **en remoto cuando se pueda** y que **te lo expliquen claro** para que entiendas qué estás pagando.',
+      'También importa que hagan mantenimiento preventivo, no solo que aparezcan cuando algo se rompe. Revisar los equipos de vez en cuando evita muchos sustos.',
+      'Atendemos a [negocios de Las Rozas y alrededores](/zonas/las-rozas) con cercanía y sin tecnicismos. Consulta [nuestros servicios de soporte](/soporte) o pide un [diagnóstico gratuito](/contacto).',
+    ],
+  },
+  {
     slug: 'agentes-ia-que-son',
     title: 'Ayudantes digitales: qué son y cómo te quitan trabajo',
     excerpt: 'No solo contestan mensajes: apuntan reservas, avisan a clientes y te pasan lo importante. Te contamos cómo pueden ayudarte en tu negocio.',
