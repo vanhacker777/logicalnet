@@ -8,6 +8,7 @@ import Services from './components/Services';
 import ClientLogos from './components/ClientLogos';
 import Testimonials from './components/Testimonials';
 import LeadCapture from './components/LeadCapture';
+import LatestArticles from './components/LatestArticles';
 import CtaBanner from './components/CtaBanner';
 import Footer from './components/Footer';
 import WhatsAppChat from './components/WhatsAppChat';
@@ -37,40 +38,40 @@ import { serviciosGenerales } from './data/servicios';
 // writes the same data into the static HTML of every route.
 export const pageMeta: Record<string, { title: string; description: string }> = {
   '/': {
-    title: 'Logical Net - IA y Automatización para PYMEs | Aumenta tus Ventas',
-    description: 'Logical Net: IA, automatización y desarrollo web para PYMEs en España. Aumenta tus ventas y optimiza tu empresa. Diagnóstico gratuito al 601 475 239.',
+    title: 'Logical Net | Más clientes y menos tareas para tu negocio',
+    description: 'Ayudamos a hostelería, farmacias, tiendas y pequeñas empresas a conseguir más clientes y ahorrar tiempo: webs, Google, WhatsApp, reservas y soporte informático. Diagnóstico gratuito al 601 475 239.',
   },
   '/soporte': {
-    title: 'Soporte informático para empresas | Logical Net',
-    description: 'Soporte informático para empresas de la Comunidad de Madrid: servidores, NAS Synology, nube, correo y redes. Por horas, con bono de horas o contrato mensual. Llama al 601 475 239.',
+    title: 'Soporte informático para tu negocio | Logical Net',
+    description: 'Ordenadores, WiFi, correo, archivos y copias de seguridad para negocios de la Comunidad de Madrid. Por horas, con bono de horas o cuota mensual. Llama al 601 475 239.',
   },
   '/servicios': {
-    title: 'IA, automatización y desarrollo web para empresas | Logical Net',
-    description: 'Automatización con IA, bots inteligentes, desarrollo web, marketing digital y software a medida para empresas. Solicita un diagnóstico gratuito.',
+    title: 'Soluciones para tu negocio: más clientes y menos tareas | Logical Net',
+    description: 'Webs, presencia en Google, WhatsApp y llamadas atendidas, automatizaciones y programas a medida para hostelería, farmacias, tiendas y pequeñas empresas. Diagnóstico gratuito.',
   },
   '/sobre-nosotros': {
-    title: 'Sobre Logical Net | Más de 20 años en IT para empresas',
-    description: 'Conoce a Logical Net: un equipo especializado en IA, desarrollo web y soporte IT para PYMEs, con más de 20 años de experiencia.',
+    title: 'Conócenos | Más de 20 años ayudando a pequeños negocios | Logical Net',
+    description: 'Logical Net es una empresa de Majadahonda que ayuda a hostelería, farmacias, tiendas y PYMEs a crecer con soluciones sencillas y cercanas.',
   },
   '/faq': {
     title: 'Preguntas frecuentes | Logical Net',
-    description: 'Resolvemos las dudas más habituales sobre nuestros servicios de IA, automatización, desarrollo web y soporte IT.',
+    description: 'Resolvemos las dudas más habituales sobre cómo ayudamos a hostelería, farmacias, tiendas y pequeñas empresas.',
   },
   '/contacto': {
-    title: 'Contacto | Logical Net',
-    description: 'Contacta con Logical Net: llama al 601 475 239, escríbenos por WhatsApp o envíanos el formulario. Diagnóstico gratuito y sin compromiso.',
+    title: 'Contacto | Hablemos de tu negocio | Logical Net',
+    description: 'Cuéntanos qué necesita tu negocio: llámanos al 601 475 239, escríbenos por WhatsApp o envíanos el formulario. Diagnóstico gratuito y sin compromiso.',
   },
   '/portfolio': {
-    title: 'Portfolio de proyectos | Logical Net',
-    description: 'Proyectos de Logical Net: webs, aplicaciones y sistemas de gestión para empresas. Soluciones reales que transforman negocios.',
+    title: 'Proyectos realizados | Logical Net',
+    description: 'Negocios como el tuyo en los que hemos trabajado: hostelería, salud, turismo, tiendas, servicios y pequeñas empresas.',
   },
   '/blog': {
-    title: 'Blog de IA, automatización y tecnología | Logical Net',
-    description: 'Artículos sobre inteligencia artificial, automatización, nube, ciberseguridad y desarrollo web para empresas.',
+    title: 'Consejos para hacer crecer tu negocio | Logical Net',
+    description: 'Ideas sencillas para conseguir más clientes, atender mejor y ahorrar tiempo en tu negocio.',
   },
   '/precios': {
     title: 'Precios y tarifas | Logical Net',
-    description: 'Tarifas claras de soporte IT, asistentes de IA, desarrollo web y SEO para empresas. Precios orientativos y presupuesto cerrado sin compromiso.',
+    description: 'Tarifas claras de soporte informático, atención de llamadas y WhatsApp, webs y presencia en Google para tu negocio. Presupuesto cerrado sin compromiso.',
   },
   '/aviso-legal': {
     title: 'Aviso Legal | Logical Net',
@@ -92,7 +93,7 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   ),
 };
 
-const defaultMeta = { title: 'Logical Net', description: 'IA, automatización, desarrollo web y soporte IT para empresas.' };
+const defaultMeta = { title: 'Logical Net', description: 'Ayudamos a hostelería, farmacias, tiendas y pequeñas empresas a conseguir más clientes y ahorrar tiempo.' };
 
 function usePageMeta() {
   const { pathname } = useLocation();
@@ -139,6 +140,7 @@ export function Shell() {
             <Services />
             <ClientLogos />
             <Testimonials />
+            <LatestArticles />
             <LeadCapture />
             <CtaBanner />
           </>

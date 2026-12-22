@@ -10,13 +10,13 @@ export default function SobreNosotros() {
   return (
     <>
       <PageHero
-        eyebrow="Sobre Nosotros"
-        title={<>Más de <span className="text-primary">20 años</span> impulsando empresas</>}
-        description="Conoce a Logical Net, nuestra historia y los resultados que hemos conseguido junto a nuestros clientes."
+        eyebrow="Conócenos"
+        title={<>Más de <span className="text-primary">20 años</span> ayudando a negocios como el tuyo</>}
+        description="Conoce a Logical Net, nuestra historia y los resultados que hemos conseguido junto a hostelería, farmacias, tiendas y pequeñas empresas."
       >
         <HeroStats items={[
           { value: '20+', label: 'Años de trayectoria' },
-          { value: '100+', label: 'Empresas confían en nosotros' },
+          { value: '100+', label: 'Negocios atendidos' },
           { value: '98%', label: 'Clientes satisfechos' },
         ]} />
       </PageHero>

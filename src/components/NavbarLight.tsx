@@ -3,31 +3,31 @@ import { Link } from 'react-router-dom';
 import { serviciosSoporte } from '../data/soporte';
 
 const soporteResumen: Record<string, string> = {
-  'servidores-nube': 'Migración y gestión',
+  'servidores-nube': 'Todo funcionando sin preocupaciones',
   'servidores-fisicos': 'Instalación y reparación',
-  'nas-synology': 'Archivos compartidos',
-  'correo-nube': 'Correo con tu dominio',
-  'redes-wifi-empresa': 'WiFi y conexiones',
-  'mantenimiento-informatico': 'Cuidado continuado',
+  'nas-synology': 'Archivos compartidos y a salvo',
+  'correo-nube': 'Correo profesional con tu nombre',
+  'redes-wifi-empresa': 'WiFi que llega a todas partes',
+  'mantenimiento-informatico': 'Cuidado continuado de tus equipos',
 };
 
 const serviciosGenerales = [
-  { label: 'IA y automatización', slug: 'ia-automatizacion', text: 'Procesos y agentes que venden por ti' },
-  { label: 'Llamadas con IA', slug: 'llamadas-ia', text: 'Contesta y agenda por teléfono' },
-  { label: 'WhatsApp con IA', slug: 'whatsapp-ia', text: 'Responde y hace seguimiento' },
-  { label: 'Agentes autónomos', slug: 'agentes-autonomos', text: 'Ejecutan tareas por ti' },
-  { label: 'Desarrollo web', slug: 'desarrollo-web', text: 'Webs y tiendas online a medida' },
-  { label: 'Marketing digital', slug: 'marketing-digital', text: 'Capta y convierte clientes' },
-  { label: 'SEO y Google Ads', slug: 'seo-google-ads', text: 'Aparece donde te buscan' },
-  { label: 'Software a medida', slug: 'software-a-medida', text: 'Apps y paneles de gestión' },
-  { label: 'Ciberseguridad', slug: 'ciberseguridad', text: 'Protege tus datos' },
+  { label: 'Ahorrar tiempo', slug: 'ia-automatizacion', text: 'Lo repetitivo se hace solo' },
+  { label: 'Llamadas atendidas', slug: 'llamadas-ia', text: 'Nunca pierdas una llamada' },
+  { label: 'WhatsApp que atiende', slug: 'whatsapp-ia', text: 'Responde y toma reservas' },
+  { label: 'Reservas y citas', slug: 'agentes-autonomos', text: 'Agenda y avisos automáticos' },
+  { label: 'Web para tu negocio', slug: 'desarrollo-web', text: 'Atrae y convierte clientes' },
+  { label: 'Más clientes', slug: 'marketing-digital', text: 'Campañas y redes para tu zona' },
+  { label: 'Aparecer en Google', slug: 'seo-google-ads', text: 'Que te encuentren primero' },
+  { label: 'Programas a medida', slug: 'software-a-medida', text: 'Herramientas hechas para ti' },
+  { label: 'Proteger tu negocio', slug: 'ciberseguridad', text: 'Datos y copias seguras' },
 ];
 
 const empresaLinks = [
-  { label: 'Sobre nosotros', href: '/sobre-nosotros', img: '/img-team.jpg' },
-  { label: 'Portfolio', href: '/portfolio', img: '/img-dashboard.jpg' },
+  { label: 'Conócenos', href: '/sobre-nosotros', img: '/img-team.jpg' },
+  { label: 'Proyectos realizados', href: '/portfolio', img: '/img-dashboard.jpg' },
   { label: 'Precios', href: '/precios', img: '/img-analytics.jpg' },
-  { label: 'Blog', href: '/blog', img: '/img-ai-brain.jpg' },
+  { label: 'Consejos', href: '/blog', img: '/img-ai-brain.jpg' },
   { label: 'Preguntas frecuentes', href: '/faq', img: '/img-office.jpg' },
   { label: 'Contacto', href: '/contacto', img: '/img-team-collab.jpg' },
 ];
@@ -81,9 +81,9 @@ export default function NavbarLight() {
   const close = () => { setMenu(null); setMobileOpen(false); };
 
   const items: { key: Menu; label: string }[] = [
-    { key: 'servicios', label: 'Servicios' },
-    { key: 'soporte', label: 'Soporte IT' },
-    { key: 'empresa', label: 'Empresa' },
+    { key: 'servicios', label: 'Soluciones' },
+    { key: 'soporte', label: 'Soporte' },
+    { key: 'empresa', label: 'Conócenos' },
   ];
 
   return (
@@ -130,7 +130,7 @@ export default function NavbarLight() {
             onClick={close}
             className="btn-accent px-6 py-2.5 rounded-full text-sm font-bold transition-all duration-300 hover:shadow-lg hover:shadow-accent/40"
           >
-            Contacto
+            Hablemos
           </Link>
 
           {!isDesktop && (
@@ -155,7 +155,7 @@ export default function NavbarLight() {
       {isDesktop && menu === 'soporte' && (
         <div className="mx-auto max-w-6xl mt-2 rounded-3xl bg-[#0a1120] border border-white/10 shadow-[0_24px_60px_rgba(0,0,0,0.5)] p-6 grid grid-cols-[1.35fr_1fr] gap-6">
           <div>
-            <MenuTitle>Soporte IT</MenuTitle>
+            <MenuTitle>Soporte informático</MenuTitle>
             <ul>
               {serviciosSoporte.map((s) => (
                 <li key={s.slug}><MenuLink to={`/soporte/${s.slug}`} label={s.title} text={soporteResumen[s.slug]} /></li>
@@ -166,7 +166,7 @@ export default function NavbarLight() {
           <Link to="/soporte" onClick={close} className="group relative rounded-2xl overflow-hidden min-h-[300px]">
             <img src="/img-team-collab.jpg" alt="" className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span className="absolute inset-0 bg-gradient-to-t from-[#0a1b57]/85 to-transparent" />
-            <span className="absolute bottom-4 left-4 text-white font-extrabold">Soporte IT para tu empresa</span>
+            <span className="absolute bottom-4 left-4 text-white font-extrabold">Soporte cercano para tu negocio</span>
           </Link>
         </div>
       )}
@@ -174,18 +174,18 @@ export default function NavbarLight() {
       {isDesktop && menu === 'servicios' && (
         <div className="mx-auto max-w-6xl mt-2 rounded-3xl bg-[#0a1120] border border-white/10 shadow-[0_24px_60px_rgba(0,0,0,0.5)] p-6 grid grid-cols-[1.35fr_1fr] gap-6">
           <div>
-            <MenuTitle>Servicios</MenuTitle>
+            <MenuTitle>Soluciones</MenuTitle>
             <ul className="grid grid-cols-2 gap-x-4">
               {serviciosGenerales.map((s) => (
                 <li key={s.slug}><MenuLink to={`/servicios/${s.slug}`} label={s.label} text={s.text} /></li>
               ))}
             </ul>
-            <Link to="/servicios" onClick={close} className="inline-block text-brand text-sm font-bold px-2.5 mt-2 hover:underline">Ver todos los servicios →</Link>
+            <Link to="/servicios" onClick={close} className="inline-block text-brand text-sm font-bold px-2.5 mt-2 hover:underline">Ver todas las soluciones →</Link>
           </div>
           <Link to="/servicios" onClick={close} className="group relative rounded-2xl overflow-hidden min-h-[300px]">
             <img src="/img-ai-brain.jpg" alt="" className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
             <span className="absolute inset-0 bg-gradient-to-r from-[#0a1b57]/85 to-transparent" />
-            <span className="absolute left-4 top-1/2 -translate-y-1/2 text-white font-extrabold">IA y automatización</span>
+            <span className="absolute left-4 top-1/2 -translate-y-1/2 text-white font-extrabold">Más clientes, menos tareas</span>
           </Link>
         </div>
       )}
@@ -193,7 +193,7 @@ export default function NavbarLight() {
       {isDesktop && menu === 'empresa' && (
         <div className="mx-auto max-w-6xl mt-2 flex justify-end">
           <div className="w-80 rounded-3xl bg-[#0a1120] border border-white/10 shadow-[0_24px_60px_rgba(0,0,0,0.5)] p-4">
-            <MenuTitle>Empresa</MenuTitle>
+            <MenuTitle>Conócenos</MenuTitle>
             <ul>
               {empresaLinks.map((l) => (
                 <li key={l.href}><MenuLink to={l.href} label={l.label} img={l.img} /></li>
@@ -205,7 +205,7 @@ export default function NavbarLight() {
 
       {mobileOpen && !isDesktop && (
         <div className="mx-auto max-w-6xl mt-2 rounded-3xl bg-[#0a1120] border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.5)] p-4 max-h-[75vh] overflow-y-auto">
-          <MenuTitle>Soporte IT</MenuTitle>
+          <MenuTitle>Soporte informático</MenuTitle>
           <ul className="mb-3">
             {serviciosSoporte.map((s) => (
               <li key={s.slug} className="border-b border-line last:border-b-0">
@@ -213,7 +213,7 @@ export default function NavbarLight() {
               </li>
             ))}
           </ul>
-          <MenuTitle>Servicios</MenuTitle>
+          <MenuTitle>Soluciones</MenuTitle>
           <ul className="mb-3">
             {serviciosGenerales.map((s) => (
               <li key={s.slug} className="border-b border-line last:border-b-0">
@@ -221,7 +221,7 @@ export default function NavbarLight() {
               </li>
             ))}
           </ul>
-          <MenuTitle>Empresa</MenuTitle>
+          <MenuTitle>Conócenos</MenuTitle>
           <ul className="mb-2">
             {empresaLinks.map((l) => (
               <li key={l.href} className="border-b border-line last:border-b-0">

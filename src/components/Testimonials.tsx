@@ -1,33 +1,30 @@
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
-const testimonials = [
+const ejemplos = [
   {
-    name: 'Carlos Martín',
-    role: 'CEO, ACP-SOLAR',
-    text: 'Logical Net transformó completamente nuestra gestión de clientes. La app de control de energía solar que desarrollaron ha reducido nuestro tiempo administrativo un 40%.',
-    metric: '-40%',
-    metricLabel: 'tiempo administrativo',
-    avatar: 'CM',
+    sector: 'Hostelería',
+    avatar: 'H',
+    text: 'Carta digital, reservas por WhatsApp y llamadas atendidas aunque el local esté a tope. Menos interrupciones durante el servicio y más mesas ocupadas.',
+    metric: '24/7',
+    metricLabel: 'reservas atendidas',
   },
   {
-    name: 'María López',
-    role: 'Directora, Dynamic Partners',
-    text: 'El sistema de gestión de eventos que implementaron nos permitió escalar sin contratar más personal. Automatizaron todo el flujo de trabajo.',
-    metric: '+60%',
-    metricLabel: 'eficiencia',
-    avatar: 'ML',
+    sector: 'Farmacias',
+    avatar: 'F',
+    text: 'Respondemos al instante las dudas más frecuentes (horarios, guardias, disponibilidad), enviamos avisos de recogida y evitamos que el teléfono interrumpa la atención en el mostrador.',
+    metric: 'Sin colas',
+    metricLabel: 'consultas resueltas al momento',
   },
   {
-    name: 'Roberto Sánchez',
-    role: 'Fundador, Effekt Security',
-    text: 'Llevábamos años con un servidor obsoleto. Logical Net migró toda nuestra infraestructura a la nube en dos semanas. Cero downtime.',
-    metric: '0',
-    metricLabel: 'downtime',
-    avatar: 'RS',
+    sector: 'Tiendas y comercio local',
+    avatar: 'T',
+    text: 'Web y ficha de Google bien trabajadas para que te encuentren en tu barrio, WhatsApp con respuestas rápidas y un catálogo sencillo para recibir pedidos.',
+    metric: 'Más ventas',
+    metricLabel: 'en tu zona',
   },
 ];
 
-function TestimonialCard({ item }: { item: typeof testimonials[0] }) {
+function EjemploCard({ item }: { item: typeof ejemplos[0] }) {
   const { ref, isVisible } = useScrollAnimation(0.2);
 
   return (
@@ -37,8 +34,8 @@ function TestimonialCard({ item }: { item: typeof testimonials[0] }) {
           {item.avatar}
         </div>
         <div>
-          <h4 className="text-ink font-semibold">{item.name}</h4>
-          <p className="text-body text-sm">{item.role}</p>
+          <h4 className="text-ink font-semibold">{item.sector}</h4>
+          <p className="text-body text-sm">Ejemplo de solución</p>
         </div>
       </div>
       <p className="text-body leading-relaxed mb-6 text-sm">"{item.text}"</p>
@@ -58,16 +55,16 @@ export default function Testimonials() {
       <div className="max-w-6xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-20">
           <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
-            Testimonios
+            Ejemplos por sector
           </span>
           <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mt-4 tracking-tight`}>
-            Lo que dicen
+            Lo que podemos hacer por tu negocio
           </h2>
         </div>
 
         <div className="grid md:grid-cols-3 gap-6">
-          {testimonials.map((item, index) => (
-            <TestimonialCard key={index} item={item} />
+          {ejemplos.map((item, index) => (
+            <EjemploCard key={index} item={item} />
           ))}
         </div>
       </div>

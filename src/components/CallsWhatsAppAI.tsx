@@ -4,7 +4,7 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 const features = [
   {
     title: 'Contesta a cualquier hora',
-    description: 'La IA atiende llamadas y mensajes 24/7, también fuera de tu horario.',
+    description: 'Atiende llamadas y mensajes también cuando estás cerrado, ocupado o sin personal.',
     icon: (
       <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -12,8 +12,8 @@ const features = [
     ),
   },
   {
-    title: 'Conversaciones con voz natural',
-    description: 'Agentes de voz que entienden a tu cliente y le responden por teléfono con naturalidad.',
+    title: 'Habla como una persona',
+    description: 'Responde con naturalidad, en tu tono y con la información de tu negocio. Nada de menús eternos.',
     icon: (
       <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
@@ -21,8 +21,8 @@ const features = [
     ),
   },
   {
-    title: 'WhatsApp que responde y hace seguimiento',
-    description: 'Resuelve dudas, envía información y acompaña cada conversación hasta el siguiente paso.',
+    title: 'Reserva, apunta y avisa',
+    description: 'Toma reservas, apunta citas o pedidos y te deja avisos claros de lo que hay que preparar.',
     icon: (
       <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" d="M20.25 8.511c.884.284 1.5 1.128 1.5 2.097v4.286c0 1.136-.847 2.1-1.98 2.193-.34.027-.68.052-1.02.072v3.091l-3-3c-1.354 0-2.694-.055-4.02-.163a2.115 2.115 0 01-.825-.242m9.345-8.334a2.126 2.126 0 00-.476-.095 48.64 48.64 0 00-8.048 0c-1.131.094-1.976 1.057-1.976 2.192v4.286c0 .837.46 1.58 1.155 1.951m9.345-8.334V6.637c0-1.621-1.152-3.026-2.76-3.235A48.455 48.455 0 0011.25 3c-2.115 0-4.198.137-6.24.402-1.608.209-2.76 1.614-2.76 3.235v6.226c0 1.621 1.152 3.026 2.76 3.235.577.075 1.157.14 1.74.194V21l4.155-4.155" />
@@ -31,7 +31,7 @@ const features = [
   },
   {
     title: 'Tu equipo entra cuando importa',
-    description: 'Deriva a una persona las conversaciones que lo necesitan y registra el resto.',
+    description: 'Lo que necesita una persona te llega al momento, con el resumen de lo hablado.',
     icon: (
       <svg className="w-5 h-5" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
@@ -41,16 +41,16 @@ const features = [
 ];
 
 const chatMessages = [
-  { from: 'client' as const, text: 'Hola, ¿hacéis páginas web para restaurantes?' },
-  { from: 'ai' as const, text: '¡Hola! Sí. Cuéntame qué necesitas y te preparo una propuesta sin compromiso.' },
-  { from: 'client' as const, text: 'Quiero que mis clientes puedan reservar mesa desde la web.' },
-  { from: 'ai' as const, text: 'Perfecto. ¿Te parece si un técnico te llama el martes a las 10:00 para verlo en detalle?' },
+  { from: 'client' as const, text: 'Hola, ¿tenéis mesa libre para 4 el viernes por la noche?' },
+  { from: 'ai' as const, text: '¡Hola! Sí, a las 20:30 y a las 21:00. ¿Cuál te viene mejor?' },
+  { from: 'client' as const, text: 'A las 21:00, por favor.' },
+  { from: 'ai' as const, text: 'Hecho. ¿Me dices tu nombre y un teléfono de contacto?' },
 ];
 
 const steps = [
-  { title: 'Analizamos tu negocio', description: 'Definimos guiones de llamada, preguntas frecuentes y el tono de tu marca.' },
-  { title: 'Configuramos y probamos', description: 'Preparamos al agente con la información de tu empresa y validamos contigo cada respuesta.' },
-  { title: 'Lo activamos y medimos', description: 'Ponemos el agente en marcha y revisamos los resultados contigo para ir afinándolo.' },
+  { title: 'Conocemos tu negocio', description: 'Hablamos de cómo atendéis hoy, qué preguntan más y qué queréis conseguir.' },
+  { title: 'Lo preparamos contigo', description: 'Configuramos las respuestas, reservas o avisos y lo probamos hasta que quede perfecto.' },
+  { title: 'Lo ponemos en marcha', description: 'Empieza a atender y revisamos juntos cómo funciona para mejorarlo.' },
 ];
 
 const waveBars = [10, 18, 26, 14, 30, 22, 12, 28, 18, 8, 24, 16, 30, 12, 20, 26, 10, 18, 28, 14];
@@ -71,14 +71,14 @@ export default function CallsWhatsAppAI() {
           <div>
             <div className={`scroll-hidden ${isVisible ? 'scroll-visible' : ''} inline-flex items-center gap-2 bg-brand/10 border border-brand/20 rounded-full px-4 py-1.5 mb-6`}>
               <span className="w-1.5 h-1.5 bg-brand rounded-full animate-pulse" />
-              <span className="text-brand text-xs tracking-widest uppercase font-bold">Llamadas y WhatsApp con IA</span>
+              <span className="text-brand text-xs tracking-widest uppercase font-bold">Llamadas y WhatsApp</span>
             </div>
             <h2 className={`scroll-hidden scroll-hidden-delay-1 ${isVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl font-extrabold text-ink tracking-tight mb-6`}>
-              Tus llamadas y tu WhatsApp, atendidos por{' '}
-              <span className="text-primary">IA</span>
+              Atiende a tus clientes{' '}
+              <span className="text-primary">sin estar pegado al móvil</span>
             </h2>
             <p className={`scroll-hidden scroll-hidden-delay-2 ${isVisible ? 'scroll-visible' : ''} text-lg text-body leading-relaxed mb-10 max-w-xl`}>
-              Configuramos agentes de IA que contestan el teléfono, responden mensajes y acompañan a tus clientes hasta la cita o la venta. Tú y tu equipo entráis solo cuando hace falta.
+              Cada llamada que no contestas o cada WhatsApp que se queda sin respuesta es un cliente que se va a otro sitio. Ponemos a tu servicio una atención que responde al instante, toma reservas o citas y te avisa de lo importante.
             </p>
 
             <ul className="space-y-5 mb-10">
@@ -104,13 +104,13 @@ export default function CallsWhatsAppAI() {
                 to="/contacto"
                 className="btn-accent px-8 py-3.5 rounded-full text-sm font-bold transition-all duration-300 hover:shadow-lg hover:shadow-accent/40 inline-flex items-center gap-2"
               >
-                Pedir diagnóstico gratuito
+                Quiero que respondan por mí
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>
               </Link>
               <a
-                href="https://wa.me/34601475239?text=Hola,%20me%20interesa%20la%20automatizaci%C3%B3n%20de%20llamadas%20y%20WhatsApp%20con%20IA"
+                href="https://wa.me/34601475239?text=Hola,%20me%20interesa%20que%20atend%C3%A1is%20mis%20llamadas%20y%20WhatsApp"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-secondary px-8 py-3.5 rounded-full text-sm font-bold transition-all duration-300 hover:shadow-xl inline-flex items-center gap-2"
@@ -129,7 +129,7 @@ export default function CallsWhatsAppAI() {
               <div className="flex items-center gap-3 pb-4 border-b border-line">
                 <div className="w-10 h-10 rounded-full bg-surface flex items-center justify-center text-ink font-bold text-sm">LN</div>
                 <div className="flex-1">
-                  <p className="text-ink text-sm font-semibold">Logical Net</p>
+                  <p className="text-ink text-sm font-semibold">Tu negocio</p>
                   <p className="text-emerald-600 text-xs flex items-center gap-1.5">
                     <span className="w-1.5 h-1.5 bg-emerald-400 rounded-full" />
                     en línea
@@ -159,7 +159,7 @@ export default function CallsWhatsAppAI() {
                   <svg className="w-3.5 h-3.5 text-emerald-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                   </svg>
-                  Cita propuesta a tu equipo
+                  Reserva apuntada en tu agenda
                 </div>
               </div>
             </div>
@@ -176,7 +176,7 @@ export default function CallsWhatsAppAI() {
                 </div>
                 <div>
                   <p className="text-ink text-sm font-semibold">Llamada entrante</p>
-                  <p className="text-body text-xs">Atendida por IA</p>
+                  <p className="text-body text-xs">Atendida al instante</p>
                 </div>
               </div>
 
@@ -192,15 +192,15 @@ export default function CallsWhatsAppAI() {
 
               <div className="mt-4 space-y-2 text-sm leading-relaxed">
                 <p className="text-body">
-                  <span className="text-body">Cliente:</span> «Quería presupuesto para una página web».
+                  <span className="text-body">Cliente:</span> «¿Tenéis menú sin gluten?».
                 </p>
                 <p className="text-body">
-                  <span className="text-emerald-600 font-medium">IA:</span> «¡Claro! Le agendo una llamada con un técnico. ¿Le va bien el jueves a las 11:00?».
+                  <span className="text-emerald-600 font-medium">Respuesta:</span> «Sí, tenemos varias opciones. ¿Quieres que te pase la carta?».
                 </p>
               </div>
             </div>
 
-            <p className="text-body text-xs mt-6 text-right">Simulación ilustrativa de una conversación.</p>
+            <p className="text-body text-xs mt-6 text-right">Ejemplo ilustrativo de una conversación.</p>
           </div>
         </div>
 

@@ -2,24 +2,24 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const cases = [
   {
-    title: 'Atención al Cliente',
-    description: 'Asistente IA que responde dudas, gestiona citas y reduce un 70% el tiempo manual.',
-    result: '+70%',
-    resultLabel: 'eficiencia',
+    title: 'Hostelería',
+    description: 'Reservas por WhatsApp, llamadas atendidas en plena hora punta y avisos claros para el equipo. Los clientes consiguen mesa sin esperar y tú no dejas el servicio para coger el teléfono.',
+    result: '24/7',
+    resultLabel: 'atención sin interrupciones',
     image: '/img-ai-brain.jpg',
   },
   {
-    title: 'Captación de Leads',
-    description: 'Bot que capta, califica clientes y envía propuestas automáticas.',
-    result: '+40%',
-    resultLabel: 'conversiones',
+    title: 'Farmacias',
+    description: 'Las consultas de siempre (horarios, guardias, disponibilidad) resueltas al instante por WhatsApp. Avisos de recogida de pedidos y menos llamadas interrumpiendo el mostrador.',
+    result: 'Sin colas',
+    resultLabel: 'consultas resueltas al momento',
     image: '/img-cybersecurity.jpg',
   },
   {
-    title: 'Optimización Web',
-    description: 'IA que analiza, corrige errores y genera contenido optimizado.',
-    result: '+55%',
-    resultLabel: 'trafico',
+    title: 'Tiendas y comercio local',
+    description: 'Una web clara, tu ficha de Google al día y respuestas rápidas por WhatsApp. La gente de tu zona te encuentra, pregunta y compra sin fricción.',
+    result: 'Más ventas',
+    resultLabel: 'en tu barrio',
     image: '/img-dashboard.jpg',
   },
 ];
@@ -60,10 +60,10 @@ export default function AICases() {
       <div className="max-w-6xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-20">
           <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
-            Resultados
+            Ejemplos reales
           </span>
           <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mt-4 tracking-tight`}>
-            Qué hablan
+            Lo que cambia en tu día a día
           </h2>
         </div>
 

@@ -85,7 +85,7 @@ export default function Contact() {
               </svg>
             </div>
             <h3 className="text-xl font-bold text-ink mb-2">Mensaje enviado</h3>
-            <p className="text-body/80">Nos pondremos en contacto contigo pronto.</p>
+            <p className="text-body/80">Nos pondremos en contacto contigo en menos de 24 h laborables.</p>
             <button
               onClick={() => setStatus('idle')}
               className="mt-6 text-brand hover:text-brand-dark text-sm font-medium transition-colors"
@@ -135,34 +135,34 @@ export default function Contact() {
             ) : (
               <div className="space-y-6">
                 <div>
-                  <label className={labelClass}>¿Qué servicio te interesa? *</label>
+                  <label className={labelClass}>¿En qué podemos ayudarte? *</label>
                   <select name="asunto" value={formData.asunto} onChange={handleChange} required className={inputClass}>
-                    <option value="" className="bg-[#0a1120]">Selecciona un servicio</option>
-                    <optgroup label="IA y Automatización">
-                      <option value="ia" className="bg-[#0a1120]">IA y Automatización</option>
-                      <option value="llamadas-ia" className="bg-[#0a1120]">Llamadas con IA</option>
-                      <option value="whatsapp-ia" className="bg-[#0a1120]">WhatsApp con IA</option>
-                      <option value="agentes" className="bg-[#0a1120]">Agentes autónomos</option>
+                    <option value="" className="bg-[#0a1120]">Selecciona una opción</option>
+                    <optgroup label="Quiero más clientes">
+                      <option value="web" className="bg-[#0a1120]">Web para mi negocio</option>
+                      <option value="seo" className="bg-[#0a1120]">Aparecer en Google</option>
+                      <option value="marketing" className="bg-[#0a1120]">Campañas y redes sociales</option>
                     </optgroup>
-                    <optgroup label="Web y Marketing">
-                      <option value="desarrollo-web" className="bg-[#0a1120]">Desarrollo y diseño web</option>
-                      <option value="marketing" className="bg-[#0a1120]">Marketing digital</option>
-                      <option value="seo" className="bg-[#0a1120]">SEO y Google Ads</option>
-                      <option value="software" className="bg-[#0a1120]">Software a medida</option>
+                    <optgroup label="Quiero atender mejor">
+                      <option value="llamadas" className="bg-[#0a1120]">Llamadas y WhatsApp atendidos</option>
+                      <option value="reservas" className="bg-[#0a1120]">Reservas y citas automáticas</option>
+                      <option value="atencion" className="bg-[#0a1120]">Atención 24 horas</option>
                     </optgroup>
-                    <optgroup label="Soporte IT">
-                      <option value="soporte" className="bg-[#0a1120]">Soporte IT</option>
-                      <option value="servidores" className="bg-[#0a1120]">Servidores y nube</option>
-                      <option value="correo" className="bg-[#0a1120]">Correo corporativo</option>
-                      <option value="redes" className="bg-[#0a1120]">Redes y WiFi</option>
+                    <optgroup label="Quiero ahorrar tiempo">
+                      <option value="automatizacion" className="bg-[#0a1120]">Automatizar tareas repetitivas</option>
+                      <option value="software" className="bg-[#0a1120]">Programa a medida para mi negocio</option>
                     </optgroup>
-                    <option value="ciberseguridad" className="bg-[#0a1120]">Ciberseguridad</option>
-                    <option value="otro" className="bg-[#0a1120]">Otro</option>
+                    <optgroup label="Quiero que todo funcione">
+                      <option value="soporte" className="bg-[#0a1120]">Soporte informático y equipos</option>
+                      <option value="seguridad" className="bg-[#0a1120]">Copias de seguridad y protección</option>
+                      <option value="redes" className="bg-[#0a1120]">Correo, WiFi y archivos</option>
+                    </optgroup>
+                    <option value="otro" className="bg-[#0a1120]">Otro / no estoy seguro</option>
                   </select>
                 </div>
                 <div>
                   <label className={labelClass}>Mensaje *</label>
-                  <textarea name="mensaje" value={formData.mensaje} onChange={handleChange} rows={4} required className={`${inputClass} resize-none`} placeholder="Describe tu proyecto..." />
+                  <textarea name="mensaje" value={formData.mensaje} onChange={handleChange} rows={4} required className={`${inputClass} resize-none`} placeholder="Cuéntanos sobre tu negocio y qué necesitas..." />
                 </div>
                 <div className="flex gap-4">
                   <button

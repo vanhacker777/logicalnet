@@ -1,10 +1,10 @@
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const hitos = [
-  { year: '2005', title: 'Fundación', desc: 'Vicente Balseiro funda Logical Net como empresa de servicios IT para empresas de Madrid.' },
-  { year: '2012', title: 'Soporte IT consolidado', desc: 'Nos especializamos en servidores, redes y mantenimiento informático para PYMEs.' },
-  { year: '2018', title: 'Nube y desarrollo web', desc: 'Ampliamos a migración a la nube, desarrollo web y marketing digital.' },
-  { year: '2026', title: 'IA y agentes', desc: 'Incorporamos la inteligencia artificial: asistentes de voz, WhatsApp con IA y agentes autónomos.' },
+  { year: '2005', title: 'Fundación', desc: 'Vicente Balseiro funda Logical Net en Madrid para ayudar a pequeñas empresas con su tecnología.' },
+  { year: '2012', title: 'Soporte para negocios', desc: 'Nos especializamos en mantener a punto los equipos, la WiFi y los archivos de PYMEs, tiendas y oficinas.' },
+  { year: '2018', title: 'Webs que atraen clientes', desc: 'Empezamos a crear webs y campañas para que nuestros clientes aparezcan en Google y consigan más ventas.' },
+  { year: '2026', title: 'Atención sin descanso', desc: 'Incorporamos la atención automática de llamadas y WhatsApp para que ningún negocio pierda un cliente.' },
 ];
 
 export default function Timeline() {

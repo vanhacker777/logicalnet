@@ -2,20 +2,20 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const comparisons = [
   {
-    before: { icon: '📞', title: 'Llamadas manuales', desc: 'Tu equipo llama cliente por cliente' },
-    after: { icon: '🤖', title: 'Chatbot 24/7', desc: 'IA atiende y qualifica leads automáticamente' },
+    before: { icon: '📞', title: 'Llamadas perdidas', desc: 'Suena el teléfono mientras sirves o atiendes y el cliente se va a otro sitio' },
+    after: { icon: '✅', title: 'Siempre atendido', desc: 'Cada llamada y cada WhatsApp contestados al momento, también fuera de horario' },
   },
   {
-    before: { icon: '📋', title: 'Seguimiento en papel', desc: 'Notas, Excel, Recordatorios perdidos' },
-    after: { icon: '⚡', title: 'CRM automatizado', desc: 'Seguimiento programado, nada se escapa' },
+    before: { icon: '📋', title: 'Reservas y citas en papel', desc: 'Notas sueltas, citas duplicadas y clientes que se olvidan' },
+    after: { icon: '📅', title: 'Todo apuntado y confirmado', desc: 'Cada reserva o cita queda registrada y el cliente recibe su confirmación' },
   },
   {
-    before: { icon: '🕐', title: 'Respuestas lentas', desc: 'Horas o días para contestar consultas' },
-    after: { icon: '💬', title: 'Respuesta instantánea', desc: 'IA responde al instante, 24 horas al día' },
+    before: { icon: '🔍', title: 'Una web que nadie encuentra', desc: 'La gente busca en Google y no sabe ni que existes' },
+    after: { icon: '📍', title: 'Apareces en tu zona', desc: 'Te encuentran cuando buscan lo que ofreces cerca y entienden a la primera qué haces' },
   },
   {
-    before: { icon: '📊', title: 'Informes manuales', desc: 'Horas creando reportes cada semana' },
-    after: { icon: '📈', title: 'Dashboard en tiempo real', desc: 'Métricas automáticas siempre actualizadas' },
+    before: { icon: '⏳', title: 'Tareas que te comen el día', desc: 'Copiar datos, avisar a clientes, preparar informes a mano' },
+    after: { icon: '⚡', title: 'Tiempo para tus clientes', desc: 'Lo repetitivo se hace solo y tú te centras en atender y vender' },
   },
 ];
 
@@ -31,13 +31,13 @@ export default function BeforeAfter() {
       <div ref={titleRef} className="relative max-w-6xl mx-auto px-6">
         <div className="text-center mb-20">
           <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
-            Transformación
+            Mejoras que se notan
           </span>
           <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mt-4 tracking-tight`}>
-            Antes vs Después de la IA
+            Antes y después en tu negocio
           </h2>
           <p className={`scroll-hidden scroll-hidden-delay-2 ${titleVisible ? 'scroll-visible' : ''} text-body text-lg mt-6 max-w-2xl mx-auto`}>
-            Mira cómo cambia tu empresa cuando implementas inteligencia artificial.
+            Pequeños cambios que te ahorran tiempo y hacen que tus clientes vuelvan.
           </p>
         </div>
 

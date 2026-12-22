@@ -5,11 +5,11 @@ import PageHero from '../components/PageHero';
 import { formasDeContratacion, serviciosSoporte } from '../data/soporte';
 
 const ctaPorServicio: Record<string, string> = {
-  'servidores-nube': '¿Listo para pasar a la nube?',
-  'servidores-fisicos': '¿Tu servidor está en buenas manos?',
-  'nas-synology': '¿Dónde guardas los archivos de tu empresa?',
-  'correo-nube': '¿Tu correo ya es profesional?',
-  'redes-wifi-empresa': '¿Tu red aguanta el ritmo de tu empresa?',
+  'servidores-nube': '¿Y si dejaras de depender de un ordenador del local?',
+  'servidores-fisicos': '¿Tus equipos están en buenas manos?',
+  'nas-synology': '¿Dónde guardas los archivos de tu negocio?',
+  'correo-nube': '¿Tu correo da buena imagen?',
+  'redes-wifi-empresa': '¿Tu WiFi aguanta el ritmo de tu negocio?',
   'mantenimiento-informatico': '¿Quién cuida de tus equipos?',
 };
 
@@ -62,7 +62,7 @@ export default function ServicioSoporte() {
 
   return (
     <div className="theme-dark min-h-screen">
-      <PageHero eyebrow="Soporte IT" title={servicio.title} description={servicio.description}>
+      <PageHero eyebrow="Soporte informático" title={servicio.title} description={servicio.description}>
         <div className="flex flex-wrap items-center justify-center gap-4 mt-10">
           <a href="tel:+34601475239" className="btn-accent px-8 py-3.5 rounded-full text-base font-bold transition-all duration-300 hover:shadow-lg hover:shadow-accent/40 inline-flex items-center gap-2">
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" /></svg>
@@ -92,7 +92,7 @@ export default function ServicioSoporte() {
             <p className="text-body leading-relaxed mb-6">{servicio.who}</p>
             <h2 className="text-2xl font-extrabold text-ink mb-4">Zona de servicio</h2>
             <p className="text-body leading-relaxed">
-              Atendemos a empresas de toda la Comunidad de Madrid, en el centro y en el extrarradio. Cuando el trabajo no exige estar delante del equipo, lo resolvemos de forma remota.
+              Atendemos a negocios de toda la Comunidad de Madrid, en el centro y en el extrarradio. Cuando el trabajo no exige estar delante del equipo, lo resolvemos de forma remota.
             </p>
           </div>
         </div>

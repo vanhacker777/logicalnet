@@ -3,23 +3,23 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 const steps = [
   {
     number: '01',
-    title: 'Diagnóstico',
-    description: 'Analizamos tu empresa y detectamos donde la IA puede ahorrarte tiempo y dinero.',
+    title: 'Nos cuentas qué te pasa',
+    description: 'Nos dices qué te quita tiempo, qué clientes se te escapan o qué quieres mejorar. Sin tecnicismos.',
   },
   {
     number: '02',
-    title: 'Propuesta',
-    description: 'Diseñamos la solución: automatizaciones, web, app o asistente IA.',
+    title: 'Te proponemos algo claro',
+    description: 'Te explicamos qué solución encaja contigo, cuánto cuesta y cuánto tardamos. Sin letra pequeña.',
   },
   {
     number: '03',
-    title: 'Implementación',
-    description: 'Desarrollamos y configuramos todo con el mínimo impacto.',
+    title: 'Lo ponemos en marcha',
+    description: 'Nos ocupamos de todo con el menor trastorno posible para tu día a día.',
   },
   {
     number: '04',
-    title: 'Resultados',
-    description: 'Medimos, optimizamos y ampliamos para que sigas creciendo.',
+    title: 'Vemos resultados y mejoramos',
+    description: 'Medimos cómo va y lo ajustamos contigo para que siga funcionando cada vez mejor.',
   },
 ];
 
@@ -48,10 +48,10 @@ export default function Process() {
       <div className="max-w-6xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-20">
           <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
-            Proceso
+            Así trabajamos
           </span>
           <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl lg:text-6xl font-bold text-ink mt-4 tracking-tight`}>
-            Cómo funciona
+            Fácil para ti, desde el primer día
           </h2>
         </div>
 

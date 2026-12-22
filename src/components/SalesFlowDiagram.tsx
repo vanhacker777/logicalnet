@@ -2,8 +2,8 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const steps = [
   {
-    title: 'Captación',
-    description: 'Atraemos clientes cualificados para tu negocio.',
+    title: 'Te encuentran',
+    description: 'Tu web y tu ficha de Google trabajan por ti para que nuevos clientes te descubran en tu zona.',
     tint: 'tint-sky',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
@@ -12,8 +12,8 @@ const steps = [
     ),
   },
   {
-    title: 'IA y automatización',
-    description: 'Atención y datos 24/7 para que ningún contacto se pierda.',
+    title: 'Te escriben o te llaman',
+    description: 'Contestamos cada llamada y cada WhatsApp al momento, también cuando estás ocupado o cerrado.',
     tint: 'tint-mint',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
@@ -22,8 +22,8 @@ const steps = [
     ),
   },
   {
-    title: 'Operativa',
-    description: 'Tus procesos diarios, más rápidos y sin errores.',
+    title: 'Se lo pones fácil',
+    description: 'Reservas, citas, pedidos o dudas resueltas sin que tengas que estar pendiente del móvil.',
     tint: 'tint-sky',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
@@ -32,8 +32,8 @@ const steps = [
     ),
   },
   {
-    title: 'Cierre de venta',
-    description: 'Más ventas, con menos esfuerzo para tu equipo.',
+    title: 'Vuelven y te recomiendan',
+    description: 'Recordatorios y seguimiento para que tus clientes vuelvan y hablen bien de tu negocio.',
     tint: 'tint-mint',
     icon: (
       <svg className="w-6 h-6" fill="none" stroke="currentColor" strokeWidth={1.5} viewBox="0 0 24 24">
@@ -54,10 +54,10 @@ export default function SalesFlowDiagram() {
             Cómo trabajamos
           </span>
           <h2 className={`scroll-hidden scroll-hidden-delay-1 ${isVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl font-extrabold text-ink mt-4 mb-6 tracking-tight`}>
-            De la captación a la venta
+            De que te encuentren a que vuelvan
           </h2>
           <p className={`scroll-hidden scroll-hidden-delay-2 ${isVisible ? 'scroll-visible' : ''} text-xl text-body max-w-2xl mx-auto leading-relaxed`}>
-            Un flujo continuo en el que la IA convierte cada contacto en una oportunidad de venta.
+            Todo pensado para que tu negocio consiga más clientes y tú tengas que preocuparte de menos.
           </p>
         </div>
 

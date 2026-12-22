@@ -13,13 +13,13 @@ export default function About() {
               Sobre Nosotros
             </span>
             <h2 className={`scroll-hidden scroll-hidden-delay-1 ${textVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl font-bold text-ink mt-4 mb-8 tracking-tight`}>
-              Logical Net
+              Logical Net, al lado de los pequeños negocios
             </h2>
             <p className={`scroll-hidden scroll-hidden-delay-2 ${textVisible ? 'scroll-visible' : ''} text-xl text-body leading-relaxed mb-6`}>
-              Empresa dedicada a ofrecer <strong className="text-ink font-semibold">soluciones de IT a PYMEs</strong>. Optimizamos procesos y mejoramos la experiencia del usuario.
+              Somos una empresa de <strong className="text-ink font-semibold">Majadahonda (Madrid)</strong> que ayuda a hostelería, farmacias, tiendas y pequeñas empresas a crecer con soluciones sencillas.
             </p>
             <p className={`scroll-hidden scroll-hidden-delay-3 ${textVisible ? 'scroll-visible' : ''} text-lg text-body leading-relaxed mb-6`}>
-              Nuestro equipo está formado por expertos apasionados por la tecnología. Trabajamos de la mano con nuestros clientes.
+              Llevamos más de 20 años trabajando codo con codo con negocios como el tuyo. Nos encargamos de la parte técnica y te lo explicamos claro, sin tecnicismos, para que tú te centres en lo que de verdad importa: tus clientes.
             </p>
             <p className={`scroll-hidden scroll-hidden-delay-3 ${textVisible ? 'scroll-visible' : ''} text-lg text-body leading-relaxed`}>
               Fundada por <strong className="text-brand">Vicente Balseiro</strong>, con más de 20 años de experiencia.
@@ -30,7 +30,7 @@ export default function About() {
             <div className="relative rounded-3xl overflow-hidden">
               <img
                 src="/img-office.jpg"
-                alt="Equipo de Logical Net especializado en IA, desarrollo web y soporte IT"
+                alt="Equipo de Logical Net ayudando a pequeños negocios"
                 className="w-full h-96 lg:h-[420px] object-cover"
                 loading="lazy"
               />

@@ -5,15 +5,15 @@ import PageHero from '../components/PageHero';
 import { serviciosGenerales } from '../data/servicios';
 
 const ctaPorServicio: Record<string, string> = {
-  'ia-automatizacion': '¿Listo para automatizar tu empresa?',
-  'llamadas-ia': '¿Quieres no perder ni una llamada?',
-  'whatsapp-ia': '¿Y si tu WhatsApp respondiera solo?',
-  'agentes-autonomos': '¿Qué tareas quieres delegar en la IA?',
-  'desarrollo-web': '¿Preparado para una web que venda?',
-  'marketing-digital': '¿Listo para atraer más clientes?',
-  'seo-google-ads': '¿Quieres aparecer en Google?',
-  'software-a-medida': '¿Y si tu software trabajara a tu medida?',
-  'ciberseguridad': '¿Tu empresa está protegida?',
+  'ia-automatizacion': '¿Quieres dejar de hacer siempre lo mismo?',
+  'llamadas-ia': '¿Y si no se te escapara ninguna llamada?',
+  'whatsapp-ia': '¿Te gustaría que tu WhatsApp contestara solo?',
+  'agentes-autonomos': '¿Qué tareas te gustaría delegar?',
+  'desarrollo-web': '¿Preparado para una web que atraiga clientes?',
+  'marketing-digital': '¿Quieres llenar más tu negocio?',
+  'seo-google-ads': '¿Te encuentran cuando te buscan?',
+  'software-a-medida': '¿Y si tuvieras la herramienta perfecta para tu negocio?',
+  'ciberseguridad': '¿Está protegido tu negocio?',
 };
 
 // Page of one general service (IA, web, marketing, software, ciberseguridad).

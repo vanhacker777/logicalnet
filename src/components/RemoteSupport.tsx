@@ -2,17 +2,17 @@ import { Link } from 'react-router-dom';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const advantages = [
-  'Sin desplazamientos.',
-  'Formación personalizada.',
-  'Transparencia total.',
+  'Atención cercana.',
+  'Te lo explicamos claro.',
   'Sin gastos ocultos.',
+  'Respuesta rápida.',
 ];
 
 const specialities = [
-  { label: 'NAS / Synology', icon: 'HDD' },
-  { label: 'Servidores físicos', icon: 'SVR' },
-  { label: 'Servidores en la nube', icon: 'CLD' },
-  { label: 'Infraestructura IT', icon: 'NET' },
+  { label: 'Archivos compartidos', icon: 'FILES' },
+  { label: 'Equipos del local', icon: 'PC' },
+  { label: 'Todo en la nube', icon: 'WEB' },
+  { label: 'WiFi y conexiones', icon: 'WIFI' },
 ];
 
 export default function RemoteSupport() {
@@ -27,7 +27,7 @@ export default function RemoteSupport() {
             <div ref={imageRef} className={`scroll-left ${imageVisible ? 'scroll-visible' : ''} relative`}>
               <img
                 src="/img-team-collab.jpg"
-                alt="Soporte técnico remoto"
+                alt="Soporte técnico para tu negocio"
                 className="w-full h-64 lg:h-full object-cover"
                 loading="lazy"
               />
@@ -37,17 +37,17 @@ export default function RemoteSupport() {
             <div ref={contentRef} className={`scroll-right ${contentVisible ? 'scroll-visible' : ''} p-8 sm:p-12`}>
               <div className="flex items-center gap-3 mb-3">
                 <span className="text-brand text-sm font-bold tracking-widest uppercase">
-                  Soporte IT
+                  Soporte informático
                 </span>
                 <span className="text-[10px] bg-surface border border-line text-body px-2 py-0.5 rounded-full uppercase tracking-wider">
                   EN / ES
                 </span>
               </div>
               <h2 className="text-3xl sm:text-4xl font-bold text-ink mt-2 mb-4 tracking-tight">
-                IT Support
+                Nos ocupamos de tus equipos para que tú te ocupes de tu negocio
               </h2>
               <p className="text-body leading-relaxed mb-6 text-lg">
-                Departamento bilingue con amplia experiencia. Desde NAS y Synology hasta servidores en la nube.
+                Desde el ordenador del mostrador y la WiFi hasta tus archivos y copias de seguridad. Todo en buenas manos y explicado de forma sencilla.
               </p>
 
               <div className="grid grid-cols-2 gap-3 mb-8">
@@ -74,7 +74,7 @@ export default function RemoteSupport() {
                 to="/contacto"
                 className="inline-flex items-center gap-2 btn-accent px-6 py-3 rounded-full font-medium transition-all duration-300"
               >
-                Contactar
+                Hablar con nosotros
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                 </svg>

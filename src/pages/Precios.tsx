@@ -18,8 +18,8 @@ type Seccion = {
 
 const secciones: Seccion[] = [
   {
-    titulo: 'Soporte IT',
-    desc: 'Servidores, NAS, correo, redes y mantenimiento para que tu empresa no pare.',
+    titulo: 'Soporte informático para tu negocio',
+    desc: 'Ordenadores, WiFi, correo, archivos y copias de seguridad. Para que todo funcione sin sustos.',
     planes: [
       {
         nombre: 'Por horas',
@@ -34,96 +34,96 @@ const secciones: Seccion[] = [
         features: ['Bono 10 h: 420 € (42 €/h)', 'Bono 20 h: 780 € (39 €/h)', 'Las horas no caducan', 'Ideal para empezar'],
       },
       {
-        nombre: 'Tarifa plana mensual',
+        nombre: 'Cuota mensual',
         precio: 'desde 25 €',
         unidad: '/equipo/mes',
-        features: ['Desde 25 €/equipo al mes', 'PYME (hasta 10 puestos): 250–450 €/mes', 'Soporte remoto ilimitado', 'Atención prioritaria'],
+        features: ['Desde 25 € por equipo al mes', 'Negocio pequeño (hasta 10 puestos): 250–450 €/mes', 'Atención remota ilimitada', 'Prioridad cuando algo falla'],
         destacado: true,
       },
     ],
   },
   {
-    titulo: 'Asistentes de IA',
-    desc: 'La IA que contesta, vende y trabaja por ti. Teléfono, WhatsApp y agentes autónomos.',
+    titulo: 'Atención a tus clientes',
+    desc: 'Que ninguna llamada o WhatsApp se quede sin respuesta. También cuando estás ocupado o cerrado.',
     planes: [
       {
-        nombre: 'WhatsApp con IA',
+        nombre: 'WhatsApp atendido',
         precio: 'desde 99 €',
         unidad: '/mes',
-        features: ['Responde 24/7', 'Alta: 490 €', 'Seguimiento de conversaciones', 'Escalado a tu equipo'],
+        features: ['Responde 24/7', 'Alta: 490 €', 'Respuestas, carta o catálogo y reservas', 'Aviso a tu equipo cuando hace falta'],
       },
       {
-        nombre: 'Llamadas con IA',
+        nombre: 'Llamadas atendidas',
         precio: 'desde 149 €',
         unidad: '/mes',
-        features: ['Contesta y agenda citas', 'Voz natural', 'Resumen de cada llamada'],
+        features: ['Contesta y toma reservas o citas', 'Voz natural', 'Resumen de cada llamada'],
       },
       {
         nombre: 'Llamadas + WhatsApp',
         precio: 'desde 199 €',
         unidad: '/mes',
-        features: ['Todo en uno', 'Máxima conversión', 'Un solo panel para ambos canales'],
+        features: ['Todo en uno', 'Máxima atención', 'Un solo servicio para ambos canales'],
         destacado: true,
       },
       {
-        nombre: 'Agente IA a medida',
+        nombre: 'Ayudante a medida',
         precio: 'desde 2.900 €',
         unidad: '+ 149 €/mes',
-        features: ['Integración con CRM y agenda', 'Tareas autónomas', 'Supervisión humana', 'Hecho para tu negocio'],
+        features: ['Se adapta a tu negocio', 'Reservas, avisos y seguimiento', 'Supervisión humana', 'Hecho para ti'],
       },
     ],
   },
   {
-    titulo: 'Desarrollo web',
-    desc: 'Webs rápidas y a medida, diseñadas para convertir visitas en clientes.',
+    titulo: 'Web para tu negocio',
+    desc: 'Webs claras y atractivas, pensadas para que te llamen, te escriban o hagan un pedido.',
     planes: [
       {
-        nombre: 'Landing page',
+        nombre: 'Página sencilla',
         precio: 'desde 800 €',
         unidad: 'proyecto',
-        features: ['1 página de alto impacto', 'Optimizada para móvil', 'Formulario de contacto'],
+        features: ['1 página clara y atractiva', 'Perfecta en el móvil', 'Botones de llamar y WhatsApp'],
       },
       {
-        nombre: 'Web corporativa',
+        nombre: 'Web de tu negocio',
         precio: '1.500 – 3.500 €',
         unidad: 'proyecto',
-        features: ['5–8 páginas', 'Diseño a medida', 'SEO técnico', 'Gestor de contenidos'],
+        features: ['5–8 páginas', 'Diseño a medida', 'Preparada para Google', 'Fácil de actualizar'],
       },
       {
         nombre: 'Tienda online',
         precio: 'desde 3.000 €',
         unidad: 'proyecto',
-        features: ['Catálogo y carrito', 'Pasarela de pago', 'Gestión de pedidos'],
+        features: ['Catálogo y carrito', 'Pagos seguros', 'Gestión de pedidos'],
       },
       {
         nombre: 'Mantenimiento web',
         precio: 'desde 49 €',
         unidad: '/mes',
-        features: ['Actualizaciones', 'Copias de seguridad', 'Soporte técnico'],
+        features: ['Cambios y actualizaciones', 'Copias de seguridad', 'Ayuda cuando la necesites'],
       },
     ],
   },
   {
-    titulo: 'SEO y Marketing',
-    desc: 'Que te encuentren en Google y conviertas esa visibilidad en clientes.',
+    titulo: 'Que te encuentren en Google',
+    desc: 'Más visibilidad en tu zona y campañas para atraer clientes.',
     planes: [
       {
-        nombre: 'SEO local',
+        nombre: 'Ficha de Google y SEO local',
         precio: 'desde 350 €',
         unidad: '/mes',
-        features: ['Google Business Profile', 'Reseñas y citaciones', 'Posicionamiento en tu zona'],
+        features: ['Ficha de Google optimizada', 'Reseñas y presencia en tu zona', 'Primeras posiciones en búsquedas locales'],
       },
       {
         nombre: 'SEO nacional',
         precio: 'desde 900 €',
         unidad: '/mes',
-        features: ['Contenido y enlazado', 'SEO técnico', 'Informes mensuales'],
+        features: ['Contenido y enlaces', 'Mejoras en tu web', 'Informes mensuales'],
       },
       {
-        nombre: 'Google Ads',
+        nombre: 'Anuncios en Google y redes',
         precio: 'desde 500 €',
         unidad: '/mes + inversión',
-        features: ['Gestión de campañas', 'Palabras clave rentables', 'Optimización continua'],
+        features: ['Campañas para atraer clientes', 'Enfocadas a tu zona', 'Revisión y mejora cada mes'],
       },
     ],
   },
@@ -135,7 +135,7 @@ export default function Precios() {
       <PageHero
         eyebrow="Precios"
         title={<>Tarifas <span className="text-primary">claras</span> y sin sorpresas</>}
-        description="Precios orientativos para que sepas desde dónde partir. Cada proyecto es distinto: te damos un presupuesto cerrado antes de empezar."
+        description="Precios orientativos para que sepas por dónde empezar. Cada negocio es distinto: te damos un presupuesto cerrado antes de empezar, sin compromiso."
       >
         <div className="flex flex-wrap items-center justify-center gap-4 mt-10">
           <a href="tel:+34601475239" className="btn-accent px-8 py-3.5 rounded-full text-base font-bold transition-all duration-300 hover:shadow-lg hover:shadow-accent/40 inline-flex items-center gap-2">
@@ -197,7 +197,7 @@ export default function Precios() {
         Todos los precios son orientativos y no incluyen IVA. El presupuesto final depende de tu caso concreto.
       </p>
 
-      <CtaBanner title="¿Hablamos de tu proyecto?" subtitle="Diagnóstico gratuito y presupuesto cerrado, sin compromiso." />
+      <CtaBanner title="¿Hablamos de tu negocio?" subtitle="Te escuchamos, lo vemos juntos y te damos un presupuesto cerrado sin compromiso." />
     </div>
   );
 }

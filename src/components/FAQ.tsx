@@ -3,48 +3,52 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const faqs = [
   {
-    q: '¿Qué servicios ofrece Logical Net?',
-    a: 'Ofrecemos IA y automatización, desarrollo web, soporte IT y migración a la nube. Nos especializamos en PYMEs que quieren digitalizarse y aumentar sus ventas.',
+    q: '¿Qué hace Logical Net?',
+    a: 'Ayudamos a hostelería, farmacias, tiendas y pequeñas empresas a conseguir más clientes y ahorrar tiempo. Nos ocupamos de tu web y tu presencia en Google, de atender tus llamadas y WhatsApp, de automatizar tareas repetitivas y del soporte informático de tu negocio.',
   },
   {
-    q: '¿Cómo puede la IA aumentar mis ventas?',
-    a: 'La IA automatiza la captación de clientes, mejora la atención 24/7 y optimiza tus procesos comerciales para convertir más visitas en ventas. Nuestros clientes ven un incremento medio del 30-40% en conversiones.',
+    q: '¿Cómo puede mi negocio conseguir más clientes?',
+    a: 'Con una web clara que se vea bien en el móvil, apareciendo en Google y Google Maps cuando te buscan en tu zona y atendiendo al momento cada llamada o WhatsApp. Así no se te escapa ningún cliente.',
   },
   {
-    q: '¿Es gratis el diagnóstico?',
-    a: 'Sí, nuestro diagnóstico inicial es gratuito y sin compromiso. Analizamos tu empresa y te mostramos dónde la IA puede ahorrarte tiempo y dinero.',
-  },
-  {
-    q: '¿Trabajáis solo en Madrid?',
-    a: 'No, trabajamos en toda España. Muchos de nuestros clientes están en Madrid, pero damos soporte remoto a empresas de cualquier comunidad autónoma.',
-  },
-  {
-    q: '¿Hacéis soporte de servidores y NAS?',
-    a: 'Sí, damos mantenimiento a servidores físicos y en la nube, NAS de Synology y correo en la nube. Soporte continuo o por incidencias.',
-  },
-  {
-    q: '¿Cuánto cuesta un proyecto?',
-    a: 'Cada proyecto es único. El diagnóstico inicial es gratuito y te damos un presupuesto cerrado sin compromiso. Trabajamos con presupuestos fijos, sin sorpresas.',
+    q: '¿Esto es solo para empresas grandes?',
+    a: 'No. Está pensado para negocios como restaurantes, bares, farmacias, tiendas de barrio, clínicas, talleres, peluquerías y autónomos. Empezamos por lo que más te urge y con un presupuesto ajustado.',
   },
   {
     q: '¿Necesito saber de tecnología?',
-    a: 'No. Nosotros nos encargamos de todo. Tú nos cuentas qué necesitas y nosotros lo implementamos. Te explicamos todo en un lenguaje sencillo.',
+    a: 'En absoluto. Nosotros nos encargamos de todo y te lo explicamos en lenguaje claro. Tú nos cuentas cómo trabajas y qué quieres conseguir; nosotros nos ocupamos de lo técnico.',
   },
   {
-    q: '¿Cuánto tarda un proyecto?',
-    a: 'Depende de la complejidad. Una automatización sencilla puede estar lista en 1-2 semanas. Un desarrollo web o app puede tardar 1-3 meses. Siempre te damos plazos claros.',
+    q: '¿Es gratis el diagnóstico?',
+    a: 'Sí, el diagnóstico inicial es gratuito y sin compromiso. Vemos tu caso, te decimos qué se puede mejorar y cuánto costaría. Puedes llamarnos o escribirnos al 601 475 239.',
   },
   {
-    q: '¿Ofrecéis mantenimiento informático con cuota mensual?',
-    a: 'Sí. Además de trabajar por horas, tenemos bono de horas y contrato mensual para que cuidemos de tus sistemas de forma continuada.',
+    q: '¿Cuánto cuesta?',
+    a: 'Depende de lo que necesites. En la página de precios tienes tarifas orientativas y, antes de empezar, te damos un presupuesto cerrado sin sorpresas.',
   },
   {
-    q: '¿Atendéis también a autónomos y particulares?',
-    a: 'Sí. Atendemos a empresas, autónomos y usuarios que necesitan ayuda con sus equipos, servidores o su red.',
+    q: '¿Cuánto tarda en estar listo?',
+    a: 'Una web sencilla suele estar en 2 o 4 semanas. Atender llamadas o WhatsApp puede estar funcionando en pocos días. Las automatizaciones y mejoras se hacen por fases, para que veas resultados pronto.',
   },
   {
-    q: '¿Puedo empezar con un proyecto pequeño y ampliarlo después?',
-    a: 'Sí. Empezamos por lo que necesitas ahora y, si te funciona, ampliamos poco a poco. No hace falta un contrato para empezar.',
+    q: '¿Trabajáis solo en Madrid?',
+    a: 'Estamos en Majadahonda (Madrid) y trabajamos en toda la Comunidad de Madrid. Muchos servicios los damos también de forma remota a negocios de toda España.',
+  },
+  {
+    q: '¿Podéis atender mis llamadas y mi WhatsApp?',
+    a: 'Sí. Configuramos una atención que contesta al momento, también fuera de horario, resuelve dudas frecuentes, toma reservas o citas y te avisa de lo que necesita tu atención.',
+  },
+  {
+    q: '¿Hacéis soporte de ordenadores, WiFi y copias de seguridad?',
+    a: 'Sí. Nos ocupamos de los equipos, la WiFi, el correo, los archivos compartidos y las copias de seguridad para que todo funcione y no pierdas datos.',
+  },
+  {
+    q: '¿Puedo empezar con algo pequeño y ampliar después?',
+    a: 'Claro. Empezamos por lo que más te conviene ahora y, si ves resultados, añadimos más servicios poco a poco. Sin permanencia para empezar.',
+  },
+  {
+    q: '¿Atendéis también a autónomos?',
+    a: 'Sí. Trabajamos con autónomos y pequeños negocios que necesitan una web, atención al cliente o ayuda con sus equipos sin complicaciones.',
   },
 ];
 
@@ -85,7 +89,7 @@ export default function FAQ() {
       <div className="max-w-3xl mx-auto px-6">
         <div ref={titleRef} className="text-center mb-16">
           <span className={`scroll-hidden ${titleVisible ? 'scroll-visible' : ''} text-brand text-sm font-bold tracking-widest uppercase`}>
-            FAQ
+            Dudas frecuentes
           </span>
           <h2 className={`scroll-hidden scroll-hidden-delay-1 ${titleVisible ? 'scroll-visible' : ''} text-4xl sm:text-5xl font-bold text-ink mt-4 tracking-tight`}>
             Preguntas frecuentes

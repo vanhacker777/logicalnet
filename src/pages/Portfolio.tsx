@@ -13,14 +13,14 @@ export default function Portfolio() {
         <div className="relative max-w-5xl mx-auto px-6 text-center">
           <div className="inline-flex items-center gap-2 bg-brand/10 border border-brand/20 rounded-full px-4 py-1.5 mb-6">
             <span className="w-1.5 h-1.5 bg-brand rounded-full animate-pulse" />
-            <span className="text-brand text-xs tracking-widest uppercase font-medium">Portfolio</span>
+            <span className="text-brand text-xs tracking-widest uppercase font-medium">Proyectos</span>
           </div>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-ink tracking-tight mb-6">
-            Nuestros{' '}
-            <span className="text-primary">Proyectos</span>
+            Negocios como{' '}
+            <span className="text-primary">el tuyo</span>
           </h1>
           <p className="text-body text-lg sm:text-xl max-w-2xl mx-auto leading-relaxed">
-            Soluciones reales que transforman negocios. Cada proyecto es una historia de éxito.
+            Webs, tiendas online y herramientas que hemos hecho para hostelería, tiendas, clínicas, turismo y pequeñas empresas.
           </p>
         </div>
       </div>

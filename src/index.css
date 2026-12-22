@@ -348,3 +348,24 @@ body {
 .theme-dark .hover\:bg-gray-100:hover {
   background-color: rgba(255, 255, 255, 0.08);
 }
+
+/* --- Revista (blog) --- */
+.font-editorial {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+}
+
+.mag-dropcap::first-letter {
+  font-family: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  float: left;
+  font-size: 4.6rem;
+  line-height: 0.78;
+  font-weight: 700;
+  padding-right: 0.65rem;
+  padding-top: 0.35rem;
+  color: #111111;
+}
+
+.mag-grain {
+  background-image: radial-gradient(rgba(0, 0, 0, 0.04) 1px, transparent 1px);
+  background-size: 4px 4px;
+}

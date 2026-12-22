@@ -7,19 +7,19 @@ import { serviciosSoporte } from '../data/soporte';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const steps = [
-  { title: 'Revisamos', text: 'Analizamos tus equipos, servidores y redes para saber qué tienes y qué necesita atención.' },
+  { title: 'Revisamos', text: 'Analizamos tus ordenadores, WiFi, archivos y copias de seguridad para saber qué tienes y qué necesita atención.' },
   { title: 'Proponemos', text: 'Te explicamos en lenguaje claro qué conviene hacer y qué cuesta, sin gastos ocultos.' },
-  { title: 'Lo resolvemos', text: 'Trabajamos de forma remota siempre que es posible, para no parar tu actividad.' },
+  { title: 'Lo resolvemos', text: 'Trabajamos de forma remota siempre que es posible, para no parar tu negocio.' },
 ];
 
-const advantages = ['Sin desplazamientos.', 'Formación personalizada.', 'Transparencia total.', 'Sin gastos ocultos.'];
+const advantages = ['Atención cercana.', 'Te lo explicamos claro.', 'Sin gastos ocultos.', 'Respuesta rápida.'];
 
 const faqs = [
-  { q: '¿Hacéis soporte de servidores y NAS?', a: 'Sí. Damos mantenimiento a servidores físicos y en la nube, NAS de Synology y correo en la nube, tanto para empresas como para usuarios.' },
-  { q: '¿Trabajáis de forma remota?', a: 'Siempre que es posible. Resolvemos la mayoría de incidencias sin desplazamientos, de forma que tu empresa no tiene que parar.' },
-  { q: '¿Dais servicio a empresas y a particulares?', a: 'Sí, atendemos tanto a empresas como a usuarios que necesitan ayuda con sus equipos, servidores o almacenamiento.' },
+  { q: '¿Cuidáis los ordenadores y equipos de mi negocio?', a: 'Sí. Nos ocupamos de ordenadores, impresoras, WiFi, correo, archivos compartidos y copias de seguridad, para que todo funcione sin sustos.' },
+  { q: '¿Trabajáis de forma remota?', a: 'Siempre que es posible. Resolvemos la mayoría de incidencias sin desplazamientos, de forma que tu negocio no tiene que parar.' },
+  { q: '¿Atendéis a negocios y también a autónomos?', a: 'Sí, atendemos tanto a negocios (hostelería, farmacias, tiendas, oficinas...) como a autónomos que necesitan ayuda con sus equipos.' },
   { q: '¿Cuánto cuesta?', a: 'Depende de lo que necesites. Revisamos tu caso y te damos un presupuesto claro antes de empezar, sin gastos ocultos.' },
-  { q: '¿Atendéis en inglés?', a: 'Sí, contamos con un departamento bilingüe.' },
+  { q: '¿Atendéis en inglés?', a: 'Sí, contamos con atención bilingüe.' },
 ];
 
 function Section({ id, eyebrow, title, children }: { id?: string; eyebrow: string; title: string; children: React.ReactNode }) {
@@ -42,9 +42,9 @@ export default function Soporte() {
   return (
     <>
       <PageHero
-        eyebrow="Soporte IT"
-        title={<>Soporte informático <span className="text-primary">para tu empresa</span></>}
-        description="Mantenemos a punto tus servidores, NAS, correo y redes, y resolvemos las averías sin parar tu actividad. Atendemos a empresas de toda la Comunidad de Madrid."
+        eyebrow="Soporte informático"
+        title={<>Soporte informático <span className="text-primary">para tu negocio</span></>}
+        description="Cuidamos tus ordenadores, WiFi, correo, archivos y copias de seguridad, y resolvemos las averías sin parar tu actividad. Atendemos a negocios de toda la Comunidad de Madrid."
       >
         <div className="flex flex-wrap items-center justify-center gap-4 mt-10">
           <a href="tel:+34601475239" className="btn-accent px-8 py-3.5 rounded-full text-base font-bold transition-all duration-300 hover:shadow-lg hover:shadow-accent/40 inline-flex items-center gap-2">
@@ -58,7 +58,7 @@ export default function Soporte() {
       </PageHero>
 
       <div className="section-band">
-        <Section id="servicios-soporte" eyebrow="Qué cuidamos" title="Todo lo que tu empresa necesita para funcionar">
+        <Section id="servicios-soporte" eyebrow="Qué cuidamos" title="Todo lo que tu negocio necesita para funcionar sin sustos">
           <ul ref={ref} className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {serviciosSoporte.map((item, i) => (
               <li

@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 // Call-to-action banner of the home page (light theme).
-export default function CtaBanner({ title = '¿Empezamos?', subtitle = 'Diagnóstico gratuito. Sin compromiso.' }: { title?: string; subtitle?: string }) {
+export default function CtaBanner({ title = '¿Hablamos de tu negocio?', subtitle = 'Te escuchamos, lo vemos juntos y te decimos cómo podemos ayudarte. Diagnóstico gratuito y sin compromiso.' }: { title?: string; subtitle?: string }) {
   const { ref, isVisible } = useScrollAnimation(0.2);
 
   return (
@@ -30,13 +30,13 @@ export default function CtaBanner({ title = '¿Empezamos?', subtitle = 'Diagnós
               to="/contacto"
               className="btn-accent px-10 py-4 rounded-full text-lg font-bold transition-all duration-300 hover:shadow-lg hover:shadow-accent/40 inline-flex items-center gap-3"
             >
-              Pedir diagnóstico
+              Pedir diagnóstico gratis
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
               </svg>
             </Link>
             <a
-              href="https://wa.me/34601475239?text=Hola,%20me%20interesa%20vuestros%20servicios"
+              href="https://wa.me/34601475239?text=Hola,%20me%20interesa%20saber%20c%C3%B3mo%20pod%C3%A9is%20ayudar%20a%20mi%20negocio"
               target="_blank"
               rel="noopener noreferrer"
               className="bg-white text-[#0a1b57] px-8 py-4 rounded-full text-lg font-bold transition-all duration-300 hover:shadow-xl inline-flex items-center gap-3"

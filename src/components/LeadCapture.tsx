@@ -20,7 +20,7 @@ export default function LeadCapture() {
         body: JSON.stringify({
           ...formData,
           tipo: 'lead-capture',
-          mensaje: `Solicitud de diagnóstico gratuito. Servicio: ${formData.servicio}`,
+          mensaje: `Solicitud de diagnóstico gratuito. Necesidad: ${formData.servicio}`,
         }),
       });
       if (response.ok) {
@@ -52,18 +52,18 @@ export default function LeadCapture() {
               Diagnóstico gratuito
             </span>
             <h2 className="text-4xl sm:text-5xl font-bold text-ink mt-4 mb-6 tracking-tight leading-tight">
-              ¿Cuánto podría ahorrarte la IA?
+              ¿Cuánto tiempo podrías ahorrar en tu negocio?
             </h2>
             <p className="text-body text-lg leading-relaxed mb-8">
-              Analizamos tu empresa sin compromiso y te mostramos exactamente dónde la inteligencia artificial puede ahorrarte tiempo y dinero.
+              Cuéntanos cómo trabajas hoy y te decimos, sin compromiso, qué puedes mejorar para atender mejor, conseguir más clientes y quitarte tareas de encima. Sin tecnicismos.
             </p>
 
             <div className="space-y-4 mb-8">
               {[
                 { icon: '✓', text: 'Diagnóstico 100% gratuito' },
                 { icon: '✓', text: 'Sin compromiso de contratación' },
-                { icon: '✓', text: 'Resultados en menos de 48h' },
-                { icon: '✓', text: 'Para PYMEs de cualquier sector' },
+                { icon: '✓', text: 'Respuesta en menos de 24h laborables' },
+                { icon: '✓', text: 'Para hostelería, farmacias, tiendas y PYMEs' },
               ].map((item, i) => (
                 <div key={i} className="flex items-center gap-3">
                   <div className="w-6 h-6 rounded-full bg-brand/20 border border-brand/30 flex items-center justify-center flex-shrink-0">
@@ -79,7 +79,7 @@ export default function LeadCapture() {
             <div className="flex items-center gap-6 text-sm text-body">
               <div className="flex items-center gap-2">
                 <svg className="w-4 h-4 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                Resposta en 24h
+                Respuesta en 24h
               </div>
               <div className="flex items-center gap-2">
                 <svg className="w-4 h-4 text-brand" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" /></svg>
@@ -99,7 +99,7 @@ export default function LeadCapture() {
                     </svg>
                   </div>
                   <h3 className="text-xl font-bold text-ink mb-2">¡Gracias!</h3>
-                  <p className="text-body mb-6">Te contactaremos en menos de 24 horas con tu diagnóstico gratuito.</p>
+                  <p className="text-body mb-6">Te contactaremos en menos de 24 horas laborables para ver cómo podemos ayudarte.</p>
                   <button onClick={() => setStatus('idle')} className="text-brand hover:text-brand-dark text-sm font-medium transition-colors">
                     Enviar otra solicitud
                   </button>
@@ -116,17 +116,19 @@ export default function LeadCapture() {
 
                   <div>
                     <label className={labelClass}>Email *</label>
-                    <input type="email" name="email" value={formData.email} onChange={handleChange} required className={inputClass} placeholder="email@empresa.com" />
+                    <input type="email" name="email" value={formData.email} onChange={handleChange} required className={inputClass} placeholder="email@tunegocio.com" />
                   </div>
 
                   <div>
-                    <label className={labelClass}>¿Qué te interesa?</label>
+                    <label className={labelClass}>¿Qué necesitas?</label>
                     <select name="servicio" value={formData.servicio} onChange={handleChange} className={inputClass}>
-                      <option value="" className="bg-[#0a1120]">Selecciona un servicio</option>
-                      <option value="ia" className="bg-[#0a1120]">IA & Automatización</option>
-                      <option value="web" className="bg-[#0a1120]">Desarrollo Web</option>
-                      <option value="soporte" className="bg-[#0a1120]">Soporte IT</option>
-                      <option value="todo" className="bg-[#0a1120]">No sé, quiero saber más</option>
+                      <option value="" className="bg-[#0a1120]">Selecciona una opción</option>
+                      <option value="mas-clientes" className="bg-[#0a1120]">Conseguir más clientes (web y Google)</option>
+                      <option value="atender-mejor" className="bg-[#0a1120]">Atender mejor llamadas y WhatsApp</option>
+                      <option value="reservas-citas" className="bg-[#0a1120]">Reservas y citas sin estar pendiente</option>
+                      <option value="ahorrar-tiempo" className="bg-[#0a1120]">Ahorrar tiempo en tareas repetitivas</option>
+                      <option value="soporte" className="bg-[#0a1120]">Soporte informático y equipos</option>
+                      <option value="no-se" className="bg-[#0a1120]">No estoy seguro, necesito asesoramiento</option>
                     </select>
                   </div>
 

@@ -12,7 +12,7 @@ export default function Footer() {
               <img src="/logo.png" alt="Logical Net" className="h-10 w-auto brightness-0 invert" />
             </div>
             <p className="text-body leading-relaxed mb-6 max-w-sm text-sm">
-              Empresa de IT dedicada a PYMEs. Soluciones innovadoras de Inteligencia Artificial, automatización, desarrollo web y soporte técnico.
+              Ayudamos a hostelería, farmacias, tiendas y pequeñas empresas a conseguir más clientes, atender mejor y ahorrar tiempo. Soluciones sencillas, explicadas sin tecnicismos.
             </p>
             <div className="flex flex-col gap-2 mb-6 text-sm">
               <a href="tel:+34601475239" className="text-body hover:text-ink transition-colors flex items-center gap-2">
@@ -29,30 +29,30 @@ export default function Footer() {
               </a>
               <p className="text-body flex items-center gap-2">
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg>
-                Lun-Vie 9:00-18:00 · Soporte 24/7
+                Lun-Vie 9:00-18:00 · WhatsApp siempre disponible
               </p>
             </div>
           </div>
 
           <div>
-            <h3 className="text-ink font-semibold mb-4 text-sm">Servicios</h3>
+            <h3 className="text-ink font-semibold mb-4 text-sm">Soluciones</h3>
             <ul className="space-y-3">
-              <li><Link to="/servicios/ia-automatizacion" className="text-body hover:text-ink text-sm transition-colors">IA & Automatización</Link></li>
-              <li><Link to="/servicios/llamadas-ia" className="text-body hover:text-ink text-sm transition-colors">Llamadas y WhatsApp con IA</Link></li>
-              <li><Link to="/servicios/desarrollo-web" className="text-body hover:text-ink text-sm transition-colors">Desarrollo Web</Link></li>
-              <li><Link to="/servicios/marketing-digital" className="text-body hover:text-ink text-sm transition-colors">Marketing Digital</Link></li>
-              <li><Link to="/soporte" className="text-body hover:text-ink text-sm transition-colors">Soporte IT</Link></li>
-              <li><Link to="/servicios/ciberseguridad" className="text-body hover:text-ink text-sm transition-colors">Ciberseguridad</Link></li>
+              <li><Link to="/servicios/desarrollo-web" className="text-body hover:text-ink text-sm transition-colors">Webs que atraen clientes</Link></li>
+              <li><Link to="/servicios/seo-google-ads" className="text-body hover:text-ink text-sm transition-colors">Aparecer en Google</Link></li>
+              <li><Link to="/servicios/llamadas-ia" className="text-body hover:text-ink text-sm transition-colors">Llamadas y WhatsApp atendidos</Link></li>
+              <li><Link to="/servicios/ia-automatizacion" className="text-body hover:text-ink text-sm transition-colors">Ahorrar tiempo con automatizaciones</Link></li>
+              <li><Link to="/servicios/marketing-digital" className="text-body hover:text-ink text-sm transition-colors">Más clientes con campañas</Link></li>
+              <li><Link to="/soporte" className="text-body hover:text-ink text-sm transition-colors">Soporte informático cercano</Link></li>
             </ul>
           </div>
 
           <div>
-            <h3 className="text-ink font-semibold mb-4 text-sm">Empresa</h3>
+            <h3 className="text-ink font-semibold mb-4 text-sm">Conócenos</h3>
             <ul className="space-y-3">
-              <li><Link to="/portfolio" className="text-body hover:text-ink text-sm transition-colors">Portfolio</Link></li>
+              <li><Link to="/portfolio" className="text-body hover:text-ink text-sm transition-colors">Proyectos realizados</Link></li>
               <li><Link to="/precios" className="text-body hover:text-ink text-sm transition-colors">Precios</Link></li>
               <li><Link to="/sobre-nosotros" className="text-body hover:text-ink text-sm transition-colors">Sobre nosotros</Link></li>
-              <li><Link to="/faq" className="text-body hover:text-ink text-sm transition-colors">FAQ</Link></li>
+              <li><Link to="/faq" className="text-body hover:text-ink text-sm transition-colors">Preguntas frecuentes</Link></li>
               <li><Link to="/contacto" className="text-body hover:text-ink text-sm transition-colors">Contacto</Link></li>
             </ul>
           </div>
