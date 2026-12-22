@@ -5,6 +5,7 @@ import CtaBanner from '../components/CtaBanner';
 import PageHero from '../components/PageHero';
 import { Contratacion, Zona } from './ServicioSoporte';
 import { serviciosSoporte } from '../data/soporte';
+import { zonas } from '../data/zonas';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 
 const steps = [
@@ -85,6 +86,15 @@ export default function Soporte() {
           <span className="text-brand text-sm font-bold tracking-widest uppercase">Zona de servicio</span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-ink mt-3 mb-6 tracking-tight">Soporte informático en la Comunidad de Madrid</h2>
           <Zona />
+          <ul className="flex flex-wrap justify-center gap-3 mt-8">
+            {zonas.map((z) => (
+              <li key={z.slug}>
+                <Link to={`/zonas/${z.slug}`} className="glass-card glass-card-hover inline-block rounded-full px-5 py-2.5 text-ink text-sm font-bold transition-all duration-300">
+                  {z.nombre}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

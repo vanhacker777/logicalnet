@@ -158,6 +158,15 @@ export default function ServicioSoporte() {
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://logicalnet.es' },
+          { '@type': 'ListItem', position: 2, name: 'Soporte informático', item: 'https://logicalnet.es/soporte' },
+          { '@type': 'ListItem', position: 3, name: servicio.title, item: `https://logicalnet.es/soporte/${servicio.slug}` },
+        ],
+      }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        '@context': 'https://schema.org',
         '@type': 'FAQPage',
         mainEntity: servicio.faqs.map((item) => ({ '@type': 'Question', name: item.q, acceptedAnswer: { '@type': 'Answer', text: item.a } })),
       }) }} />

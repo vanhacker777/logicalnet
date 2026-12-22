@@ -32,23 +32,25 @@ import Privacidad from './pages/Privacidad';
 import Cookies from './pages/Cookies';
 import NotFound from './pages/NotFound';
 import ServicioSoporte from './pages/ServicioSoporte';
+import ZonaLocal from './pages/ZonaLocal';
 import { serviciosSoporte } from './data/soporte';
 import { serviciosGenerales } from './data/servicios';
+import { zonas } from './data/zonas';
 
 // Title, description and canonical address of each page. `scripts/prerender.mjs`
 // writes the same data into the static HTML of every route.
 export const pageMeta: Record<string, { title: string; description: string }> = {
   '/': {
-    title: 'Logical Net | Más clientes y menos tareas para tu negocio',
-    description: 'Ayudamos a hostelería, farmacias, tiendas y pequeñas empresas a conseguir más clientes y ahorrar tiempo: webs, Google, WhatsApp, reservas y soporte informático. Diagnóstico gratuito al 601 475 239.',
+    title: 'Logical Net | Soporte informático, web y marketing digital en Majadahonda y Madrid',
+    description: 'Soporte informático, web y marketing digital para hostelería, farmacias, tiendas y PYMEs de Majadahonda, Madrid y toda la Comunidad de Madrid. Diagnóstico gratuito al 601 475 239.',
   },
   '/soporte': {
-    title: 'Soporte informático para tu negocio | Logical Net',
-    description: 'Ordenadores, WiFi, correo, archivos y copias de seguridad para negocios de la Comunidad de Madrid. Por horas, con bono de horas o cuota mensual. Llama al 601 475 239.',
+    title: 'Soporte informático para empresas en Majadahonda y Madrid | Logical Net',
+    description: 'Soporte informático para negocios de Majadahonda y la Comunidad de Madrid: ordenadores, WiFi, correo, archivos y copias de seguridad. Por horas, bono de horas o cuota mensual. Llama al 601 475 239.',
   },
   '/servicios': {
-    title: 'Soluciones para tu negocio: más clientes y menos tareas | Logical Net',
-    description: 'Webs, presencia en Google, WhatsApp y llamadas atendidas, automatizaciones y programas a medida para hostelería, farmacias, tiendas y pequeñas empresas. Diagnóstico gratuito.',
+    title: 'Web, marketing digital y automatización para negocios en Madrid | Logical Net',
+    description: 'Webs, presencia en Google, WhatsApp y llamadas atendidas, automatizaciones y programas a medida para hostelería, farmacias, tiendas y PYMEs de Madrid. Diagnóstico gratuito.',
   },
   '/sobre-nosotros': {
     title: 'Conócenos | Más de 20 años ayudando a pequeños negocios | Logical Net',
@@ -59,8 +61,8 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
     description: 'Resolvemos las dudas más habituales sobre cómo ayudamos a hostelería, farmacias, tiendas y pequeñas empresas.',
   },
   '/contacto': {
-    title: 'Contacto | Hablemos de tu negocio | Logical Net',
-    description: 'Cuéntanos qué necesita tu negocio: llámanos al 601 475 239, escríbenos por WhatsApp o envíanos el formulario. Diagnóstico gratuito y sin compromiso.',
+    title: 'Contacto | Soporte informático y soluciones digitales en Majadahonda | Logical Net',
+    description: 'Cuéntanos qué necesita tu negocio en Majadahonda o Madrid: llámanos al 601 475 239, escríbenos por WhatsApp o envíanos el formulario. Diagnóstico gratuito y sin compromiso.',
   },
   '/portfolio': {
     title: 'Proyectos realizados | Logical Net',
@@ -71,8 +73,8 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
     description: 'Ideas sencillas para conseguir más clientes, atender mejor y ahorrar tiempo en tu negocio.',
   },
   '/precios': {
-    title: 'Precios y tarifas | Logical Net',
-    description: 'Tarifas claras de soporte informático, atención de llamadas y WhatsApp, webs y presencia en Google para tu negocio. Presupuesto cerrado sin compromiso.',
+    title: 'Precios | Atención con IA desde 199 €/mes y soporte informático | Logical Net',
+    description: 'Tarifas claras para negocios de Majadahonda y Madrid: atención con IA desde 199 €/mes, soporte informático, webs y presencia en Google. Presupuesto cerrado sin compromiso.',
   },
   '/aviso-legal': {
     title: 'Aviso Legal | Logical Net',
@@ -91,6 +93,9 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   ),
   ...Object.fromEntries(
     serviciosGenerales.map((s) => [`/servicios/${s.slug}`, { title: s.metaTitle, description: s.metaDescription }]),
+  ),
+  ...Object.fromEntries(
+    zonas.map((z) => [`/zonas/${z.slug}`, { title: z.metaTitle, description: z.metaDescription }]),
   ),
 };
 
@@ -152,6 +157,7 @@ export function Shell() {
         <Route path="/servicios/:slug" element={<ServicioGeneral />} />
         <Route path="/soporte" element={<Soporte />} />
         <Route path="/soporte/:slug" element={<ServicioSoporte />} />
+        <Route path="/zonas/:slug" element={<ZonaLocal />} />
         <Route path="/sobre-nosotros" element={<SobreNosotros />} />
         <Route path="/faq" element={<FaqPage />} />
         <Route path="/contacto" element={<ContactoPage />} />

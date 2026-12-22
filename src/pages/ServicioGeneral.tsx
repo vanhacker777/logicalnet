@@ -186,6 +186,15 @@ export default function ServicioGeneral() {
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Inicio', item: 'https://logicalnet.es' },
+          { '@type': 'ListItem', position: 2, name: 'Servicios', item: 'https://logicalnet.es/servicios' },
+          { '@type': 'ListItem', position: 3, name: servicio.title, item: `https://logicalnet.es/servicios/${servicio.slug}` },
+        ],
+      }) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+        '@context': 'https://schema.org',
         '@type': 'Service',
         serviceType: servicio.title,
         description: servicio.description,
