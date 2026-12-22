@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { BrowserRouter, Routes, Route, Navigate, useLocation } from 'react-router-dom';
+import TopBar from './components/TopBar';
 import NavbarLight from './components/NavbarLight';
 import Hero from './components/Hero';
 import SalesFlowDiagram from './components/SalesFlowDiagram';
@@ -130,6 +131,7 @@ export function Shell() {
 
   return (
     <div className="min-h-screen theme-dark">
+      <TopBar />
       <NavbarLight />
       <Routes>
         <Route path="/" element={
