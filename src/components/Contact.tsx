@@ -136,7 +136,7 @@ export default function Contact() {
               <div className="space-y-6">
                 <div>
                   <label className={labelClass}>¿En qué podemos ayudarte? *</label>
-                  <select name="asunto" value={formData.asunto} onChange={handleChange} required className={inputClass}>
+                  <select name="asunto" value={formData.asunto} onChange={handleChange} required aria-label="¿En qué podemos ayudarte?" className={inputClass}>
                     <option value="" className="bg-[#0a1120]">Selecciona una opción</option>
                     <optgroup label="Quiero más clientes">
                       <option value="web" className="bg-[#0a1120]">Web para mi negocio</option>

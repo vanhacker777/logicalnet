@@ -125,6 +125,8 @@ export default function Hero() {
                   src="/hero-negocio.jpg"
                   alt="Negocio con una pantalla mostrando la entrada de mensajes de WhatsApp"
                   className="w-full h-[560px] object-cover object-[center_30%]"
+                  fetchPriority="high"
+                  decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#05070d] via-[#05070d]/35 to-[#05070d]/10" />
 
