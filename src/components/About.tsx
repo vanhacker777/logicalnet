@@ -16,7 +16,7 @@ export default function About() {
               Logical Net, al lado de los pequeños negocios
             </h2>
             <p className={`scroll-hidden scroll-hidden-delay-2 ${textVisible ? 'scroll-visible' : ''} text-xl text-body leading-relaxed mb-6`}>
-              Somos una empresa de <strong className="text-ink font-semibold">Majadahonda (Madrid)</strong> que ayuda a hostelería, farmacias, tiendas y pequeñas empresas a crecer con soluciones sencillas.
+              Somos una empresa de <strong className="text-ink font-semibold">Majadahonda (Madrid)</strong> que ayuda a PYMEs, autónomos y pequeños negocios a crecer con soluciones sencillas.
             </p>
             <p className={`scroll-hidden scroll-hidden-delay-3 ${textVisible ? 'scroll-visible' : ''} text-lg text-body leading-relaxed mb-6`}>
               Llevamos más de 20 años trabajando codo con codo con negocios como el tuyo. Nos encargamos de la parte técnica y te lo explicamos claro, sin tecnicismos, para que tú te centres en lo que de verdad importa: tus clientes.

@@ -42,7 +42,7 @@ import { zonas } from './data/zonas';
 export const pageMeta: Record<string, { title: string; description: string }> = {
   '/': {
     title: 'Logical Net | Soporte informático, web y marketing digital en Majadahonda y Madrid',
-    description: 'Soporte informático, web y marketing digital para hostelería, farmacias, tiendas y PYMEs de Majadahonda, Madrid y toda la Comunidad de Madrid. Diagnóstico gratuito al 601 475 239.',
+    description: 'Soporte informático, web y marketing digital para PYMEs, autónomos y pequeños negocios de Majadahonda, Madrid y toda la Comunidad de Madrid. Diagnóstico gratuito al 601 475 239.',
   },
   '/soporte': {
     title: 'Soporte informático para empresas en Majadahonda y Madrid | Logical Net',
@@ -50,15 +50,15 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   },
   '/servicios': {
     title: 'Web, marketing digital y automatización para negocios en Madrid | Logical Net',
-    description: 'Webs, presencia en Google, WhatsApp y llamadas atendidas, automatizaciones y programas a medida para hostelería, farmacias, tiendas y PYMEs de Madrid. Diagnóstico gratuito.',
+    description: 'Webs, presencia en Google, WhatsApp y llamadas atendidas, automatizaciones y programas a medida para PYMEs, autónomos y pequeños negocios de Madrid. Diagnóstico gratuito.',
   },
   '/sobre-nosotros': {
     title: 'Conócenos | Más de 20 años ayudando a pequeños negocios | Logical Net',
-    description: 'Logical Net es una empresa de Majadahonda que ayuda a hostelería, farmacias, tiendas y PYMEs a crecer con soluciones sencillas y cercanas.',
+    description: 'Logical Net es una empresa de Majadahonda que ayuda a PYMEs, autónomos y pequeños negocios a crecer con soluciones sencillas y cercanas.',
   },
   '/faq': {
     title: 'Preguntas frecuentes | Logical Net',
-    description: 'Resolvemos las dudas más habituales sobre cómo ayudamos a hostelería, farmacias, tiendas y pequeñas empresas.',
+    description: 'Resolvemos las dudas más habituales sobre cómo ayudamos a PYMEs, autónomos y pequeños negocios.',
   },
   '/contacto': {
     title: 'Contacto | Soporte informático y soluciones digitales en Majadahonda | Logical Net',
@@ -66,7 +66,7 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   },
   '/portfolio': {
     title: 'Proyectos realizados | Logical Net',
-    description: 'Negocios como el tuyo en los que hemos trabajado: hostelería, salud, turismo, tiendas, servicios y pequeñas empresas.',
+    description: 'Proyectos reales para PYMEs, autónomos y pequeños negocios: comercio, salud, turismo y servicios.',
   },
   '/blog': {
     title: 'Consejos para hacer crecer tu negocio | Logical Net',
@@ -99,7 +99,7 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   ),
 };
 
-const defaultMeta = { title: 'Logical Net', description: 'Ayudamos a hostelería, farmacias, tiendas y pequeñas empresas a conseguir más clientes y ahorrar tiempo.' };
+const defaultMeta = { title: 'Logical Net', description: 'Soporte informático, web y marketing digital para PYMEs, autónomos y pequeños negocios.' };
 
 function usePageMeta() {
   const { pathname } = useLocation();

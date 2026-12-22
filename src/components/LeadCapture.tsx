@@ -63,7 +63,7 @@ export default function LeadCapture() {
                 { icon: '✓', text: 'Diagnóstico 100% gratuito' },
                 { icon: '✓', text: 'Sin compromiso de contratación' },
                 { icon: '✓', text: 'Respuesta en menos de 24h laborables' },
-                { icon: '✓', text: 'Para hostelería, farmacias, tiendas y PYMEs' },
+                { icon: '✓', text: 'Para PYMEs, autónomos y pequeños negocios' },
               ].map((item, i) => (
                 <div key={i} className="flex items-center gap-3">
                   <div className="w-6 h-6 rounded-full bg-brand/20 border border-brand/30 flex items-center justify-center flex-shrink-0">

@@ -4,7 +4,7 @@ import { useScrollAnimation } from '../hooks/useScrollAnimation';
 const faqs = [
   {
     q: '¿Qué hace Logical Net?',
-    a: 'Ayudamos a hostelería, farmacias, tiendas y pequeñas empresas a conseguir más clientes y ahorrar tiempo. Nos ocupamos de tu web y tu presencia en Google, de atender tus llamadas y WhatsApp, de automatizar tareas repetitivas y del soporte informático de tu negocio.',
+    a: 'Ayudamos a PYMEs, autónomos y pequeños negocios a conseguir más clientes y ahorrar tiempo. Nos ocupamos de tu web y tu presencia en Google, de atender tus llamadas y WhatsApp, de automatizar tareas repetitivas y del soporte informático de tu negocio.',
   },
   {
     q: '¿Cómo puede mi negocio conseguir más clientes?',

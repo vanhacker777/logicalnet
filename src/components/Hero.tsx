@@ -7,7 +7,7 @@ const stats = [
   { value: '< 24h', label: 'tiempo de respuesta' },
 ];
 
-const sectores = ['Hostelería', 'Farmacias', 'Tiendas', 'PYMEs'];
+const sectores = ['PYMEs', 'Autónomos', 'Comercios', 'Negocios locales'];
 
 const soluciones = [
   { label: 'Web que atrae clientes', to: '/servicios/desarrollo-web', icon: 'M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5' },
@@ -52,7 +52,7 @@ export default function Hero() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#0cf387] opacity-60" />
                   <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#0cf387]" />
                 </span>
-                <span className="text-white/80 text-xs font-semibold tracking-widest uppercase">Para hostelería, farmacias, tiendas y PYMEs</span>
+                <span className="text-white/80 text-xs font-semibold tracking-widest uppercase">Para PYMEs, autónomos y pequeños negocios</span>
               </div>
             </div>
 
@@ -62,7 +62,7 @@ export default function Hero() {
             </h1>
 
             <p className={`scroll-hidden scroll-hidden-delay-2 ${isVisible ? 'scroll-visible' : ''} text-lg sm:text-xl text-white/60 max-w-lg mb-9 leading-relaxed`}>
-              Soporte informático, web y un agente de IA para restaurantes, farmacias, tiendas y pequeñas empresas: consigue más clientes, atiende mejor y ahorra tiempo. Soluciones sencillas, explicadas sin tecnicismos y con resultados que se notan.
+              Soporte informático, web y un agente de IA para PYMEs, autónomos y pequeños negocios: consigue más clientes, atiende mejor y ahorra tiempo. Soluciones sencillas, explicadas sin tecnicismos y con resultados que se notan.
             </p>
 
             <div className={`scroll-hidden scroll-hidden-delay-3 ${isVisible ? 'scroll-visible' : ''} flex flex-wrap items-center gap-4 mb-5`}>

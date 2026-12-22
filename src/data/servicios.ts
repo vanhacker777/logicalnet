@@ -28,7 +28,7 @@ export const serviciosGenerales: ServicioGeneral[] = [
     slug: 'ia-automatizacion',
     title: 'Ahorra tiempo: automatizamos lo repetitivo',
     metaTitle: 'Automatizaciones para ahorrar tiempo en tu negocio | Logical Net',
-    metaDescription: 'Automatizamos las tareas repetitivas de hostelería, farmacias, tiendas y pequeñas empresas: respuestas frecuentes, reservas, avisos, pedidos e informes. Sin cambiar tus programas y sin tecnicismos.',
+    metaDescription: 'Automatizamos las tareas repetitivas de PYMEs, autónomos y pequeños negocios: respuestas frecuentes, reservas, avisos, pedidos e informes. Sin cambiar tus programas y sin tecnicismos.',
     description: 'Deja de hacer siempre lo mismo. Automatizamos las tareas que te roban horas (responder lo de siempre, apuntar reservas, pasar datos de un sitio a otro, preparar informes) para que tú te centres en tus clientes.',
     icon: 'M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z',
     includes: [
@@ -114,7 +114,7 @@ export const serviciosGenerales: ServicioGeneral[] = [
     slug: 'llamadas-ia',
     title: 'Llamadas atendidas siempre',
     metaTitle: 'Atención telefónica 24/7 para tu negocio | Logical Net',
-    metaDescription: 'Contestamos tus llamadas al momento, también cuando estás ocupado o cerrado. Reservas, citas, dudas frecuentes y avisos para hostelería, farmacias, tiendas y pequeñas empresas.',
+    metaDescription: 'Contestamos tus llamadas al momento, también cuando estás ocupado o cerrado. Reservas, citas, dudas frecuentes y avisos para PYMEs, autónomos y pequeños negocios.',
     description: 'Un recepcionista que nunca deja el teléfono sin contestar. Atiende cada llamada con naturalidad, responde lo de siempre, toma reservas o citas y te avisa de lo importante.',
     icon: 'M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z',
     includes: [
@@ -200,7 +200,7 @@ export const serviciosGenerales: ServicioGeneral[] = [
     slug: 'whatsapp-ia',
     title: 'WhatsApp que atiende y toma reservas',
     metaTitle: 'WhatsApp atendido 24/7 para tu negocio | Logical Net',
-    metaDescription: 'Un WhatsApp que responde al instante, resuelve dudas frecuentes, pasa precios o catálogo y toma reservas, citas o pedidos. Para hostelería, farmacias, tiendas y pequeñas empresas.',
+    metaDescription: 'Un WhatsApp que responde al instante, resuelve dudas frecuentes, pasa precios o catálogo y toma reservas, citas o pedidos. Para PYMEs, autónomos y pequeños negocios.',
     description: 'Tus clientes te escriben por WhatsApp y quieren respuesta ya. Configuramos tu WhatsApp para que conteste al momento, resuelva lo de siempre y tome reservas, citas o pedidos sin que tengas que estar pendiente del móvil.',
     icon: 'M2.25 12.76c0 1.6 1.123 2.994 2.707 3.227 1.087.16 2.185.283 3.293.369V21l4.076-4.076a1.526 1.526 0 011.037-.443 48.282 48.282 0 005.68-.494c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z',
     includes: [
@@ -362,8 +362,8 @@ export const serviciosGenerales: ServicioGeneral[] = [
   {
     slug: 'desarrollo-web',
     title: 'Web que atrae clientes',
-    metaTitle: 'Diseño de webs para hostelería, farmacias, tiendas y PYMEs | Logical Net',
-    metaDescription: 'Webs claras, rápidas y pensadas para la gente de tu zona: carta o catálogo, reservas, contacto directo y buena presencia en Google. Para hostelería, farmacias, tiendas y pequeñas empresas.',
+    metaTitle: 'Diseño y desarrollo web para PYMEs, autónomos y pequeños negocios | Logical Net',
+    metaDescription: 'Webs claras, rápidas y pensadas para la gente de tu zona: catálogo, reservas, contacto directo y buena presencia en Google. Para PYMEs, autónomos y pequeños negocios.',
     description: 'Tu web es la primera impresión de tu negocio. Hacemos webs claras, atractivas y fáciles de usar en el móvil para que quien te visite entienda qué ofreces y te llame, te escriba o haga un pedido.',
     icon: 'M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5',
     includes: [
@@ -449,7 +449,7 @@ export const serviciosGenerales: ServicioGeneral[] = [
     slug: 'marketing-digital',
     title: 'Más clientes con campañas',
     metaTitle: 'Marketing digital para pequeños negocios | Logical Net',
-    metaDescription: 'Campañas en Google y redes sociales, promociones y fidelización para que te conozcan y te elijan en tu zona. Marketing claro y sin humo para hostelería, farmacias, tiendas y PYMEs.',
+    metaDescription: 'Campañas en Google y redes sociales, promociones y fidelización para que te conozcan y te elijan en tu zona. Marketing claro y sin humo para PYMEs, autónomos y pequeños negocios.',
     description: 'No se trata de estar en todas partes, sino de que las personas adecuadas te conozcan y te elijan. Preparamos campañas y acciones sencillas para que más gente de tu zona te llame, te escriba o venga a tu negocio.',
     icon: 'M2.25 18L9 11.25l4.306 4.306a11.95 11.95 0 015.814-5.519l2.74-1.22m0 0l-5.94-2.28m5.94 2.28l-2.28 5.941',
     includes: [
@@ -689,7 +689,7 @@ export const serviciosGenerales: ServicioGeneral[] = [
     slug: 'ciberseguridad',
     title: 'Protege tu negocio',
     metaTitle: 'Protección de datos y copias de seguridad para tu negocio | Logical Net',
-    metaDescription: 'Copias de seguridad, protección frente a virus y estafas, contraseñas seguras y protección de datos para tiendas, farmacias, hostelería y pequeñas empresas.',
+    metaDescription: 'Copias de seguridad, protección frente a virus y estafas, contraseñas seguras y protección de datos para PYMEs, autónomos y pequeños negocios.',
     description: 'Un virus, una estafa por email o perder los datos de tus clientes puede parar tu negocio. Te ayudamos a proteger tu información con medidas sencillas y fáciles de entender, sin tecnicismos.',
     icon: 'M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z',
     includes: [

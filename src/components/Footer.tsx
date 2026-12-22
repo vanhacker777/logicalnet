@@ -12,7 +12,7 @@ export default function Footer() {
               <img src="/logo.png" alt="Logical Net" className="h-10 w-auto brightness-0 invert" />
             </div>
             <p className="text-body leading-relaxed mb-6 max-w-sm text-sm">
-              Ayudamos a hostelería, farmacias, tiendas y pequeñas empresas a conseguir más clientes, atender mejor y ahorrar tiempo. Soluciones sencillas, explicadas sin tecnicismos.
+              Ayudamos a PYMEs, autónomos y pequeños negocios a conseguir más clientes, atender mejor y ahorrar tiempo. Soluciones sencillas, explicadas sin tecnicismos.
             </p>
             <div className="flex flex-col gap-2 mb-6 text-sm">
               <a href="tel:+34601475239" className="text-body hover:text-ink transition-colors flex items-center gap-2">
