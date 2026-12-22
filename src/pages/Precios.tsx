@@ -135,7 +135,7 @@ export default function Precios() {
       <PageHero
         eyebrow="Precios"
         title={<>Tarifas <span className="text-primary">claras</span> y sin sorpresas</>}
-        description="Precios orientativos para que sepas por dónde empezar. Cada negocio es distinto: te damos un presupuesto cerrado antes de empezar, sin compromiso."
+        description="Atención con IA desde 199 €/mes, soporte informático, web y presencia en Google. Precios orientativos para que sepas por dónde empezar, con presupuesto cerrado y sin compromiso."
       >
         <div className="flex flex-wrap items-center justify-center gap-4 mt-10">
           <a href="tel:+34601475239" className="btn-accent px-8 py-3.5 rounded-full text-base font-bold transition-all duration-300 hover:shadow-lg hover:shadow-accent/40 inline-flex items-center gap-2">

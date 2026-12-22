@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import RemoteSupport from '../components/RemoteSupport';
+import ProactiveSupport from '../components/ProactiveSupport';
 import CtaBanner from '../components/CtaBanner';
 import PageHero from '../components/PageHero';
 import { Contratacion, Zona } from './ServicioSoporte';
@@ -76,6 +77,8 @@ export default function Soporte() {
           <p className="text-center text-sm text-body mt-8">Pulsa sobre un servicio para ver en detalle qué incluye.</p>
         </Section>
       </div>
+
+      <ProactiveSupport />
 
       <section className="py-16">
         <div className="max-w-4xl mx-auto px-6 text-center">

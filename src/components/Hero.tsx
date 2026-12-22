@@ -62,7 +62,7 @@ export default function Hero() {
             </h1>
 
             <p className={`scroll-hidden scroll-hidden-delay-2 ${isVisible ? 'scroll-visible' : ''} text-lg sm:text-xl text-white/60 max-w-lg mb-9 leading-relaxed`}>
-              Ayudamos a restaurantes, farmacias, tiendas y pequeñas empresas a conseguir más clientes, atender mejor y ahorrar tiempo. Soluciones sencillas, explicadas sin tecnicismos y con resultados que se notan.
+              Soporte informático, web y un agente de IA para restaurantes, farmacias, tiendas y pequeñas empresas: consigue más clientes, atiende mejor y ahorra tiempo. Soluciones sencillas, explicadas sin tecnicismos y con resultados que se notan.
             </p>
 
             <div className={`scroll-hidden scroll-hidden-delay-3 ${isVisible ? 'scroll-visible' : ''} flex flex-wrap items-center gap-4 mb-5`}>
